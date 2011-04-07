@@ -1,4 +1,4 @@
-#IMPORTANT
+#IMPORTANT TODOS
 
 * read/write to database <-- high priority
     * simple with zero config (sqllite or alfred.js, depends on what is better)
