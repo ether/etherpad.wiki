@@ -1,0 +1,25 @@
+#IMPORTANT
+
+* read/write to database <-- high priority
+    * simple with zero config (sqllite or alfred.js, depends on what is better)
+    * for bigger installations (mysql or redis)
+* plugin framework that allows stuff like:
+    * import/export
+    * chat
+    * timeline
+    * saved revisions
+* Create a good Documentation with JSDOC. We're still searching for a toolkit thats supports node.js modules
+* Create tests
+
+#BUGS
+
+* ?
+
+#NICE TO HAVE
+* small balloon indicating name floating above cursor (you could get rid of userlist easier this way) Like on Google Wave
+* benchmark etherpad-lite vs. etherpad
+* compress the javascript before sending it to the client
+* Something like the Pro Feature in Etherpad. A place where you can organize your pads
+* Export via Latex, so we can transform it with PanDoc to all lot of formats
+* Creating a Pad requires a Password, this passwort can be used to admininstrate the Pad
+* Import/Export in native JSON with full pad history & authordata
