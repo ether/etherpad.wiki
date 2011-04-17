@@ -24,6 +24,6 @@ Feel free to add a +1/-1 with your name if you like or dislike the idea
 * benchmark etherpad-lite vs. etherpad
 * compress the javascript before sending it to the client
 * Something like the Pro Feature in Etherpad. A place where you can organize your pads
-* Export via Latex, so we can transform it with PanDoc to all lot of formats
+* Export via Latex, so we can transform it with PanDoc to all lot of formats (q: why latex, and not markdown? or at least, it'd be nice to leave room for a range of structured formats)
 * Creating a Pad requires a Password, this passwort can be used to admininstrate the Pad
 * Import/Export in native JSON with full pad history & authordata
