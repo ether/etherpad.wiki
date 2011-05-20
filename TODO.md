@@ -27,5 +27,5 @@ Feel free to add a +1/-1 with your name if you like or dislike the idea
 * Export via Latex, so we can transform it with PanDoc to all lot of formats (q: why latex, and not markdown? or at least, it'd be nice to leave room for a range of structured formats; perhaps also worth noting that pandoc has a json representation of its internal document representation)
 * Creating a Pad requires a Password, this passwort can be used to admininstrate the Pad
 * Import/Export in native JSON with full pad history & authordata
-* heading support for longer documents (and automatic tables of contents, etc.)
+* heading support for longer documents (and automatic tables of contents, etc.; both this and blockquotes will also enhance export to LaTeX, HTML, etc.)
 * blockquotes
