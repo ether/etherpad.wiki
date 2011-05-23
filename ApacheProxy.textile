@@ -1,0 +1,36 @@
+How to run Etherpad Lite behind a proxy:
+
+<pre>
+<IfModule mod_ssl.c>
+    <VirtualHost *:443>
+        ServerAdmin support@example.org
+        ServerName etherpad.example.org
+        ServerSignature Off
+        CustomLog /var/log/apache2/etherpad_access.log combined
+        ErrorLog /var/log/apache2/etherpad_error.log
+        ErrorLog syslog:local2
+
+        <Location />
+            AuthType Basic
+            AuthName "Welcome to the example.org Etherpad"
+            AuthUserFile /path/to/svn.passwd
+            AuthGroupFile /path/to/svn.group
+            Require group etherpad
+        </Location>
+
+        <IfModule mod_proxy.c>
+            ProxyVia On
+            ProxyRequests Off
+            ProxyPass / http://etherpad.internal.example.org:9001/
+            ProxyPassReverse / http://etherpad.internal.example.org:9001/
+            ProxyPreserveHost on
+            <Proxy *>
+                Options FollowSymLinks MultiViews
+                AllowOverride All
+                Order allow,deny
+                allow from all
+            </Proxy>
+        </IfModule>
+    </VirtualHost>
+</IfModule>
+</pre>
