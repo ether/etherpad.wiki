@@ -1,4 +1,4 @@
-How to run Etherpad Lite behind a proxy:
+How to run Etherpad Lite behind an SSL enabled proxy:
 
 <pre>
 <IfModule mod_ssl.c>
