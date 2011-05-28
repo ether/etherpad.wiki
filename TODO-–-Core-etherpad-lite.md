@@ -5,7 +5,7 @@
 * Api calls to create pad and set other relevant information
 * Frontend javascript api
     * So you could create your own 'bold'/'italic'/'underline'-buttons
-* Tree templates 
+* Three templates 
     * the editor, so only the textfield (without the editbar)
     * javascript files / css files should be separated apart in small templates, so the user can include them in their template where they want to
 
