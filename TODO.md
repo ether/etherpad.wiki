@@ -21,3 +21,4 @@ Feel free to add a +1/-1 with your name if you like or dislike the idea
 * Import/Export in native JSON with full pad history & authordata
 * heading support for longer documents (and automatic tables of contents, etc.; both this and blockquotes will also enhance export to LaTeX, HTML, etc.)
 * blockquotes
+* synchronization between other etherpad-lite server to use load balancer
