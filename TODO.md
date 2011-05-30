@@ -4,8 +4,6 @@
 * read/write to database 
     * done, but still a bit buggy and not battle tested.
 * create a rest api
-* Create a good Documentation with JSDOC. Look this thread on the node.js mailinglist [[http://groups.google.com/group/nodejs/browse_thread/thread/c55e3d55dab6ba9d/70c3b508207903e1?lnk=gst&q=documentation#70c3b508207903e1]]
-    * Very important, because I think some code has to be rewritten, this could help. (Hans)
 * Create tests and may some kind of code style checker
 
 ##NICE TO HAVE
