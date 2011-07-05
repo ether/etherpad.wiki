@@ -5,6 +5,7 @@
 * Import/Export to and from different document types via AbiWord
 * Create a read only page for Pads
 * Create a rest api
+* .../newpad - Server-side allocation (generate random string, check if already exists) (instead of the js script)
 
 ##NICE TO HAVE
 
