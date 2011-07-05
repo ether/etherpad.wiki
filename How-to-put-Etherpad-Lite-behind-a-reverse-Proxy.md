@@ -1,8 +1,8 @@
 Feel free to add your own config examples
 
-# Apache
+## Apache
 
-## With SSL enabled
+### With SSL enabled
 ```apache
 <IfModule mod_ssl.c>
     <VirtualHost *:443>
@@ -38,9 +38,9 @@ Feel free to add your own config examples
 </IfModule>
 ```
 
-# Lighttpd
+## Lighttpd
 
-## Simple Reverse Proxy
+### Simple Reverse Proxy
 
 ```lighttpd
 $HTTP["host"] =~ "^example.com$" {
@@ -58,8 +58,8 @@ If you use more than one server behind lighty (you can add more server - look at
 Additional information:
 http://redmine.lighttpd.net/wiki/lighttpd/Docs:ModProxy
 
-# Nginx
-## Https only
+## Nginx
+### Https only
 
 ```nginx
 server {
