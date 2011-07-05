@@ -1,5 +1,5 @@
 # What is this API?!
-The basic idea is to abstract the security of pads, so ep-lite can be used for other applications that wants to embed them to. The api will be accessible via http. The paths will be like /api/FUNCTIONNAME. Parameters will be a send with http post. The api answers with json. The API is RESTFUL.  Authentication works via a token that is send with the post parameters. This token will be set in the ep-lite config and should be only known by the php scripts (like mysql authentication data). So far its not planed to open this api to the public, cause then we have to deal with api keys and maximal requests per day and stuff like this. 
+The basic idea is to give an other application the possibility to control the pads. This should allow it to find new use cases for pads. The API will be accessible via HTTP. The paths will be like /api/%FUNCTIONNAME%. Parameters will be a send with HTTP POST. The API answers with JSON. Authentication works via a token that is send with the post parameters. This token will be set in the ep-lite config and should be only known by the application (like mysql authentication data). So far its not planed to open this API to the public, cause this forces us to deal with API keys and maximal requests per day and stuff like this. 
 
 # Groups
 Pads can belong to a group
