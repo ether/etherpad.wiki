@@ -1,22 +1,15 @@
 #TODO
 ##IMPORTANT TODOS
 
-* read/write to database 
-    * done, but still a bit buggy and not battle tested.
-* create a rest api
-* Create tests and may some kind of code style checker
+* a chat for every pad (maybe we can reuse a working module)
+* Import/Export to and from different document types via AbiWord
+* Create a read only page for Pads
+* Create a rest api
 
 ##NICE TO HAVE
 
 Feel free to add a +1/-1 with your name if you like or dislike the idea
 
-* small balloon indicating name floating above cursor (you could get rid of userlist easier this way) Like on Google Wave
-* benchmark etherpad-lite vs. etherpad
-* Something like the Pro Feature in Etherpad. A place where you can organize your pads
-    * Should be a plugin? (Hans)
-* Export via Latex, so we can transform it with PanDoc to all lot of formats (q: why latex, and not markdown? or at least, it'd be nice to leave room for a range of structured formats; perhaps also worth noting that pandoc has a json representation of its internal document representation)
-* Creating a Pad requires a Password, this password can be used to administrate the Pad
 * Import/Export in native JSON with full pad history & authordata
-* heading support for longer documents (and automatic tables of contents, etc.; both this and blockquotes will also enhance export to LaTeX, HTML, etc.)
-* blockquotes
-* synchronization between other etherpad-lite server to use load balancer
+* Plugin system for etherpad lite
+* Create tests and may some kind of code style checker
