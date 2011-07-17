@@ -1,4 +1,4 @@
-Feel free to add your own config examples
+Feel free to add your own config examples. We recommend using Nginx or Lighttpd, cause they can handle multiple connections much better than Apache
 
 ## Apache
 
