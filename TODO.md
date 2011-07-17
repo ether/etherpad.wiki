@@ -1,9 +1,7 @@
 #TODO
 ##IMPORTANT TODOS
 
-* a chat for every pad (maybe we can reuse a working module)
 * Import/Export to and from different document types via AbiWord
-* Create a read only page for Pads
 * Create a rest api
 
 ##NICE TO HAVE
