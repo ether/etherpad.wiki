@@ -1,19 +1,23 @@
 # Running Etherpad-Lite on Windows
 
-Here is a how-to for installing Etherpad-Lite on windows.
+Here is a how-to for installing Etherpad-Lite on Windows.  
+
+Since there is no native npm support on windows, so modules are delivered manually via a zip download.  I obtained node_modules from a working linux install of etherpad-lite.  Future support for npm on windows should remove this requirement.
+
+Additionally, since [node.js does not yet support child_process in windows](https://github.com/joyent/node/issues/1340), a match to minify.js is required to remove the use of gzip.  gzip requires child_process.
+
+run.sh (used in linux installs of Etherpad-Lite) typically downloads JQuery automatically before each run.  Since we do not use run.sh in this how-to, we must download it manually and deliver it to the static/js folder as explained below.
 
 ## Required Files
 * Download MySQL
-* Download Node.js for Windows
-* Download Etherpad-Lite
-* Download JQuery
+* [Download Node.js for Windows](http://nodejs.org/#download)
+* [Download Etherpad-Lite](https://github.com/Pita/etherpad-lite)
+* [Download JQuery](http://docs.jquery.com/Downloading_jQuery)
 * Download node_modules
-* Download minify.js
+* [Download minify.js](https://gist.github.com/1090736)
 
 ## Install Software
 * Install MySQL
-* Create the Store DB
-* Create a DB User with privileges to the Store DB
 * Extract Etherpad-Lite to c:\Etherpad-Lite
 * Copy node.exe to c:\Etherpad-Lite\node
 * Copy JQuery to c:\Etherpad-Lite\static\js\jquery.min.js
