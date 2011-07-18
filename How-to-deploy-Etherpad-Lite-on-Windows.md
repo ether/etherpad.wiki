@@ -2,7 +2,7 @@
 
 Here is a how-to for installing Etherpad-Lite on Windows.  
 
-Since there is no native npm support on windows, so modules are delivered manually via a zip download.  I obtained node_modules from a working linux install of etherpad-lite.  Future support for npm on windows should remove this requirement.
+Since there is no native npm support on windows, modules are delivered manually via a zip download.  I obtained node_modules from a working linux install of etherpad-lite.  Future support for npm on windows should remove this requirement.
 
 Additionally, since [node.js does not yet support child_process in windows](https://github.com/joyent/node/issues/1340), a match to minify.js is required to remove the use of gzip.  gzip requires child_process.
 
