@@ -1,6 +1,6 @@
 # Running Etherpad-Lite on Windows
 
-Here is a how-to for installing Etherpad-Lite on Windows.  
+Here is a how-to for installing Etherpad-Lite on Windows. This instructions are only temporary until a there is a proper windows support of node.js and npm. Once the support is official, we will provide much easier instructions
 
 Since there is no native npm support on windows, modules are delivered manually via a zip download.  I obtained node_modules from a working linux install of etherpad-lite.  Future support for npm on windows should remove this requirement.
 
