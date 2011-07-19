@@ -49,6 +49,7 @@ Run the following commands to configure the database.
 * Start Etherpad with: 
 
 ` cd c:\Etherpad-Lite\node
+
   node.exe server.js
 `
 
