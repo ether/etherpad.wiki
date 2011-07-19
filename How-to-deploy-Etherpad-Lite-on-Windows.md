@@ -1,10 +1,10 @@
 # Running Etherpad-Lite on Windows
 
-Here is a how-to for installing Etherpad-Lite on Windows. This instructions are only temporary until a there is a proper windows support of node.js and npm. Once the support is official, we will provide much easier instructions
+Here is a how-to for installing Etherpad-Lite on Windows. These instructions are only temporary until a there is proper windows support of node.js and npm.  Once the support is official, installation will be simplified.
 
 Since there is no native npm support on windows, modules are delivered manually via a zip download.  I obtained node_modules from a working linux install of etherpad-lite.  Future support for npm on windows should remove this requirement.
 
-Additionally, since [node.js does not yet support child_process in windows](https://github.com/joyent/node/issues/1340), a match to minify.js is required to remove the use of gzip.  gzip requires child_process.
+Additionally, since [node.js does not yet support child_process in windows](https://github.com/joyent/node/issues/1340), a patch to minify.js is required to remove the use of gzip.  gzip requires child_process.
 
 run.sh (used in linux installs of Etherpad-Lite) typically downloads JQuery automatically before each run.  Since we do not use run.sh in this how-to, we must download it manually and deliver it to the static/js folder as explained below.
 
@@ -23,7 +23,6 @@ run.sh (used in linux installs of Etherpad-Lite) typically downloads JQuery auto
 * Copy JQuery to c:\Etherpad-Lite\static\js\jquery.min.js
 * Copy minify.js to c:\Etherpad-Lite\node\minify.js
 * Copy node_modules to c:\Etherpad-Lite\node_modules
-* Copy c:\Etherpad-Lite\settings.json.template to c:\Etherpad-Lite\settings.json
 
 ## Configure Database
 Run the following commands to configure the database.  
@@ -43,7 +42,7 @@ Run the following commands to configure the database.
 `exit`
 
 ## Configure Etherpad-Lite
-
+* Copy c:\Etherpad-Lite\settings.json.template to c:\Etherpad-Lite\settings.json
 * Edit settings.json and add your database settings for mysql.
 
 ## Start the Server
