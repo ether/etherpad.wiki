@@ -13,7 +13,7 @@ run.sh (used in linux installs of Etherpad-Lite) typically downloads JQuery auto
 * [Download Node.js for Windows](http://nodejs.org/#download)
 * [Download Etherpad-Lite](https://github.com/Pita/etherpad-lite)
 * [Download JQuery](http://docs.jquery.com/Downloading_jQuery)
-* Download node_modules
+* [Download node_modules](http://pitapoison.de/node_modules.zip) (daily build)
 * [Download minify.js](https://gist.github.com/1090736)
 
 ## Install Software
