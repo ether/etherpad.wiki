@@ -59,6 +59,9 @@ Additional information:
 http://redmine.lighttpd.net/wiki/lighttpd/Docs:ModProxy
 
 ## Nginx
+
+There is a known problem with nginx and socket.io, this pull request fixes it -> https://github.com/LearnBoost/socket.io/pull/401
+
 ### Https only
 
 ```nginx
