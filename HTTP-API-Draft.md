@@ -1,10 +1,25 @@
-# REST API Draft
+# HTTP API Draft
 
 ## What is this API?!
-The basic idea is to give an other application the possibility to control the pads. This should allow it to find new use cases for pads. The API will be accessible via HTTP. The paths will be like /api/%FUNCTIONNAME%. Parameters will be a send with HTTP POST. The API answers with JSON. Authentication works via a token that is send with the post parameters. This token will be set in the ep-lite config and should be only known by the application (like mysql authentication data). So far its not planed to open this API to the public, cause this forces us to deal with API keys and maximal requests per day and stuff like this. All functions will also be available via a node module to use it in other node.js applications
+The idea is to give another application control over user and pad management. This would allow Etherpad-Lite to be embedded as a plug-in to existing systems; there will be more deployments of Etherpad-Lite.  
+
+## Request Format
+
+The API will be accessible via HTTP.  HTTP Requests will be in the format /api/%FUNCTIONNAME%. Parameters will be a transmitted via HTTP POST. 
+
+## Response Format
+Responses are valid JSON.  
+
+## Authentication
+
+Authentication works via a token that is sent with each request as a post parameter.  There is a single token per Etherpad-Lite deployment.  This token will be defined in the Etherpad-Lite config and the requesting application.  Token management will not be exposed through this API.  
+
+# Node Interoperability
+
+All functions will also be available through a node module accessable from other node.js applications.
 
 ## Groups
-Pads can belong to a group
+Pads can belong to a group.
 
 * `createGroup()` returns the id of the group
 * `deleteGroup(groupID)` returns ok or a error message
@@ -28,7 +43,7 @@ Sessions can be created between a group and a author. This allows a author to ac
 * `deleteAllSessionsOfAuthor(authorID)` returns ok or a error message
 
 ## Pad
-Group pads are normal pads, but with the name schema GROUPID$PADNAME. A security manager controlls the access of them and its forbidden for normal pads to inculde a $ in the name. 
+Group pads are normal pads, but with the name schema GROUPID$PADNAME. A security manager controls access of them and its forbidden for normal pads to include a $ in the name. 
 
 * `listPads(groupID)` returns a json array with all pads
 * `createPad(groupID, name, [text])` returns ok or a error message
