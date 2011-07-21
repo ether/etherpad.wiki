@@ -56,3 +56,31 @@ Group pads are normal pads, but with the name schema GROUPID$PADNAME. A security
 * `isPublic(groupID, name)` return true of false
 * `setPassword(groupID, name)` returns ok or a error message
 * `isPasswordProtected(groupID, name)` returns true of false
+
+## Examples
+
+[brackets] are the parameters passed via HTTP POST.
+
+A portal (such as WordPress) wants to give a user access to a new pad.
+
+Portal creates an account for the user:
+
+> Request: http://pad.domain/api/createGlobalAuthor [name=ExampleUser] 
+> Response: OK
+
+Portal creates a group for the user:
+
+> Request: http://pad.domain/api/createGroup [name=ExampleGroup] 
+> Response: OK
+
+Portal creates the pad with permissions to the user and group:
+
+> Request: http://pad.domain/api/createPad [group=ExampleGroup, name="Sample Pad", text="This is the first sentence in the pad."] 
+> Response is OK
+
+Portal Starts the Session for the user on the pad:
+
+> Request: http://pad.domain/api/createSession [group=ExampleGroup, user=ExampleUser, validUntil=03/01/2011]
+> Response: SessionID
+
+Portal places a cookie with the sessionID on the client and redirects user to the pad.
