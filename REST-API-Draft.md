@@ -65,25 +65,25 @@ A portal (such as WordPress) wants to give a user access to a new pad.
 
 Portal creates an account for the user:
 
-> Request: http://pad.domain/api/createGlobalAuthor [name=ExampleUser] 
+> Request: http://pad.domain/api/createGlobalAuthor [key=secret,name=ExampleUser] 
 > 
 > Response: OK
 
 Portal creates a group for the user:
 
-> Request: http://pad.domain/api/createGroup [name=ExampleGroup] 
+> Request: http://pad.domain/api/createGroup [key=secret,name=ExampleGroup] 
 > 
 > Response: OK
 
 Portal creates the pad with permissions to the user and group:
 
-> Request: http://pad.domain/api/createPad [group=ExampleGroup, name="Sample Pad", text="This is the first sentence in the pad."] 
+> Request: http://pad.domain/api/createPad [key=secret,group=ExampleGroup, name="Sample Pad", text="This is the first sentence in the pad."] 
 > 
 > Response is OK
 
 Portal Starts the Session for the user on the pad:
 
-> Request: http://pad.domain/api/createSession [group=ExampleGroup, user=ExampleUser, validUntil=03/01/2011]
+> Request: http://pad.domain/api/createSession [key=secret,group=ExampleGroup, user=ExampleUser, validUntil=03/01/2011]
 > 
 > Response: SessionID
 
