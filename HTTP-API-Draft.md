@@ -14,7 +14,7 @@ Responses are valid JSON.
 
 Authentication works via a token that is sent with each request as a post parameter.  There is a single token per Etherpad-Lite deployment.  This token will be defined in the Etherpad-Lite config and the requesting application.  Token management will not be exposed through this API.  
 
-# Node Interoperability
+## Node Interoperability
 
 All functions will also be available through a node module accessable from other node.js applications.
 
