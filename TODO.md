@@ -9,5 +9,5 @@
 Feel free to add a +1/-1 with your name if you like or dislike the idea
 
 * Import/Export in native JSON with full pad history & authordata
-* Plugin system for etherpad lite (+1 themasch)
+* Plugin system for etherpad lite (+1 themasch,+1 sciflow)
 * Create tests and may some kind of code style checker
