@@ -1,4 +1,4 @@
-# REST API Draft
+# HTTP API Draft
 
 ## What is this API?!
 The idea is to give another application control over user and pad management. This would allow Etherpad-Lite to be embedded as a plug-in to existing systems; there will be more deployments of Etherpad-Lite.  
