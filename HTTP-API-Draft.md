@@ -42,6 +42,13 @@ Sessions can be created between a group and a author. This allows a author to ac
 * `deleteAllSessionsOfGroup(groupID)` returns ok or a error message
 * `deleteAllSessionsOfAuthor(authorID)` returns ok or a error message
 
+## Pad Content
+
+Pad content can be updated and retrieved through the API
+
+* `setContent(padID, authorID, content)` sets the latest version of the pad to this content
+* `getContent(padID)` gets the latest version of the pad contents
+
 ## Pad
 Group pads are normal pads, but with the name schema GROUPID$PADNAME. A security manager controls access of them and its forbidden for normal pads to include a $ in the name. 
 
@@ -57,7 +64,7 @@ Group pads are normal pads, but with the name schema GROUPID$PADNAME. A security
 * `setPassword(groupID, name)` returns ok or a error message
 * `isPasswordProtected(groupID, name)` returns true of false
 
-## Examples
+## Example #1
 
 [brackets] are the parameters passed via HTTP POST.
 
@@ -88,3 +95,15 @@ Portal Starts the Session for the user on the pad:
 > Response: SessionID
 
 Portal places a cookie with the sessionID on the client and redirects user to the pad.
+
+## Example #2
+
+[brackets] are the parameters passed via HTTP POST.
+
+A portal (such as WordPress) wants to transform the contents of a pad that multiple admins edited into a blog post.
+
+Portal retrieves the contents of the pad for entry into the db as a blog post:
+
+> Request: http://pad.domain/api/getContent [key=secret,padID=SampleWordPressArticle] 
+> 
+> Response: Contents
