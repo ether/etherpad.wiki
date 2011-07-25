@@ -46,16 +46,14 @@ Sessions can be created between a group and a author. This allows a author to ac
 
 Pad content can be updated and retrieved through the API
 
-* `setContent(padID, authorID, content)` sets the latest version of the pad to this content
-* `getContent(padID)` gets the latest version of the pad contents
+* `setText(padID, name, text)` returns ok or a error message
+* `getText(padID, name, [rev])` returns the text of this pad
 
 ## Pad
 Group pads are normal pads, but with the name schema GROUPID$PADNAME. A security manager controls access of them and its forbidden for normal pads to include a $ in the name. 
 
 * `listPads(groupID)` returns a json array with all pads
 * `createPad(groupID, name, [text])` returns ok or a error message
-* `setText(groupID, name, text)` returns ok or a error message
-* `getText(groupID, name, [rev])` returns the text of this pad
 * `getRevisionsCount(groupID, name)` returns the number of revisions of this pad
 * `deletePad(groupID, name)` returns ok or a error message
 * `getReadOnlyLink(groupID, name)` returns the read only link of a pad
@@ -104,6 +102,11 @@ A portal (such as WordPress) wants to transform the contents of a pad that multi
 
 Portal retrieves the contents of the pad for entry into the db as a blog post:
 
-> Request: http://pad.domain/api/getContent [key=secret,padID=SampleWordPressArticle] 
+> Request: http://pad.domain/api/getText [key=secret,padID=123] 
 > 
 > Response: Contents
+
+Portal submits content into new blog post
+
+> Portal.AddNewBlog(content)
+>
