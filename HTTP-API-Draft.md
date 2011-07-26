@@ -8,7 +8,14 @@ The idea is to give another application control over user and pad management. Th
 The API will be accessible via HTTP.  HTTP Requests will be in the format /api/%FUNCTIONNAME%. Parameters will be a transmitted via HTTP POST. 
 
 ## Response Format
-Responses are valid JSON.  
+Responses are valid JSON in the following format:
+
+`{
+  "data": obj,
+  "error": string
+}`
+
+The error parameter only exists if there is a problem.
 
 ## Authentication
 
@@ -19,7 +26,7 @@ Authentication works via a token that is sent with each request as a post parame
 All functions will also be available through a node module accessable from other node.js applications.
 
 ## Groups
-Pads can belong to a group.
+Pads must belong to a group.
 
 * `createGroup()` returns the id of the group
 * `deleteGroup(groupID)` returns ok or a error message
