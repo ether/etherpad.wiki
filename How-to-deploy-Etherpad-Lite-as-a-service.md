@@ -1,6 +1,6 @@
 #How to deploy Etherpad Lite as a service
 
-##Ubuntu 10.04
+##Ubuntu 10.04 (sysvinit)
 
 1. Create a user called etherpad-lite
 2. Create a log folder for the service /var/log/etherpad-lite
@@ -83,4 +83,36 @@ case "$1" in
 esac
 
 exit 0
+```
+
+##Ubuntu 10.04 (upstart)
+
+ * tailor EPHOME and EPUSER
+ * save to /etc/init/etherpad-lite.conf
+ * sudo start etherpad-lite
+
+```
+description "etherpad-lite"
+
+start on network
+stop on runlevel [!2345]
+
+env EPHOME=/usr/local/etherpad-lite
+env EPUSER=nobody
+
+pre-start script
+    chdir $EPHOME
+    mkdir /var/log/etherpad-lite               ||true
+    chown $EPUSER:admin /var/log/etherpad-lite ||true
+    chmod 0755 /var/log/etherpad-lite          ||true
+    chown -R $EPUSER:admin $EPHOME/var         ||true
+    bin/installDeps.sh >> /var/log/etherpad-lite/error.log || { stop; exit 1; }
+end script
+
+script
+  cd $EPHOME/node
+  exec su -s /bin/sh -c 'exec "$0" "$@"' $EPUSER node server.js \
+                        >> /var/log/etherpad-lite/access.log \
+                        2>> /var/log/etherpad-lite/error.log
+end script
 ```
