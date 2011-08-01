@@ -24,7 +24,7 @@
 PATH="/usr/local/sbin:/usr/local/bin:/sbin:/bin:/usr/sbin:/usr/bin:/opt/node/bin"
 LOGFILE="/var/log/etherpad-lite/etherpad-lite.log"
 EPLITE_DIR="/usr/share/etherpad-lite"
-EPLITE_BIN="bin/runSafe.sh"
+EPLITE_BIN="bin/safeRun.sh"
 USER="etherpad-lite"
 GROUP="etherpad-lite"
 DESC="Etherpad Lite"
