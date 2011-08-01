@@ -1,0 +1,3 @@
+# How to customize your Etherpad Lite installation
+
+You want to add/remove features to/from the pad interface. Please don't touch the html/css/js files directly, else you will run into merge confilcts while updating with git. Etherpad Lite provides a better solution for that. Look in into static/custom. Here you can find js and css files that are included into the page. Please use them to add your custom changes. You add as many files you want into this folder and they will be all ignored by git
