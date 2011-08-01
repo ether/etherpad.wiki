@@ -1,19 +1,19 @@
 #FAQ
 
 ## Is this a Etherpad copy?
-No, it isn't. We don't want to copy every feature of Etherpad. We try to copy the good parts and replace/remove the bad parts. We will never include a feature, only because its in Etherpad
+No, it isn't. We don't want to copy every feature of Etherpad. We try to copy the good parts and replace/remove the bad parts. We will never include a feature just because it's in Etherpad.
 
 ## I want to include Etherpad Lite into my web application, can I do that?
-Yes. Thats one of the main goals Etherpad Lite is designed for. We're working on a [API](https://github.com/Pita/etherpad-lite/wiki/HTTP-API-Draft) that allows you to manage Pads. The API will allows you to map your users and their permissions to etherpad, so you don't need to manage two user systems
+Yes. Thats one of the main goals of Etherpad Lite. We're working on a [API](https://github.com/Pita/etherpad-lite/wiki/HTTP-API-Draft) that allows you to manage Pads. The API will allow you to map your users and their permissions to Etherpad, so you don't need to manage two user systems.
 
 ## Is it stable?
-At the moment there are daily changes on it. We will do a stable release on the 15th of august
+At the moment there are daily changes on it. We will do a stable release on the 15th of august 2011.
 
 ## I want to use Etherpad Lite with database X, can I do that?
 Yes, but you have to add support. Adding support for a new database backend is very easy. Etherpad Lite uses simple key values. All you need is a database driver for node. We're using a database module called [ueberDB](https://github.com/Pita/ueberDB). Just fork it and add support for your database. 
 
 ## I'm no developer, how can I help you?
-Tell me about your experience as an administrator/user of etherpad lite. We're happy to hear what you like and what you don't like. 
+Tell me about your experience as an administrator/user of etherpad lite. We're happy to hear what you like and what you don't like. We're also asking people with all sorts of skills to [get involved](http://etherpad.org/get-involved).
 
 ## Will Etherpad Lite replace Etherpad?
-We will see...
+That's up to the community to decide, we believe Etherpad Lite solves a lot of the problems the original Etherpad software question wasn't able to solve however by completely rewriting we have removed some functionality that may be core to certain users.
