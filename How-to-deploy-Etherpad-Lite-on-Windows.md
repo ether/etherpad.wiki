@@ -4,7 +4,7 @@ Here is a how-to for installing Etherpad-Lite on Windows. These instructions are
 
 Since there is no native npm support on windows, modules are delivered manually via a zip download.  I obtained node_modules from a working linux install of etherpad-lite.  Future support for npm on windows should remove this requirement.
 
-Additionally, since [node.js does not yet support child_process in windows](https://github.com/joyent/node/issues/1340), a patch to minify.js is required to remove the use of gzip.  gzip requires child_process.
+gzip support isn't fully implemented for windows so we need to disable it in settings.json.
 
 run.sh (used in linux installs of Etherpad-Lite) typically downloads JQuery automatically before each run.  Since we do not use run.sh in this how-to, we must download it manually and deliver it to the static/js folder as explained below.
 
@@ -14,14 +14,12 @@ run.sh (used in linux installs of Etherpad-Lite) typically downloads JQuery auto
 * [Download Etherpad-Lite](https://github.com/Pita/etherpad-lite)
 * [Download JQuery](http://docs.jquery.com/Downloading_jQuery)
 * [Download node_modules](http://pitapoison.de/node_modules.zip) (daily build)
-* [Download minify.js](https://gist.github.com/1090736)
 
 ## Install Software
 * Install MySQL
 * Extract Etherpad-Lite to c:\Etherpad-Lite
 * Copy node.exe to c:\Etherpad-Lite\node
 * Copy JQuery to c:\Etherpad-Lite\static\js\jquery.min.js
-* Copy minify.js to c:\Etherpad-Lite\node\minify.js
 * Copy node_modules to c:\Etherpad-Lite\node_modules
 
 ## Configure Database
@@ -43,13 +41,14 @@ Run the following commands to configure the database.
 
 ## Configure Etherpad-Lite
 * Copy c:\Etherpad-Lite\settings.json.template to c:\Etherpad-Lite\settings.json
-* Edit settings.json and add your database settings for mysql.
+* Edit settings.json 
+  - add your database settings for mysql.
+  - set minify to false.
 
 ## Start the Server
 * Start Etherpad with: 
 
-` cd c:\Etherpad-Lite\node
+`cd c:\Etherpad-Lite\node`
 
-  node.exe server.js
-`
+`node.exe server.js`
 
