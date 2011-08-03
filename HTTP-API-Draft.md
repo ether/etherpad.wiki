@@ -1,4 +1,3 @@
-
 # HTTP API Draft
 
 ## What is this API?!
@@ -6,7 +5,7 @@ The idea is to give another application control over user and pad management. Th
 
 ## Request Format
 
-The API will be accessible via HTTP. HTTP Requests will be in the format /api/%FUNCTIONNAME%. Parameters will be a transmitted via HTTP POST. 
+The API will be accessible via HTTP. HTTP Requests will be in the format /api/$APIVERSION/%FUNCTIONNAME%. Parameters will be a transmitted via HTTP POST. $APIVERSION is 1
 
 ## Response Format
 Responses are valid JSON in the following format:
@@ -23,6 +22,7 @@ Responses are valid JSON in the following format:
   * **0** everything ok
   * **1** wrong parameters
   * **2** internal error
+  * **3** no such function
 * **message** a status message. Its ok if everything is fine, else it contains an error message
 * **data** the payload
 
