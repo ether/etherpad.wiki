@@ -149,7 +149,7 @@ Group pads are normal pads, but with the name schema GROUPID$PADNAME. A security
   * `{code: 0, message:"ok", data: null}`
   * `{code: 1, message:"padID does not exist", data: null}`
 
-* **isPasswordProtected(padID)** returns true of false <br><br>*Example returns:*
+* **isPasswordProtected(padID)** returns true or false <br><br>*Example returns:*
   * `{code: 0, message:"ok", data: {passwordProtection: true}}`
   * `{code: 1, message:"padID does not exist", data: null}`
 
