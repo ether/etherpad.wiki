@@ -135,12 +135,12 @@ Group pads are normal pads, but with the name schema GROUPID$PADNAME. A security
   * `{code: 0, message:"ok", data: null}`
   * `{code: 1, message:"padID does not exist", data: null}`
 
-* **setPublic(padID, publicStatus)** sets a boolean for the public status of a pad <br><br>*Example returns:*
+* **setPublic(padID, public)** sets a boolean for the public status of a pad <br><br>*Example returns:*
   * `{code: 0, message:"ok", data: null}`
   * `{code: 1, message:"padID does not exist", data: null}`
 
 * **isPublic(padID)** return true of false <br><br>*Example returns:*
-  * `{code: 0, message:"ok", data: {publicStatus: true}}`
+  * `{code: 0, message:"ok", data: {public: true}}`
   * `{code: 1, message:"padID does not exist", data: null}`
 
 * **setPassword(padID, password)** returns ok or a error message <br><br>*Example returns:*
