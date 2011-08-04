@@ -34,6 +34,7 @@ Responses are valid JSON in the following format:
 * **sessionID** a string, the unique id of a session. Format is s.16RANDOMCHARS, for example s.s8oes9dhwrvt0zif
 * **authorID** a string, the unique id of an author. Format is g.16RANDOMCHARS, for example g.s8oes9dhwrvt0zif
 * **padID** a string, format is GROUPID$PADNAME, for example the pad test of group 4 has padID 4$test
+* **readOnlyID** a string
 
 ## Authentication
 
@@ -133,8 +134,8 @@ Group pads are normal pads, but with the name schema GROUPID$PADNAME. A security
   * `{code: 0, message:"ok", data: null}`
   * `{code: 1, message:"padID does not exist", data: null}`
 
-* **getReadOnlyLink(padID)** returns the read only link of a pad <br><br>*Example returns:*
-  * `{code: 0, message:"ok", data: null}`
+* **getReadOnlyID(padID)** returns the read only link of a pad <br><br>*Example returns:*
+  * `{code: 0, message:"ok", data: {readOnlyID: "xfukdtaw14"}}`
   * `{code: 1, message:"padID does not exist", data: null}`
 
 * **setPublicStatus(padID, publicStatus)** sets a boolean for the public status of a pad <br><br>*Example returns:*
