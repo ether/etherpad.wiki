@@ -126,7 +126,7 @@ Pad content can be updated and retrieved through the API
 ## Pad
 Group pads are normal pads, but with the name schema GROUPID$PADNAME. A security manager controls access of them and its forbidden for normal pads to include a $ in the name. 
 
-* **createPad(padName [, text])** creates a new pad<br><br>*Example returns:*
+* **createPad(padID [, text])** creates a new pad<br><br>*Example returns:*
   * `{code: 0, message:"ok", data: null}`
   * `{code: 1, message:"pad does already exist", data: null}`
 
