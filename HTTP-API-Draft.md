@@ -61,7 +61,7 @@ Pads can belong to a group. There will always be public pads that doesn't belong
   * `{code: 0, message:"ok", data: {padIDs : ["3$test", "3$test2"]}`
   * `{code: 1, message:"There is no group for this groupID", data: null}`
 
-* **createPad(groupID, padName [, text])** creates a new pad in this group <br><br>*Example returns:*
+* **createGroupPad(groupID, padName [, text])** creates a new pad in this group <br><br>*Example returns:*
   * `{code: 0, message:"ok", data: null}`
   * `{code: 1, message:"pad does already exist", data: null}`
   * `{code: 1, message:"There is no group for this groupID", data: null}`
@@ -125,6 +125,10 @@ Pad content can be updated and retrieved through the API
 
 ## Pad
 Group pads are normal pads, but with the name schema GROUPID$PADNAME. A security manager controls access of them and its forbidden for normal pads to include a $ in the name. 
+
+* **createPad(padName [, text])** creates a new pad<br><br>*Example returns:*
+  * `{code: 0, message:"ok", data: null}`
+  * `{code: 1, message:"pad does already exist", data: null}`
 
 * **getRevisionsCount(padID)** returns the number of revisions of this pad <br><br>*Example returns:*
   * `{code: 0, message:"ok", data: {revisions: 56}}`
