@@ -13,3 +13,4 @@ Feel free to add a +1/-1 with your name if you like or dislike the idea
 * Plugin system for etherpad lite (+1 themasch,+1 sciflow,+1 woodypl)
 * Syntax highligther plugin: processing, c, ruby, js, ... (+1 0ip, +1 scanferla) 
 * Create tests and may some kind of code style checker
+* Ability to hide authorship colors like in EP
