@@ -95,19 +95,11 @@ Sessions can be created between a group and a author. This allows an author to a
   * `{code: 1, message:"sessionID does not exist", data: null}`
 
 * **listSessionsOfGroup(groupID)** returns all sessions of a group <br><br>*Example returns:*
-  * `{code: 0, message:"ok", data: {"sessionsIDs":{"s.1cz4gfd5xxu0mvc0":1}}}`
+  * `{"code":0,"message":"ok","data":{"s.oxf2ras6lvhv2132":{"groupID":"5794285530","authorID":"g.akf8finncvomlqva","validUntil":2312905480}}}`
   * `{code: 1, message:"groupID does not exist", data: null}`
 
 * **listSessionsOfAuthor(authorID)** returns all sessions of an author <br><br>*Example returns:*
-  * `{code: 0, message:"ok", {"sessionsIDs":{"s.1cz4gfd5xxu0mvc0":1}}}`
-  * `{code: 1, message:"authorID does not exist", data: null}`
-
-* **deleteAllSessionsOfGroup(groupID)** deletes all sessions of a group <br><br>*Example returns:*
-  * `{code: 0, message:"ok", data: null}`
-  * `{code: 1, message:"groupID does not exist", data: null}`
-
-* **deleteAllSessionsOfAuthor(authorID)** deletes all sessions of an author <br><br>*Example returns:*
-  * `{code: 0, message:"ok", data: null}`
+  * `{"code":0,"message":"ok","data":{"s.oxf2ras6lvhv2132":{"groupID":"5794285530","authorID":"g.akf8finncvomlqva","validUntil":2312905480}}}`
   * `{code: 1, message:"authorID does not exist", data: null}`
 
 ## Pad Content
