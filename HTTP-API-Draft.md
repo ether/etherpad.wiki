@@ -5,7 +5,7 @@ The idea is to give another application control over user and pad management. Th
 
 ## Request Format
 
-The API will be accessible via HTTP. HTTP Requests will be in the format /api/$APIVERSION/%FUNCTIONNAME%. Parameters will be a transmitted via HTTP POST. $APIVERSION is 1
+The API will be accessible via HTTP. HTTP Requests will be in the format /api/$APIVERSION/%FUNCTIONNAME%. Parameters will be a transmitted via HTTP GET. $APIVERSION is 1
 
 ## Response Format
 Responses are valid JSON in the following format:
