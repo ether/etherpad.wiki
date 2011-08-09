@@ -24,7 +24,6 @@ Responses are valid JSON in the following format:
   * **2** internal error
   * **3** no such function
   * **4** no or wrong API Key
-  * **5** no POST request
 * **message** a status message. Its ok if everything is fine, else it contains an error message
 * **data** the payload
 
