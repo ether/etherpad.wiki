@@ -95,11 +95,11 @@ Sessions can be created between a group and a author. This allows an author to a
   * `{code: 1, message:"sessionID does not exist", data: null}`
 
 * **listSessionsOfGroup(groupID)** returns all sessions of a group <br><br>*Example returns:*
-  * `{code: 0, message:"ok", data: {32: {authorID: 5, groupID: 7, validUntil: 1312201246}, 53: {authorID: 3, groupID: 2, validUntil: 1312201216}}}`
+  * `{code: 0, message:"ok", data: {"sessionsIDs":{"s.1cz4gfd5xxu0mvc0":1}}}`
   * `{code: 1, message:"groupID does not exist", data: null}`
 
 * **listSessionsOfAuthor(authorID)** returns all sessions of an author <br><br>*Example returns:*
-  * `{code: 0, message:"ok", data: {32: {authorID: 5, groupID: 7, validUntil: 1312201246}, 53: {authorID: 3, groupID: 2, validUntil: 1312201216}}}`
+  * `{code: 0, message:"ok", {"sessionsIDs":{"s.1cz4gfd5xxu0mvc0":1}}}`
   * `{code: 1, message:"authorID does not exist", data: null}`
 
 * **deleteAllSessionsOfGroup(groupID)** deletes all sessions of a group <br><br>*Example returns:*
