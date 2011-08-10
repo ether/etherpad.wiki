@@ -49,7 +49,7 @@ Pads can belong to a group. There will always be public pads that doesn't belong
 * **createGroup()** creates a new group <br><br>*Example returns:*
   * `{code: 0, message:"ok", data: {groupID: 5}}`
 
-* **getMappedGroup4(groupMapper)** this functions helps you to map your application group ids to etherpad lite group ids <br><br>*Example returns:*
+* **createGroupIfNotExistFor(groupMapper)** this functions helps you to map your application group ids to etherpad lite group ids <br><br>*Example returns:*
   * `{code: 0, message:"ok", data: {groupID: 7}}`
 
 * **deleteGroup(groupID)** deletes a group <br><br>*Example returns:*
@@ -71,7 +71,7 @@ Theses authors are bind to the attributes the users choose (color and name).
 * **createAuthor([name])** creates a new author <br><br>*Example returns:*
   * `{code: 0, message:"ok", data: {authorID: 5}}`
 
-* **getMappedAuthor4(authorMapper [, name])** this functions helps you to map your application author ids to etherpad lite author ids <br><br>*Example returns:*
+* **createAuthorIfNotExistFor(authorMapper [, name])** this functions helps you to map your application author ids to etherpad lite author ids <br><br>*Example returns:*
   * `{code: 0, message:"ok", data: {authorID: 5}}`
 
 -> can't be deleted cause this would involve scanning all the pads where this author was
