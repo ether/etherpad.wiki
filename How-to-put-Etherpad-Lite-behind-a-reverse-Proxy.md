@@ -95,3 +95,13 @@ server {
     rewrite     ^(.*)   https://$server_name$1 permanent;
 }
 ```
+### from subdirectory URL
+
+```
+    location /pad {        
+        rewrite /pad/(.*)      /$1 break;
+        proxy_pass             http://localhost:9001/;
+        proxy_set_header       Host $host;
+        proxy_buffering off;
+    }
+```
