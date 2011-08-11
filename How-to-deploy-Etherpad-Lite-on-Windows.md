@@ -18,9 +18,11 @@ run.sh (used in linux installs of Etherpad-Lite) typically downloads JQuery auto
 ## Install Software
 * Install MySQL
 * Extract Etherpad-Lite to c:\Etherpad-Lite
+* Extract the modules contained in the modules folder /tmp/datebla to c:\Etherpad-Lite\node_modules, for example the joose folder should be in c:\Etherpad-Lite\node_modules
 * Copy node.exe to c:\Etherpad-Lite\node
 * Copy JQuery to c:\Etherpad-Lite\static\js\jquery.min.js
 * Copy node_modules to c:\Etherpad-Lite\node_modules
+
 
 ## Configure Database
 Run the following commands to configure the database.  
@@ -35,7 +37,7 @@ Run the following commands to configure the database.
 
 * Grant permissions to a new database account.  Replace <user> and <password> with your own values.
 
-`grant all privileges on 'store'.* to '<user>'@'localhost' identified by '<password>';`
+`grant all privileges on store.* to '<user>'@'localhost' identified by '<password>';`
 
 `exit`
 
