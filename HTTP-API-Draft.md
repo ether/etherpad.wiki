@@ -27,6 +27,10 @@ Responses are valid JSON in the following format:
 * **message** a status message. Its ok if everything is fine, else it contains an error message
 * **data** the payload
 
+# Overview
+
+![API Overview](http://i.imgur.com/EUEhm.png)
+
 ## Data Types
 
 * **groupID**  a string, the unique id of a group. Format is g.16RANDOMCHARS, for example g.s8oes9dhwrvt0zif
