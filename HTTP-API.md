@@ -82,7 +82,7 @@ Responses are valid JSON in the following format:
 
 ## Overview
 
-![API Overview](http://i.imgur.com/EUEhm.png)
+![API Overview](http://i.imgur.com/d0nWp.png)
 
 ## Data Types
 
