@@ -5,7 +5,7 @@ The [Etherpad Lite jQuery plugin](https://github.com/johnyma22/etherpad-lite-jqu
 Include jQuery.js, include etherpad.js, assign a pad to a div. If you get confused look at the examples in index.html
 
 Example #1: Sets the pad id and puts the pad in the div
-    $('#examplePadBasic').pad({'padId':'test'});
+    <pre>$('#examplePadBasic').pad({'padId':'test'});</pre>
 
 Example #2: Sets the pad id, some more parameters and puts the pad in the div
     $('#examplePadBasic').pad({'padId':'test','showChat':'true'});
