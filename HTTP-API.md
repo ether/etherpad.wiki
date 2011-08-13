@@ -5,7 +5,7 @@ The idea is to give another application control over user and pad management. Th
 
 ## Request Format
 
-The API will be accessible via HTTP. HTTP Requests will be in the format /api/$APIVERSION/%FUNCTIONNAME%. Parameters will be a transmitted via HTTP GET. $APIVERSION is 1
+The API will be accessible via HTTP. HTTP Requests will be in the format /api/$APIVERSION/$FUNCTIONNAME. Parameters will be a transmitted via HTTP GET. $APIVERSION is 1
 
 ## Response Format
 Responses are valid JSON in the following format:
@@ -48,20 +48,20 @@ Authentication works via a token that is sent with each request as a post parame
 All functions will also be available through a node module accessable from other node.js applications.
 
 ## Groups
-Pads can belong to a group. There will always be public pads that doesn't belong to a group (or we give this group the id 0)
+Pads can belong to a group. The padID of grouppads is starting with a groupID like g.asdfasdfasdfasdf$test
 
 * **createGroup()** creates a new group <br><br>*Example returns:*
-  * `{code: 0, message:"ok", data: {groupID: 5}}`
+  * `{code: 0, message:"ok", data: {groupID: g.s8oes9dhwrvt0zif}}`
 
 * **createGroupIfNotExistsFor(groupMapper)** this functions helps you to map your application group ids to etherpad lite group ids <br><br>*Example returns:*
-  * `{code: 0, message:"ok", data: {groupID: 7}}`
+  * `{code: 0, message:"ok", data: {groupID: g.s8oes9dhwrvt0zif}}`
 
 * **deleteGroup(groupID)** deletes a group <br><br>*Example returns:*
   * `{code: 0, message:"ok", data: null}`
   * `{code: 1, message:"There is no group for this groupID", data: null}`
 
 * **listPads(groupID)** returns all pads of this group<br><br>*Example returns:*
-  * `{code: 0, message:"ok", data: {padIDs : ["3$test", "3$test2"]}`
+  * `{code: 0, message:"ok", data: {padIDs : ["g.s8oes9dhwrvt0zif$test", "g.s8oes9dhwrvt0zif$test2"]}`
   * `{code: 1, message:"There is no group for this groupID", data: null}`
 
 * **createGroupPad(groupID, padName [, text])** creates a new pad in this group <br><br>*Example returns:*
@@ -73,18 +73,18 @@ Pads can belong to a group. There will always be public pads that doesn't belong
 Theses authors are bind to the attributes the users choose (color and name). 
 
 * **createAuthor([name])** creates a new author <br><br>*Example returns:*
-  * `{code: 0, message:"ok", data: {authorID: 5}}`
+  * `{code: 0, message:"ok", data: {authorID: a.s8oes9dhwrvt0zif}}`
 
 * **createAuthorIfNotExistsFor(authorMapper [, name])** this functions helps you to map your application author ids to etherpad lite author ids <br><br>*Example returns:*
-  * `{code: 0, message:"ok", data: {authorID: 5}}`
+  * `{code: 0, message:"ok", data: {authorID: a.s8oes9dhwrvt0zif}}`
 
 -> can't be deleted cause this would involve scanning all the pads where this author was
 
 ## Session
-Sessions can be created between a group and a author. This allows an author to access more than one group. The sessionID will be set as a cookie to the client and is valid until a certian date.
+Sessions can be created between a group and an author. This allows an author to access more than one group. The sessionID will be set as a cookie to the client and is valid until a certain date. Only users with a valid session for this group, can access group pads. You can create a session after you authenticated the user at your web application, to give them access to the pads. You should save the sessionID of this session and delete it after the user logged out
 
 * **createSession(groupID, authorID, validUntil)** creates a new session <br><br>*Example returns:*
-  * `{code: 0, message:"ok", data: {sessionID: 5}}`
+  * `{code: 0, message:"ok", data: {sessionID: s.s8oes9dhwrvt0zif}}`
   * `{code: 1, message:"groupID doesn't exist", data: null}`
   * `{code: 1, message:"authorID doesn't exist", data: null}`
   * `{code: 1, message:"validUntil is in the past", data: null}`
@@ -94,15 +94,15 @@ Sessions can be created between a group and a author. This allows an author to a
   * `{code: 1, message:"sessionID does not exist", data: null}`
 
 * **getSessionInfo(sessionID)** returns informations about a session <br><br>*Example returns:*
-  * `{code: 0, message:"ok", data: {authorID: 5, groupID: 7, validUntil: 1312201246}}`
+  * `{code: 0, message:"ok", data: {authorID: "a.s8oes9dhwrvt0zif", groupID: g.s8oes9dhwrvt0zif, validUntil: 1312201246}}`
   * `{code: 1, message:"sessionID does not exist", data: null}`
 
 * **listSessionsOfGroup(groupID)** returns all sessions of a group <br><br>*Example returns:*
-  * `{"code":0,"message":"ok","data":{"s.oxf2ras6lvhv2132":{"groupID":"5794285530","authorID":"g.akf8finncvomlqva","validUntil":2312905480}}}`
+  * `{"code":0,"message":"ok","data":{"s.oxf2ras6lvhv2132":{"groupID":"g.s8oes9dhwrvt0zif","authorID":"a.akf8finncvomlqva","validUntil":2312905480}}}`
   * `{code: 1, message:"groupID does not exist", data: null}`
 
 * **listSessionsOfAuthor(authorID)** returns all sessions of an author <br><br>*Example returns:*
-  * `{"code":0,"message":"ok","data":{"s.oxf2ras6lvhv2132":{"groupID":"5794285530","authorID":"g.akf8finncvomlqva","validUntil":2312905480}}}`
+  * `{"code":0,"message":"ok","data":{"s.oxf2ras6lvhv2132":{"groupID":"g.s8oes9dhwrvt0zif","authorID":"a.akf8finncvomlqva","validUntil":2312905480}}}`
   * `{code: 1, message:"authorID does not exist", data: null}`
 
 ## Pad Content
@@ -134,7 +134,7 @@ Group pads are normal pads, but with the name schema GROUPID$PADNAME. A security
   * `{code: 1, message:"padID does not exist", data: null}`
 
 * **getReadOnlyID(padID)** returns the read only link of a pad <br><br>*Example returns:*
-  * `{code: 0, message:"ok", data: {readOnlyID: "xfukdtaw14"}}`
+  * `{code: 0, message:"ok", data: {readOnlyID: "r.s8oes9dhwrvt0zif"}}`
   * `{code: 1, message:"padID does not exist", data: null}`
 
 * **setPublicStatus(padID, publicStatus)** sets a boolean for the public status of a pad <br><br>*Example returns:*
@@ -155,7 +155,7 @@ Group pads are normal pads, but with the name schema GROUPID$PADNAME. A security
 
 ## Examples
 
-[brackets] are the parameters passed via HTTP POST.
+[brackets] are the parameters passed via HTTP GET.
 
 ### Example 1
 
@@ -165,23 +165,23 @@ Portal maps the internal userid to an etherpad author.
 
 > Request: http://pad.domain/api/getMappedAuthor4 [apikey=secret,authorMapper=7] 
 > 
-> Response: `{code: 0, message:"ok", data: {authorID: g.s8oes9dhwrvt0zif}}`
+> Response: `{code: 0, message:"ok", data: {authorID: a.s8oes9dhwrvt0zif}}`
 
 Portal maps the internal userid to an etherpad group:
 
 > Request: http://pad.domain/api/getMappedGroup4 [apikey=secret,groupMapper=7] 
 > 
-> Response: `{code: 0, message:"ok", data: {groupID: 72}}`
+> Response: `{code: 0, message:"ok", data: {groupID: g.s8oes9dhwrvt0zif}}`
 
 Portal creates a pad in the userGroup
 
-> Request: http://pad.domain/api/createPad [apikey=secret,groupID=72, padName"samplePad", text="This is the first sentence in the pad."] 
+> Request: http://pad.domain/api/createPad [apikey=secret,groupID=g.s8oes9dhwrvt0zif, padName"samplePad", text="This is the first sentence in the pad."] 
 > 
 > Response: `{code: 0, message:"ok", data: null}`
 
 Portal starts the session for the user on the group:
 
-> Request: http://pad.domain/api/createSession [apikey=secret,groupID=72, authorID=ExampleUser, validUntil=1312201246]
+> Request: http://pad.domain/api/createSession [apikey=secret,groupID=g.s8oes9dhwrvt0zif, authorID=a.s8oes9dhwrvt0zif, validUntil=1312201246]
 > 
 > Response: `{"data":{"sessionID": "s.s8oes9dhwrvt0zif"}}`
 
@@ -193,7 +193,7 @@ A portal (such as WordPress) wants to transform the contents of a pad that multi
 
 Portal retrieves the contents of the pad for entry into the db as a blog post:
 
-> Request: http://pad.domain/api/getText [apikey=secret,padID=7$123] 
+> Request: http://pad.domain/api/getText [apikey=secret,padID=g.s8oes9dhwrvt0zif$123] 
 > 
 > Response: `{code: 0, message:"ok", data: {text:"Welcome Text"}}`
 
