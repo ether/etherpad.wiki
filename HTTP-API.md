@@ -58,7 +58,7 @@ Portal submits content into new blog post
 
 ## Request Format
 
-The API will be accessible via HTTP. HTTP Requests will be in the format /api/$APIVERSION/$FUNCTIONNAME. Parameters will be a transmitted via HTTP GET. $APIVERSION is 1
+The API is accessible via HTTP. HTTP Requests are in the format /api/$APIVERSION/$FUNCTIONNAME. Parameters are transmitted via HTTP GET. $APIVERSION is 1
 
 ## Response Format
 Responses are valid JSON in the following format:
