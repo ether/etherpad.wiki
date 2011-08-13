@@ -1,6 +1,6 @@
 # HTTP API
 
-## What is this API?
+## What can I do with this API?
 The API gives another web application control of the pads. The basic functions are
 
 * create/delete pads 
