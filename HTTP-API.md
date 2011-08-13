@@ -1,4 +1,4 @@
-# HTTP API Draft
+# HTTP API
 
 ## What is this API?
 The API gives another web application control of the pads. The basic functions are
