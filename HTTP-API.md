@@ -1,7 +1,59 @@
 # HTTP API Draft
 
-## What is this API?!
-The idea is to give another application control over user and pad management. This would allow Etherpad-Lite to be embedded as a plug-in to existing systems. The system can keep there user management and authentication and can map it via api to etherpad lite.
+## What is this API?
+The API gives another web application control of the pads. The basic functions are
+* create/delete pads 
+* grant/forbid access to pads
+* get/set pad content
+
+The API is designed in a way, so you can reuse your existing user system with their permissions, and map it to etherpad lite. Means: Your web application still has to do authentication, but you can tell etherpad lite via the api, which visitors should get which permissions. This allows etherpad lite to fit into any web application and extend it with real-time functionality. You can embed the pads via an iframe into your website
+
+## Examples
+
+### Example 1
+
+A portal (such as WordPress) wants to give a user access to a new pad. Let's assume the user have the internal id 7 and his name is michael. 
+
+Portal maps the internal userid to an etherpad author. 
+
+> Request: http://pad.domain/api/1/getMappedAuthor4?apikey=secret&authorMapper=7
+> 
+> Response: `{code: 0, message:"ok", data: {authorID: "a.s8oes9dhwrvt0zif"}}`
+
+Portal maps the internal userid to an etherpad group:
+
+> Request: http://pad.domain/api/getMappedGroup4 [apikey=secret,groupMapper=7] 
+> 
+> Response: `{code: 0, message:"ok", data: {groupID: "g.s8oes9dhwrvt0zif"}}`
+
+Portal creates a pad in the userGroup
+
+> Request: http://pad.domain/api/createPad [apikey=secret,groupID=g.s8oes9dhwrvt0zif, padName"samplePad", text="This is the first sentence in the pad."] 
+> 
+> Response: `{code: 0, message:"ok", data: null}`
+
+Portal starts the session for the user on the group:
+
+> Request: http://pad.domain/api/1/createSession?apikey=secret&groupID=g.s8oes9dhwrvt0zif&authorID=a.s8oes9dhwrvt0zif&validUntil=1312201246
+> 
+> Response: `{"data":{"sessionID": "s.s8oes9dhwrvt0zif"}}`
+
+Portal places the cookie "sessionID" with the given value on the client and creates an iframe including the pad.
+
+### Example 2
+
+A portal (such as WordPress) wants to transform the contents of a pad that multiple admins edited into a blog post.
+
+Portal retrieves the contents of the pad for entry into the db as a blog post:
+
+> Request: http://pad.domain/api/getText [apikey=secret,padID=g.s8oes9dhwrvt0zif$123] 
+> 
+> Response: `{code: 0, message:"ok", data: {text:"Welcome Text"}}`
+
+Portal submits content into new blog post
+
+> Portal.AddNewBlog(content)
+>
 
 ## Request Format
 
@@ -73,10 +125,10 @@ Pads can belong to a group. The padID of grouppads is starting with a groupID li
 Theses authors are bind to the attributes the users choose (color and name). 
 
 * **createAuthor([name])** creates a new author <br><br>*Example returns:*
-  * `{code: 0, message:"ok", data: {authorID: a.s8oes9dhwrvt0zif}}`
+  * `{code: 0, message:"ok", data: {authorID: "a.s8oes9dhwrvt0zif"}}`
 
 * **createAuthorIfNotExistsFor(authorMapper [, name])** this functions helps you to map your application author ids to etherpad lite author ids <br><br>*Example returns:*
-  * `{code: 0, message:"ok", data: {authorID: a.s8oes9dhwrvt0zif}}`
+  * `{code: 0, message:"ok", data: {authorID: "a.s8oes9dhwrvt0zif"}}`
 
 -> can't be deleted cause this would involve scanning all the pads where this author was
 
@@ -84,7 +136,7 @@ Theses authors are bind to the attributes the users choose (color and name).
 Sessions can be created between a group and an author. This allows an author to access more than one group. The sessionID will be set as a cookie to the client and is valid until a certain date. Only users with a valid session for this group, can access group pads. You can create a session after you authenticated the user at your web application, to give them access to the pads. You should save the sessionID of this session and delete it after the user logged out
 
 * **createSession(groupID, authorID, validUntil)** creates a new session <br><br>*Example returns:*
-  * `{code: 0, message:"ok", data: {sessionID: s.s8oes9dhwrvt0zif}}`
+  * `{code: 0, message:"ok", data: {sessionID: "s.s8oes9dhwrvt0zif"}}`
   * `{code: 1, message:"groupID doesn't exist", data: null}`
   * `{code: 1, message:"authorID doesn't exist", data: null}`
   * `{code: 1, message:"validUntil is in the past", data: null}`
@@ -152,52 +204,3 @@ Group pads are normal pads, but with the name schema GROUPID$PADNAME. A security
 * **isPasswordProtected(padID)** returns true or false <br><br>*Example returns:*
   * `{code: 0, message:"ok", data: {passwordProtection: true}}`
   * `{code: 1, message:"padID does not exist", data: null}`
-
-## Examples
-
-[brackets] are the parameters passed via HTTP GET.
-
-### Example 1
-
-A portal (such as WordPress) wants to give a user access to a new pad. Let's assume the user have the internal id 7 and his name is michael. 
-
-Portal maps the internal userid to an etherpad author. 
-
-> Request: http://pad.domain/api/getMappedAuthor4 [apikey=secret,authorMapper=7] 
-> 
-> Response: `{code: 0, message:"ok", data: {authorID: a.s8oes9dhwrvt0zif}}`
-
-Portal maps the internal userid to an etherpad group:
-
-> Request: http://pad.domain/api/getMappedGroup4 [apikey=secret,groupMapper=7] 
-> 
-> Response: `{code: 0, message:"ok", data: {groupID: g.s8oes9dhwrvt0zif}}`
-
-Portal creates a pad in the userGroup
-
-> Request: http://pad.domain/api/createPad [apikey=secret,groupID=g.s8oes9dhwrvt0zif, padName"samplePad", text="This is the first sentence in the pad."] 
-> 
-> Response: `{code: 0, message:"ok", data: null}`
-
-Portal starts the session for the user on the group:
-
-> Request: http://pad.domain/api/createSession [apikey=secret,groupID=g.s8oes9dhwrvt0zif, authorID=a.s8oes9dhwrvt0zif, validUntil=1312201246]
-> 
-> Response: `{"data":{"sessionID": "s.s8oes9dhwrvt0zif"}}`
-
-Portal places the cookie "sessionID" with the given value on the client and creates an iframe including the pad.
-
-### Example 2
-
-A portal (such as WordPress) wants to transform the contents of a pad that multiple admins edited into a blog post.
-
-Portal retrieves the contents of the pad for entry into the db as a blog post:
-
-> Request: http://pad.domain/api/getText [apikey=secret,padID=g.s8oes9dhwrvt0zif$123] 
-> 
-> Response: `{code: 0, message:"ok", data: {text:"Welcome Text"}}`
-
-Portal submits content into new blog post
-
-> Portal.AddNewBlog(content)
->
