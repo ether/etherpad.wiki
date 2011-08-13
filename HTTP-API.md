@@ -80,7 +80,7 @@ Responses are valid JSON in the following format:
 * **message** a status message. Its ok if everything is fine, else it contains an error message
 * **data** the payload
 
-# Overview
+## Overview
 
 ![API Overview](http://i.imgur.com/EUEhm.png)
 
@@ -99,6 +99,8 @@ Authentication works via a token that is sent with each request as a post parame
 ## Node Interoperability
 
 All functions will also be available through a node module accessable from other node.js applications.
+
+# API Functions
 
 ## Groups
 Pads can belong to a group. The padID of grouppads is starting with a groupID like g.asdfasdfasdfasdf$test
