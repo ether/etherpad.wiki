@@ -1,8 +1,7 @@
 #TODO
 ##IMPORTANT TODOS
 
-* Import/Export to and from different document types via AbiWord
-* Create a rest api
+* Create a rest api (80% done)
 
 ##NICE TO HAVE
 
