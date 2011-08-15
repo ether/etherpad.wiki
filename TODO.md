@@ -16,4 +16,4 @@ Feel free to add a +1/-1 with your name if you like or dislike the idea
 * Ability to hide authorship colors like in EP
 * Delete pads
 * Search all pads on the server
-* implement Multimedia (Videos, Pictures, Audio)
+* implement Multimedia (Video/Audio player, Pictures)
