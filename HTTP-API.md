@@ -103,7 +103,7 @@ All functions will also be available through a node module accessable from other
 ## JSONP
 
 The API provides _JSONP_ support to allow requests from a server in a different domain.
-Simply add `&jsonp=$FUNCTIONNAME` to the API call.
+Simply add `&jsonp=?` to the API call.
 
 Example usage: http://api.jquery.com/jQuery.getJSON/
 
