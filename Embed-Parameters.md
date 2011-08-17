@@ -8,7 +8,7 @@ If you cut and paste this into any webpage (between the body tags) then etherpad
 __Example__  
 `<iframe src='http://pad.test.de/p/123?showChat=false&showLineNumbers=false' width=600 height=400></iframe>`
 
-The above code will hide the chat AND the line numbers and force the user to be 'Charlie Patton'.
+The above code will hide the chat AND the line numbers.
 
 ## Parameter List
 
