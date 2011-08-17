@@ -100,6 +100,10 @@ Authentication works via a token that is sent with each request as a post parame
 
 All functions will also be available through a node module accessable from other node.js applications.
 
+## JSONP
+
+You can do api calls with jsonp. Add &jsonp=FUNCTIONNAME to the api call
+
 # API Functions
 
 ## Groups
