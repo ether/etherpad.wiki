@@ -2,7 +2,7 @@ You can easily embed your etherpad-lite into any webpage by using the embed tag 
 
 `<iframe src='http://www.someurl.net:9001/p/123' width=600 height=400>`
 
-If you cut and paste this into any webpage (between the body tags) then etherpad-lite will 'magically' appear. You will also need to close this code with '</iframe> or else your page might have unpredictable rendering issues. 
+If you cut and paste this into any webpage (between the body tags) then etherpad-lite will 'magically' appear. You will also need to close this code with `</iframe>` or else your page might have unpredictable rendering issues. 
 
 In addition to this it is possible to customise the embedded pad by appending parameters to the url like so:
 
