@@ -12,9 +12,9 @@ The above code will hide the chat AND the line numbers and force the user to be 
 
 ## Parameter List
 
+* `showLineNumbers` : false/true
 * `showControls` : false/true
 * `showChat` : false/true
 * `useMonospaceFont` : false/true
-  
-
+* `userName` : string
 
