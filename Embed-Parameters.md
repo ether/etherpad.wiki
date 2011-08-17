@@ -8,7 +8,7 @@ In addition to this it is possible to customise the embedded pad by appending pa
 
 `<iframe src='http://www.someurl.net:9001/p/123?showChat=false&userName=CharliePatton&showLineNumbers=false' width=600 height=400></iframe>`
 
-The above code will hide the line numbers and force the user to be 'Charlie Patton'. Other parameters include:
+The above code will hide the chat AND the line numbers and force the user to be 'Charlie Patton'. Other parameters include:
 
 showControls : false/true
 showChat' : false/true
