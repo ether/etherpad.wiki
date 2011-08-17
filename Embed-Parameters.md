@@ -11,7 +11,9 @@ In addition to this it is possible to customise the embedded pad by appending pa
 The above code will hide the chat AND the line numbers and force the user to be 'Charlie Patton'. Other parameters include:
 
 showControls : false/true
+
 showChat' : false/true
+
 useMonospaceFont' : false/true
   
 
