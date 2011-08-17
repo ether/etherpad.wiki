@@ -128,4 +128,4 @@ BUT: If you have multiple sites hosted on that IIS, make sure to add conditions 
 
 Finally, in action, I used "forward to server farm" with schema "http://", Serverfarm "the one I created before" and Path "/{R:0}". That's it.
 
-For me, this worked both with http and https.
+For me, this worked both with HTTP and HTTPS.
