@@ -16,3 +16,4 @@ Feel free to add a +1/-1 with your name if you like or dislike the idea
 * Delete pads
 * Search all pads on the server
 * implement Multimedia (Video/Audio player, Pictures)
+* Add teampads
