@@ -117,3 +117,39 @@ script
                         2>> /var/log/etherpad-lite/error.log
 end script
 ```
+
+##Mac OS-X (launchd)
+
+1. Create a user and a group called etherpad
+2. Create a log folder for the service /var/log/etherpad-lite
+3. Ensure the etherpad user has full access to the log and the git folder
+4. Copy following property list file as org.etherpad.etherpad-lite.plist to /Library/LaunchDaemons/. You might want to edit the paths and also configure the runSafe script in your git folder to ensure you get email notifications if there are problems with the applications
+5. Load into launchd: `sudo launchctl load /Library/LaunchDaemons/org.etherpad.etherpad-lite.plist`
+
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>KeepAlive</key>
+	<true/>
+	<key>Label</key>
+	<string>org.etherpad.etherpad-lite</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>/usr/local/etherpad-lite/bin/safeRun.sh</string>
+		<string>/var/log/etherpad-lite/etherpad.log</string>
+	</array>
+	<key>RunAtLoad</key>
+	<true/>
+	<key>StandardOutPath</key>
+	<string>/var/log/etherpad-lite/etherpad.log</string>
+	<key>StandardErrorPath</key>
+	<string>/var/log/etherpad-lite/etherpad-error.log</string>
+	<key>UserName</key>
+	<string>etherpad</string>
+	<key>GroupName</key>
+	<string>etherpad</string>
+</dict>
+</plist>
+```
