@@ -103,10 +103,8 @@ To restrict access only to a specific usergroup save the next listing to
 If you don't want to restrict access to specific group delete
 
 ```xml
-	<key>includeFiles</key>
-	<array>		<!-- Include files are activated in virtual host when webapp is started -->
-		<string>/etc/apache2/httpd_etherpad.conf</string>
-	</array>
+	<string>/etc/apache2/httpd_etherpad.conf</string>
+
 ```
 from /etc/apache2/webapps/org.etherpad.etherpad-lite.plist 
 
