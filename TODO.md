@@ -13,7 +13,7 @@ Feel free to add a +1/-1 with your name if you like or dislike the idea
 * Syntax highligther plugin: processing, c, ruby, js, ... (+1 0ip, +1 scanferla) (http://softwaremaniacs.org/soft/highlight/en/ !?)
 * Create tests and may some kind of code style checker
 * Ability to hide authorship colors like in EP
-* Delete pads
-* Search all pads on the server (+1 0ip) => Adminpanel (+1 0ip)
+* Delete pads (+1 toco)
+* Search all pads on the server (+1 0ip) => Adminpanel (+1 0ip, +1 toco)
 * implement Multimedia (Video/Audio player, Pictures)
 * Add teampads
