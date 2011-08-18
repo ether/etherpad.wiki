@@ -37,6 +37,78 @@ Feel free to add your own config examples. We recommend using Nginx or Lighttpd,
     </VirtualHost>
 </IfModule>
 ```
+### Mac OS-X Lion Server webapp
+
+/etc/apache2/webapps/org.etherpad.etherpad-lite.plist 
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+
+<!-- See man pages for webapp.plist(5) and webappctl(8) for information about this example webapp.plist -->
+
+<plist version="1.0">
+<dict> 
+	<key>includeFiles</key>
+	<array>		<!-- Include files are activated in virtual host when webapp is started -->
+		<string>/etc/apache2/httpd_etherpad.conf</string>
+	</array>
+	<key>launchKeys</key>
+	<array>		<!-- Launchd plists in /System/Library/LaunchDaemons are loaded when webapp is started -->
+<!--		<string>com.example.mywebapp</string> -->
+	</array>
+	<key>name</key>
+	<string>org.etherpad.etherpad-lite</string>
+	<key>proxies</key>		<!-- ProxyPass/ProxyPassReverse directives are activated when webapp is started -->
+	<dict>
+		<key>/etherpad</key>		<!-- Sets up a reverse proxy -->
+		<dict>
+			<key>path</key>
+			<string>/etherpad</string>
+			<key>urls</key>		<!-- URLs comprise a proxy_balancer group -->
+			<array>
+				<string>http://localhost:9001</string>
+			</array>
+		</dict>
+	</dict>
+	<key>requiredModuleNames</key>
+	<array>		<!-- Apache plugin modules are enabled when webapp is started -->
+		<string>proxy_module</string>
+	</array>
+        <key>requiredWebAppNames</key>
+        <array>         <!-- Required web apps are started when this webapp is started -->
+<!--                <string>com.example.webapp.myotherwebapp</string> -->
+        </array>
+
+	<key>sslPolicy</key>	<!-- Determines webapp SSL behavior -->
+	<integer>0</integer>	<!-- 0: default, UseSSLWhenEnabled -->
+			<!-- 1:	UseSSLAlways -->
+			<!-- 2:	UseSSLOnlyWhenCertificateIsTrustable -->
+			<!-- 3:	UseSSLNever -->
+			<!-- 4:	UseSSLAndNonSSL -->
+</dict>
+</plist>
+```
+To restrict access only to a specific usergroup save the next listing to
+/etc/apache2/httpd_etherpad.conf
+
+```apache
+<Location "/etherpad">
+	AuthType Digest
+	AuthName "Access Etherpad-Lite"
+	Require group etherpad_users
+</Location>
+```
+
+If you don't want to restrict access to specific group delete
+
+```xml
+	<key>includeFiles</key>
+	<array>		<!-- Include files are activated in virtual host when webapp is started -->
+		<string>/etc/apache2/httpd_etherpad.conf</string>
+	</array>
+```
+from /etc/apache2/webapps/org.etherpad.etherpad-lite.plist 
 
 ## Lighttpd
 
