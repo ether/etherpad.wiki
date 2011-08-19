@@ -18,3 +18,4 @@ Feel free to add a +1/-1 with your name if you like or dislike the idea
 * implement Multimedia (Video/Audio player, Pictures)
 * Add teampads
 * Interpage links, so etherpad becomes a wiki
+* Display authors in timeslider
