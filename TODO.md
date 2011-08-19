@@ -16,6 +16,7 @@ Feel free to add a +1/-1 with your name if you like or dislike the idea
 * Delete pads (+1 toco)
 * Search all pads on the server (+1 0ip) => Adminpanel (+1 0ip, +1 toco)
 * implement Multimedia (Video/Audio player, Pictures) (+1 0ip)
+* Tables (+999 0ip)
 * Add teampads
 * Interpage links, so etherpad becomes a wiki
 * Display authors in timeslider
