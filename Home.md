@@ -13,4 +13,3 @@
 * [FAQ](https://github.com/Pita/etherpad-lite/wiki/FAQ) 
 * [API](https://github.com/Pita/etherpad-lite/wiki/HTTP-API)
 * [TODO](https://github.com/Pita/etherpad-lite/wiki/TODO)
-* [jQuery Plugin](https://github.com/Pita/etherpad-lite/wiki/How-to-use-Etherpad-Lite-with-jQuery)
