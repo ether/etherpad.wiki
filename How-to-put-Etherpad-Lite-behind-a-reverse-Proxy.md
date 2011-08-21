@@ -37,7 +37,7 @@ Feel free to add your own config examples. We recommend using Nginx or Lighttpd,
     </VirtualHost>
 </IfModule>
 ```
-### Mac OS-X Lion Server webapp
+## Mac OS-X Lion Server webapp
 
 /etc/apache2/webapps/org.etherpad.etherpad-lite.plist 
 
