@@ -13,13 +13,14 @@ Feel free to add a +1/-1 with your name if you like or dislike the idea
 * Syntax highligther plugin: processing, c, ruby, js, ... (+1 0ip, +1 scanferla) (http://softwaremaniacs.org/soft/highlight/en/ !?)
 * Create tests and may some kind of code style checker
 * Ability to hide authorship colors like in EP
-* Delete pads (+1 toco)
-* Search all pads on the server (+1 0ip) => Adminpanel (+1 0ip, +1 toco)
-* implement Multimedia (Video/Audio player, Pictures) (+1 0ip, +1 Maja88)
+* Delete pads (+1 toco,+1 devoutskeptic)
+* Search all pads on the server (+1 0ip) => Adminpanel (+1 0ip, +1 toco, +1 devoutskeptic)
+* implement Multimedia (Video/Audio player, Pictures) (+1 0ip, +1 Maja88, +1 devoutskeptic)
 * Tables (+1 0ip)
 * Add teampads
 * Interpage links, so etherpad becomes a wiki
-* Display authors in timeslider
+* Display authors in timeslider (+1 devoutskeptic)
 * Password protected pads (+1 0ip)
 * PhpBB3 Connection/User Sync
 * Joomla Connection/User Sync
+* Anchors for in-doc linking (+1 devoutskeptic)
