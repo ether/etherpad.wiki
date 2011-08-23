@@ -1,7 +1,8 @@
 #TODO
 ##IMPORTANT TODOS
 
-* Create a rest api (80% done)
+* JSON API (99% done)
+* Plugin support
 
 ##NICE TO HAVE / WISHLIST
 
