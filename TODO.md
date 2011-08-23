@@ -3,7 +3,7 @@
 
 * Create a rest api (80% done)
 
-##NICE TO HAVE
+##NICE TO HAVE / WISHLIST
 
 Feel free to add a +1/-1 with your name if you like or dislike the idea
 
