@@ -1,8 +1,7 @@
 #TODO
 ##IMPORTANT TODOS
 
-* JSON API (99% done)
-* Plugin support
+-- please don't touch this part, Pita 
 
 ##NICE TO HAVE / WISHLIST
 
