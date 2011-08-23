@@ -1,3 +1,10 @@
+## General
+
+* [Sites that run Etherpad Lite](https://github.com/Pita/etherpad-lite/wiki/Sites-that-run-Etherpad-Lite)
+* [FAQ](https://github.com/Pita/etherpad-lite/wiki/FAQ) 
+* [API](https://github.com/Pita/etherpad-lite/wiki/HTTP-API)
+* [TODO](https://github.com/Pita/etherpad-lite/wiki/TODO)
+
 ## How to's
 
 * [How to deploy Etherpad Lite as a service](https://github.com/Pita/etherpad-lite/wiki/How-to-deploy-Etherpad-Lite-as-a-service)
@@ -7,10 +14,3 @@
 * [How to use Etherpad Lite with MySQL](https://github.com/Pita/etherpad-lite/wiki/How-to-use-Etherpad-Lite-with-MySQL)
 * [Embed Parameters](https://github.com/Pita/etherpad-lite/wiki/Embed-Parameters)
 * [How to migrate the database from Etherpad to Etherpad Lite](https://github.com/Pita/etherpad-lite/wiki/How-to-migrate-the-database-from-Etherpad-to-Etherpad-Lite)
-
-## General
-
-* [Sites that run Etherpad Lite](https://github.com/Pita/etherpad-lite/wiki/Sites-that-run-Etherpad-Lite)
-* [FAQ](https://github.com/Pita/etherpad-lite/wiki/FAQ) 
-* [API](https://github.com/Pita/etherpad-lite/wiki/HTTP-API)
-* [TODO](https://github.com/Pita/etherpad-lite/wiki/TODO)
