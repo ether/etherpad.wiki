@@ -25,3 +25,4 @@ Feel free to add a +1/-1 with your name if you like or dislike the idea
 * PhpBB3 Connection/User Sync
 * Joomla Connection/User Sync
 * Anchors for in-doc linking (+1 devoutskeptic)
+* Encrypted pads (gui) (+1 0ip)
