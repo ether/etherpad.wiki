@@ -2,6 +2,6 @@
 * http://pitapoison.de:9001/
 * http://pad.factor.cc/ or https://factor.cc/pad/ (SSL)
 * http://beta.primarypad.com/
-* http://pad.masch.it/ or https://pad.masch.it (SSL)
+* http://pad.masch.it/ or https://pad.masch.it (SSL, untrusted)
 * http://willyou.typewith.me/
-* https://pad.tem.li/
+* https://pad.tem.li/ (SSL, untrusted)
