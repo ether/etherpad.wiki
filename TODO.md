@@ -11,7 +11,8 @@ Feel free to add a +1/-1 with your name if you like or dislike the idea
 * Create a one line install script, like npm has
 * Import/Export in native JSON with full pad history & authordata
 * Plugin system for etherpad lite (+1 themasch,+1 sciflow,+1 woodypl)
-* Syntax highligther plugin: processing, c, ruby, js, ... (+1 0ip, +1 scanferla) (http://softwaremaniacs.org/soft/highlight/en/ !?)
+* Syntax highligther plugin: processing, c, ruby, js, ... (+1 0ip, +1 scanferla)
+    * http://code.google.com/p/google-code-prettify/ (easy to integrate and to customize, lightweight)
 * Create tests and may some kind of code style checker
 * Ability to hide authorship colors like in EP
 * Delete pads (+1 toco,+1 devoutskeptic)
