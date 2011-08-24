@@ -15,13 +15,13 @@ Feel free to add a +1/-1 with your name if you like or dislike the idea
 * Create tests and may some kind of code style checker
 * Ability to hide authorship colors like in EP
 * Delete pads (+1 toco,+1 devoutskeptic)
-* Manage all pads on the server => Adminpanel (+1 0ip, +1 toco, +1 devoutskeptic)
+* Manage all pads on the server => Adminpanel (+1 0ip, +1 toco, +1 devoutskeptic, +1 Maja88)
 * implement Multimedia (Video/Audio player, Pictures) (+1 0ip, +1 Maja88, +1 devoutskeptic)
 * Tables (+1 0ip)
 * Add teampads
 * Interpage links, so etherpad becomes a wiki
 * Display authors in timeslider (+1 devoutskeptic)
 * Password protected / encrypted pads (+1 0ip, +1 jcharaoui)
-* PhpBB3 Connection/User Sync (+1 jcharaoui)
+* PhpBB3 Connection/User Sync (+1 jcharaoui, +1 Maja88)
 * Joomla Connection/User Sync
 * Anchors for in-doc linking (+1 devoutskeptic, +1 jcharaoui)
