@@ -15,7 +15,7 @@ Feel free to add a +1/-1 with your name if you like or dislike the idea
 * Create tests and may some kind of code style checker
 * Ability to hide authorship colors like in EP
 * Delete pads (+1 toco,+1 devoutskeptic)
-* Search all pads on the server (+1 0ip) => Adminpanel (+1 0ip, +1 toco, +1 devoutskeptic)
+* Manage all pads on the server => Adminpanel (+1 0ip, +1 toco, +1 devoutskeptic)
 * implement Multimedia (Video/Audio player, Pictures) (+1 0ip, +1 Maja88, +1 devoutskeptic)
 * Tables (+1 0ip)
 * Add teampads
