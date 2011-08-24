@@ -21,7 +21,7 @@ Feel free to add a +1/-1 with your name if you like or dislike the idea
 * Add teampads
 * Interpage links, so etherpad becomes a wiki
 * Display authors in timeslider (+1 devoutskeptic)
-* Password protected / encrypted pads (+1 0ip)
-* PhpBB3 Connection/User Sync
+* Password protected / encrypted pads (+1 0ip, +1 jcharaoui)
+* PhpBB3 Connection/User Sync (+1 jcharaoui)
 * Joomla Connection/User Sync
-* Anchors for in-doc linking (+1 devoutskeptic)
+* Anchors for in-doc linking (+1 devoutskeptic, +1 jcharaoui)
