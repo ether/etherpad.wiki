@@ -1,4 +1,4 @@
-Feel free to add your own config examples. We recommend using Nginx or Lighttpd, cause they can handle multiple connections much better than Apache
+Feel free to add your own config examples. We recommend using Nginx, cause it can handle multiple connections much better than Apache
 
 ## Apache
 
@@ -110,6 +110,8 @@ from /etc/apache2/webapps/org.etherpad.etherpad-lite.plist
 
 ## Lighttpd
 
+**We know that there is a problem with Lighttpd and socket.io. At the moment it doesn't work with lighttpd :/ **
+
 ### Simple Reverse Proxy
 
 ```lighttpd
@@ -129,8 +131,6 @@ Additional information:
 http://redmine.lighttpd.net/wiki/lighttpd/Docs:ModProxy
 
 ## Nginx
-
-There is a known problem with nginx and socket.io, this pull request fixes it -> https://github.com/LearnBoost/socket.io/pull/401
 
 ### Https only
 
