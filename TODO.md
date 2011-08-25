@@ -20,6 +20,7 @@ Feel free to add a +1/-1 with your name if you like or dislike the idea
 * Tables (+1 0ip)
 * Add teampads
 * Interpage links, so etherpad becomes a wiki
+    * RSS Feed for updates (e.g. the 10 most recent pages)
 * Display authors in timeslider (+1 devoutskeptic)
 * Password protected / encrypted pads (+1 0ip, +1 jcharaoui)
 * PhpBB3 Connection/User Sync (+1 jcharaoui, +1 Maja88)
