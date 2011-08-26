@@ -14,11 +14,11 @@ Feel free to add a +1/-1 with your name if you like or dislike the idea
     * http://code.google.com/p/google-code-prettify/ (easy to integrate and to customize, lightweight)
 * Create tests and may some kind of code style checker
 * Ability to hide authorship colors like in EP
-* Delete pads (+1 toco,+1 devoutskeptic)
+* Delete pads (+1 toco,+1 devoutskeptic, +1 Masses-Fallacy)
 * Manage all pads on the server => Adminpanel (+1 0ip, +1 toco, +1 devoutskeptic, +1 Maja88)
 * implement Multimedia (Video/Audio player, Pictures) (+1 0ip, +1 Maja88, +1 devoutskeptic)
 * Tables (+1 0ip)
-* Add teampads
+* Add teampads/private pads/pro pads, like in the original Etherpad.
 * Interpage links, so etherpad becomes a wiki
     * RSS Feed for updates (e.g. the 10 most recent pages)
 * Display authors in timeslider (+1 devoutskeptic)
