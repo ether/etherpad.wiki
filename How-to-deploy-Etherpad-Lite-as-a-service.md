@@ -99,22 +99,23 @@ start on network
 stop on runlevel [!2345]
 
 env EPHOME=/usr/local/etherpad-lite
+env EPLOGS=/var/log/etherpad-lite
 env EPUSER=nobody
 
 pre-start script
     chdir $EPHOME
-    mkdir /var/log/etherpad-lite               ||true
-    chown $EPUSER:admin /var/log/etherpad-lite ||true
-    chmod 0755 /var/log/etherpad-lite          ||true
+    mkdir $EPLOGS                              ||true
+    chown $EPUSER:admin $EPLOGS                ||true
+    chmod 0755 $EPLOGS                         ||true
     chown -R $EPUSER:admin $EPHOME/var         ||true
-    bin/installDeps.sh >> /var/log/etherpad-lite/error.log || { stop; exit 1; }
+    bin/installDeps.sh >> $EPLOGS/error.log || { stop; exit 1; }
 end script
 
 script
   cd $EPHOME/node
   exec su -s /bin/sh -c 'exec "$0" "$@"' $EPUSER node server.js \
-                        >> /var/log/etherpad-lite/access.log \
-                        2>> /var/log/etherpad-lite/error.log
+                        >> $EPLOGS/access.log \
+                        2>> $EPLOGS/error.log
 end script
 ```
 
