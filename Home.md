@@ -16,3 +16,4 @@
 * [Embed Parameters](https://github.com/Pita/etherpad-lite/wiki/Embed-Parameters)
 * [How to migrate the database from Etherpad to Etherpad Lite](https://github.com/Pita/etherpad-lite/wiki/How-to-migrate-the-database-from-Etherpad-to-Etherpad-Lite)
 * [How to enable importing and exporting different file formats in Ubuntu with AbiWord](https://github.com/Pita/etherpad-lite/wiki/How-to-enable-importing-and-exporting-different-file-formats-in-Ubuntu-with-AbiWord)
+* [How to deploy Etherpad Lite to CloudFoundry.com](https://github.com/Pita/etherpad-lite/wiki/How-to-deploy-Etherpad-Lite-on-Cloudfoundry.com)
