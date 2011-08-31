@@ -26,5 +26,5 @@ Feel free to add a +1/-1 with your name if you like or dislike the idea
 * Display authors in timeslider (+1 devoutskeptic)
 * PhpBB3 Connection/User Sync (+1 jcharaoui, +1 Maja88)
 * MyBB Connection/User Sync
-* Joomla Connection/User Sync
+* Joomla Connection/User Sync (+1 justfortherec)
 * Anchors for in-doc linking (+1 devoutskeptic, +1 jcharaoui)
