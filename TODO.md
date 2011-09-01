@@ -11,7 +11,7 @@ Feel free to add a +1/-1 with your name if you like or dislike the idea
 * Make it easier to install and edit.
 * Import/Export in native JSON with full pad history & authordata
 * Plugin system for etherpad lite (+1 themasch,+1 sciflow,+1 woodypl)
-* Syntax highligther plugin: processing, c, ruby, js, ... (+1 0ip, +1 scanferla, +1 devjones)
+* Syntax highligther plugin: processing, c, ruby, js, ... (+1 0ip, +1 scanferla, +1 devjones, +1 geier)
     * http://code.google.com/p/google-code-prettify/ (easy to integrate and to customize, lightweight)
 * Create tests and may some kind of code style checker
 * Ability to hide authorship colors like in EP (+1 Masse-Fallacy)
