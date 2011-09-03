@@ -18,7 +18,7 @@ Feel free to add a +1/-1 with your name if you like or dislike the idea
 * Delete pads (+1 toco,+1 devoutskeptic, +1 Masses-Fallacy, +1 scanferla, +1 flosse)
 * Manage all pads on the server => Adminpanel (+1 0ip, +1 toco, +1 devoutskeptic, +1 Maja88, +1 Masses-Fallacy, +1 scanferla, +1 bingjie)
 * implement Multimedia (Video/Audio player, Pictures) (+1 0ip, +1 Maja88, +1 devoutskeptic, +1 bingjie)
-* Tables (+1 0ip, +1 scanferla , +1 bingjie)
+* Tables (+1 0ip, +1 scanferla , +1 bingjie, +1 jcharaoui)
 * Add teampads/private pads/pro pads, like in the original Etherpad (+1 scanferla, +1 flosse).
 * Password protected / encrypted pads (+1 0ip, +1 jcharaoui, +1 flosse)
 * Interpage links, so etherpad becomes a wiki
