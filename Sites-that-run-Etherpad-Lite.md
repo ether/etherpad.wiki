@@ -5,3 +5,4 @@
 * http://pad.masch.it/ or https://pad.masch.it (SSL, untrusted)
 * http://willyou.typewith.me/
 * https://pad.tem.li/ (SSL, untrusted)
+* http://pad.fnordig.de/ (SSL coming soon)
