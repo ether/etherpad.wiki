@@ -10,6 +10,7 @@ Feel free to add a +1/-1 with your name if you like or dislike the idea
 * Create a one line install script, like npm has
 * Make it easier to install and edit.
 * Import/Export in native JSON with full pad history & authordata
+* Add instructions for other, non-Debian Linux OS's on the Wiki.
 * Plugin system for etherpad lite (+1 themasch,+1 sciflow,+1 woodypl)
 * Syntax highligther plugin: processing, c, ruby, js, ... (+1 0ip, +1 scanferla, +1 devjones, +1 geier)
     * http://code.google.com/p/google-code-prettify/ (easy to integrate and to customize, lightweight)
