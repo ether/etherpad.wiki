@@ -8,3 +8,5 @@ Etherpad Lite provides a script to convert the Etherpad MySQL database into a Et
 4. start the convertScript with `node convert.js convertSettings.json output.sql`. This script will read all data from your database and outputs a SQL file for creating a Etherpad Lite database. This may take a while
 5. Prepare MySQL like described [here](https://github.com/Pita/etherpad-lite/wiki/How-to-use-Etherpad-Lite-with-MySQL)
 6. Pipe the SQL into mysql `mysql -u $YOUREPLITEUSER -p$YOUREPLITEPWD -h $YOURMYSQLHOST $YOUREPLITEDATABASE < output.sql`
+
+Note:  If you get a message "Error: Cannot find module 'mysql'".  Do: npm install mysql
