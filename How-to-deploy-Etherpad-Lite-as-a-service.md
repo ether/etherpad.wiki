@@ -95,7 +95,7 @@ exit 0
 ```
 description "etherpad-lite"
 
-start on network
+start on started networking
 stop on runlevel [!2345]
 
 env EPHOME=/usr/local/etherpad-lite
