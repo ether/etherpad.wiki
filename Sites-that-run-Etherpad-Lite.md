@@ -6,3 +6,4 @@
 * http://willyou.typewith.me/
 * https://pad.tem.li/ (SSL, untrusted)
 * http://pad.fnordig.de/ or https://pad.fnordig.de/ (SSL)
+* http://finalsclub.org/
