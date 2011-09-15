@@ -12,7 +12,7 @@ Feel free to add a +1/-1 with your name if you like or dislike the idea
 * Import/Export in native JSON with full pad history & authordata
 * Add instructions for other, non-Debian Linux OS's on the Wiki.
 * Plugin system for etherpad lite (+1 themasch,+1 sciflow,+1 woodypl)
-* Syntax highligther plugin: processing, c, ruby, js, ... (+1 0ip, +1 scanferla, +1 devjones, +1 geier)
+* Syntax highligther plugin: processing, c, ruby, js, ... (+1 0ip, +1 scanferla, +1 devjones, +1 geier, +1 martindale)
     * http://code.google.com/p/google-code-prettify/ (easy to integrate and to customize, lightweight)
 * Create tests and may some kind of code style checker
 * Ability to hide authorship colors like in EP (+1 Masse-Fallacy)
@@ -20,12 +20,12 @@ Feel free to add a +1/-1 with your name if you like or dislike the idea
 * Manage all pads on the server => Adminpanel (+1 0ip, +1 toco, +1 devoutskeptic, +1 Maja88, +1 Masses-Fallacy, +1 scanferla, +1 bingjie)
 * implement Multimedia (Video/Audio player, Pictures) (+1 0ip, +1 Maja88, +1 devoutskeptic, +1 bingjie)
 * Tables (+1 0ip, +1 scanferla , +1 bingjie, +1 jcharaoui)
-* Add teampads/private pads/pro pads, like in the original Etherpad (+1 scanferla, +1 flosse).
+* Add teampads/private pads/pro pads, like in the original Etherpad (+1 scanferla, +1 flosse, +1 martindale).
 * Password protected / encrypted pads (+1 0ip, +1 jcharaoui, +1 flosse)
 * Interpage links, so etherpad becomes a wiki
     * RSS Feed for updates (e.g. the 10 most recent pages)
 * Display authors in timeslider (+1 devoutskeptic)
-* PhpBB3 Connection/User Sync (+1 jcharaoui, +1 Maja88)
+* PhpBB3 Connection/User Sync (+1 jcharaoui, +1 Maja88, +1 martindale)
 * MyBB Connection/User Sync
 * Joomla Connection/User Sync (+1 justfortherec)
 * Anchors for in-doc linking (+1 devoutskeptic, +1 jcharaoui)
