@@ -13,11 +13,11 @@ Now you need to configure Etherpad Lite to your AbiWord installation. Open `{pat
 
 Find the line that says:
 
-    "abiword" : null
+    "abiword" : null,
 
 and change it to:
 
-    "abiword" : "/usr/bin/abiword"
+    "abiword" : "/usr/bin/abiword",
 
 Use the path to AbiWord noted above. To do this in VIM:
 
