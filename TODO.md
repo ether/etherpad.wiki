@@ -34,6 +34,7 @@ Feel free to add a +1/-1 with your name if you like or dislike the idea
 * Printbutton (+1 MyPixelsOnYourScreen)
 * More font(-size) options (+1 MyPixelsOnYourScreen)
 * Robustness: the server shouldn't go down over a single error (+1 rspeer)
+* External authentication for users (i.e. connect to ldap, oauth, etc) (+1 sdague)
 
 ## Comments
 Apparently I'm the first one to use -1's, so I hope I'm not causing offense.
