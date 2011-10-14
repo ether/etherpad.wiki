@@ -40,3 +40,5 @@ Feel free to add a +1/-1 with your name if you like or dislike the idea
 Apparently I'm the first one to use -1's, so I hope I'm not causing offense.
 
 I think adding things that aren't text (multimedia and tables) to an EtherPad would take away some of the "liteness" of EtherPad Lite, causing bloat in the document model and complicating the interface. That kind of feature should be a plugin. --rspeer
+
+I think the work can start with support for pictures, and a button for enable/disable pictures o maybe a document privilege for some user to add/remove pictures. I will fork and study more the code. Thanks for all the work.--cronopio
