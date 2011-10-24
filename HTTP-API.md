@@ -17,13 +17,13 @@ A portal (such as WordPress) wants to give a user access to a new pad. Let's ass
 
 Portal maps the internal userid to an etherpad author. 
 
-> Request: `http://pad.domain/api/1/getMappedAuthor4?apikey=secret&authorMapper=7`
+> Request: `http://pad.domain/api/1/createAuthorIfNotExistsFor?apikey=secret&name=Michael&authorMapper=7`
 > 
 > Response: `{code: 0, message:"ok", data: {authorID: "a.s8oes9dhwrvt0zif"}}`
 
 Portal maps the internal userid to an etherpad group:
 
-> Request: `http://pad.domain/api/getMappedGroup4?apikey=secret&groupMapper=7`
+> Request: `http://pad.domain/api/createGroupIfNotExistsFor?apikey=secret&groupMapper=7`
 > 
 > Response: `{code: 0, message:"ok", data: {groupID: "g.s8oes9dhwrvt0zif"}}`
 
