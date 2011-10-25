@@ -22,10 +22,10 @@ Feel free to add a +1/-1 with your name if you like or dislike the idea
 * implement Multimedia (Video/Audio player, Pictures) (+1 0ip, +1 Maja88, +1 devoutskeptic, +1 bingjie, +1 MyPixelsOnYourScreen, -1 rspeer, +1 cronopio, +1 JanCBorchardt, -1 micah)
 * Tables (+1 0ip, +1 scanferla , +1 bingjie, +1 jcharaoui, +1 MyPixelsOnYourScreen, -1 rspeer, +1 JanCBorchardt)
 * Add teampads/private pads/pro pads, like in the original Etherpad (+1 scanferla, +1 flosse, +1 martindale, +1 JanCBorchardt, +1 cube, +1 micah).
-* Password protected / encrypted pads (+1 0ip, +1 jcharaoui, +1 flosse, +1 MyPixelsOnYourScreen, +1 erucolindo, +1 micah)
+* Password protected / encrypted pads (+1 0ip, +1 jcharaoui, +1 flosse, +1 MyPixelsOnYourScreen, +1 erucolindo, +1 micah, +1 wikinaut)
 * Interpage links, so etherpad becomes a wiki (+1 MyPixelsOnYourScreen, +1 rspeer, +1 erucolindo, +1 JanCBorchardt)
     * RSS Feed for updates (e.g. the 10 most recent pages)
-* Display authors in timeslider (+1 devoutskeptic, +1 MyPixelsOnYourScreen, +1 rspeer, +1 erucolindo)
+* Display authors in timeslider (+1 devoutskeptic, +1 MyPixelsOnYourScreen, +1 rspeer, +1 erucolindo, +1 wikinaut)
 * PhpBB3 Connection/User Sync (+1 jcharaoui, +1 Maja88, +1 martindale)
 * MyBB Connection/User Sync
 * Joomla Connection/User Sync (+1 justfortherec)
@@ -33,9 +33,9 @@ Feel free to add a +1/-1 with your name if you like or dislike the idea
 * Markdown support like pagedown
     * (+1 rspeer), but making something that's both Markdown and live-editable is going to be interesting from an interface point of view. Not impossible, but interesting.
 * Printbutton (+1 MyPixelsOnYourScreen)
-* More font(-size) options (+1 MyPixelsOnYourScreen)
+* More font(-size) options (+1 MyPixelsOnYourScreen, +1 wikinaut: add webfonts and dejavu font http://sourceforge.net/projects/dejavu/develop)
 * Robustness: the server shouldn't go down over a single error (+1 rspeer)
-* External authentication for users (i.e. connect to ldap, oauth, etc) (+1 sdague)
+* External authentication for users (i.e. connect to ldap, oauth, etc) (+1 sdague, +1 wikinaut)
 
 ## Comments
 Apparently I'm the first one to use -1's, so I hope I'm not causing offense.
