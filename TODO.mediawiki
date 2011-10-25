@@ -15,7 +15,7 @@ Feel free to add a +1/-1 with your name if you like or dislike the idea
 * Import/Export in native JSON with full pad history & authordata (+1 rspeer)
 * Plugin system for etherpad lite (+1 themasch, +1 sciflow, +1 woodypl)
 * http://code.google.com/p/google-code-prettify/ (easy to integrate and to customize, lightweight)
-* 60$ bounty for the implementor](http://gun.io/contracts/7/add-syntax-highlighting-to-etherpad-lite) & [someone tried it before (https://github.com/Pita/etherpad-lite/issues/121)
+* 60$ bounty for the implementor](http://gun.io/contracts/7/add-syntax-highlighting-to-etherpad-lite) & someone tried it before (https://github.com/Pita/etherpad-lite/issues/121)
 
 * Create tests and may some kind of code style checker (+1 rspeer)
 * Delete pads (+1 toco,+1 devoutskeptic, +1 Masses-Fallacy, +1 scanferla, +1 flosse, +1 erucolindo, +1 JanCBorchardt +1 micah)
