@@ -34,7 +34,7 @@ Feel free to add a +1/-1 with your name if you like or dislike the idea
 * Markdown support like pagedown (+1 rspeer), but making something that's both Markdown and live-editable is going to be interesting from an interface point of view. Not impossible, but interesting.
 
 === authentication, authorisation, security, user adminstration, multi-user issues ===
-* External authentication for users (i.e. connect to ldap, oauth, etc) (+1 sdague, +1 wikinaut)
+* External authentication for users (i.e. connect to ldap, oauth, OpenID etc) (+1 sdague, +1 wikinaut)
 * Password protected / encrypted pads (+1 0ip, +1 jcharaoui, +1 flosse, +1 MyPixelsOnYourScreen, +1 erucolindo, +1 micah, +1 wikinaut)
 * Add teampads/private pads/pro pads, like in the original Etherpad (+1 scanferla, +1 flosse, +1 martindale, +1 JanCBorchardt, +1 cube, +1 micah).
 
