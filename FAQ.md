@@ -17,3 +17,12 @@ Tell me about your experience as an administrator/user of etherpad lite. We're h
 
 ## Will Etherpad Lite replace Etherpad?
 That's up to the community to decide, we believe Etherpad Lite solves a lot of the problems the original Etherpad software question wasn't able to solve however by completely rewriting we have removed some functionality that may be core to certain users.
+
+## How can I prune the database, i.e. keep only the last n (do you call it) "revisions" ? 
+var/dirty.db grows quickly. How can this be cut down to a smaller size ?
+
+## How can I delete certain pads from my set of pads ?
+I know how to delete the whole database of all my pads, but how can I delete a single pad?
+
+## How can I limit to a certain set of pads ?
+I wish to offer a certain number of pads (limiting the number of pads), and to offer a certain predefined set of pads with names "test", "mypad", "sandbox". Is this possible=
