@@ -25,4 +25,4 @@ var/dirty.db grows quickly. How can this be cut down to a smaller size ?
 I know how to delete the whole database of all my pads, but how can I delete a single pad?
 
 ## How can I limit to a certain set of pads ?
-I wish to offer a certain number of pads (limiting the number of pads), and to offer a certain predefined set of pads with names "test", "mypad", "sandbox". Is this possible=
+I wish to offer a certain number of pads (limiting the number of pads), and to offer a certain predefined set of pads with names "test", "mypad", "sandbox". Is this possible?
