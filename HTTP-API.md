@@ -29,7 +29,7 @@ Portal maps the internal userid to an etherpad group:
 
 Portal creates a pad in the userGroup
 
-> Request: `http://pad.domain/api/createGroupPad?apikey=secret&groupID=g.s8oes9dhwrvt0zif&padName&samplePad&text=This is the first sentence in the pad`
+> Request: `http://pad.domain/api/createGroupPad?apikey=secret&groupID=g.s8oes9dhwrvt0zif&padName=samplePad&text=This is the first sentence in the pad`
 > 
 > Response: `{code: 0, message:"ok", data: null}`
 
