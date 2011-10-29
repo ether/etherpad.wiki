@@ -22,6 +22,18 @@ Feel free to add your own config examples. We recommend using Nginx, cause it ca
         </Location>
 
         <IfModule mod_proxy.c>
+            # the following allows "nice" urls such as https://etherpad.example.org/padname
+	    RewriteEngine On
+	    RewriteRule /p/*$ https://etherpad.example.org/ [NC,L]
+	    RewriteCond %{REQUEST_URI} !^/p/
+	    RewriteCond %{REQUEST_URI} !^/static/
+	    RewriteCond %{REQUEST_URI} !^/socket.io/
+	    RewriteCond %{REQUEST_URI} !^/ep/
+	    RewriteCond %{REQUEST_URI} !^/minified/
+	    RewriteCond %{REQUEST_URI} !^/api/
+	    RewriteCond %{REQUEST_URI} !^/ro/
+	    RewriteRule ^/+(.+)$ https://etherpad.example.org/p/$1 [L]
+
             ProxyVia On
             ProxyRequests Off
             ProxyPass / http://etherpad.internal.example.org:9001/
