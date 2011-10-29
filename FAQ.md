@@ -21,8 +21,11 @@ That's up to the community to decide, we believe Etherpad Lite solves a lot of t
 ## How can I prune the database, i.e. keep only the last n (do you call it) "revisions" ? 
 var/dirty.db grows quickly. How can this be cut down to a smaller size ?
 
-## How can I delete certain pads from my set of pads ?
+## How can I view all existing pads and delete certain pads from my set of pads ?
 I know how to delete the whole database of all my pads, but how can I delete a single pad?
 
 ## How can I limit to a certain set of pads ?
 I wish to offer a certain number of pads (limiting the number of pads), and to offer a certain predefined set of pads with names "test", "mypad", "sandbox". Is this possible?
+
+## How can I run a password-protected Etherpad lite with https:// using Apache ?
+???
