@@ -28,7 +28,8 @@ I know how to delete the whole database of all my pads, but how can I delete a s
 I wish to offer a certain number of pads (limiting the number of pads), and to offer a certain predefined set of pads with names "test", "mypad", "sandbox". Is this possible?
 
 ## How can I run a password-protected Etherpad lite with https:// using Apache ?
-???
+Basically see [[How-to-put-Etherpad-Lite-behind-a-reverse-Proxy]].
 
 ## How to set up Apache server proxying requests to http://www.example.com/pad to be mapped to http://www.example.com:9001 where my etherpad runs ?
-???
+Basically see [[How-to-put-Etherpad-Lite-behind-a-reverse-Proxy]].
+
