@@ -33,3 +33,5 @@ Basically see [[How-to-put-Etherpad-Lite-behind-a-reverse-Proxy]].
 ## How to set up Apache server proxying requests to http://www.example.com/pad to be mapped to http://www.example.com:9001 where my etherpad runs ?
 Basically see [[How-to-put-Etherpad-Lite-behind-a-reverse-Proxy]].
 
+## Can we please have nice urls "http://etherpad.example.com/padname"?
+Yes, see [[How-to-put-Etherpad-Lite-behind-a-reverse-Proxy]].
