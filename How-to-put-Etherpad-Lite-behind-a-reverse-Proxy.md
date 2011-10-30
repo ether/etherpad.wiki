@@ -33,6 +33,8 @@ Feel free to add your own config examples. We recommend using Nginx, cause it ca
 	    RewriteCond %{REQUEST_URI} !^/api/
 	    RewriteCond %{REQUEST_URI} !^/ro/
 	    RewriteCond %{REQUEST_URI} !^/error/
+    	    RewriteCond %{REQUEST_URI} !/favicon.ico
+	    RewriteCond %{REQUEST_URI} !/robots.txt
 	    RewriteRule ^/+(.+)$ https://etherpad.example.org/p/$1 [L]
 
             ProxyVia On
