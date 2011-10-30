@@ -32,6 +32,7 @@ Feel free to add your own config examples. We recommend using Nginx, cause it ca
 	    RewriteCond %{REQUEST_URI} !^/minified/
 	    RewriteCond %{REQUEST_URI} !^/api/
 	    RewriteCond %{REQUEST_URI} !^/ro/
+	    RewriteCond %{REQUEST_URI} !^/error/
 	    RewriteRule ^/+(.+)$ https://etherpad.example.org/p/$1 [L]
 
             ProxyVia On
