@@ -2,7 +2,7 @@ Feel free to add your own config examples. We recommend using Nginx, cause it ca
 
 ## Apache
 
-### With SSL enabled
+### With SSL enabled, requiring authentication and allowing nice urls
 ```apache
 <IfModule mod_ssl.c>
     <VirtualHost *:443>
