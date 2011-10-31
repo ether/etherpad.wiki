@@ -42,6 +42,7 @@ Feel free to add a +1/-1 with your name if you like or dislike the idea
 * Robustness: the server shouldn't go down over a single error (+1 rspeer)
 
 === databases ===
+* PostgreSQL support (+1 emirotin)
 * PhpBB3 Connection/User Sync (+1 jcharaoui, +1 Maja88, +1 martindale)
 * MyBB Connection/User Sync
 * Joomla Connection/User Sync (+1 justfortherec)
