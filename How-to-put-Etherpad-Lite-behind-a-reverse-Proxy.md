@@ -214,3 +214,18 @@ BUT: If you have multiple sites hosted on that IIS, make sure to add conditions 
 Finally, in action, I used "forward to server farm" with schema "http://", Serverfarm "the one I created before" and Path "/{R:0}". That's it.
 
 For me, this worked both with HTTP and HTTPS.
+
+## Pound
+
+```ListenHTTP
+  Address 0.0.0.0
+  Port    80
+  Service
+    HeadRequire "Host: .*example.com.*"
+    BackEnd
+      Address 127.0.0.1
+      Port    9001
+      TimeOut 300
+    End
+  End
+End```
