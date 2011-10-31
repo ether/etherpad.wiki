@@ -217,7 +217,10 @@ For me, this worked both with HTTP and HTTPS.
 
 ## Pound
 
-```ListenHTTP
+The important part is the TimeOut value, as otherwise Pound will fail with 500 - Internal Server Error.
+
+```pound
+ListenHTTP
   Address 0.0.0.0
   Port    80
   Service
@@ -228,4 +231,5 @@ For me, this worked both with HTTP and HTTPS.
       TimeOut 300
     End
   End
-End```
+End
+```
