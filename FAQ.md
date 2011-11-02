@@ -25,7 +25,7 @@ var/dirty.db grows quickly. How can this be cut down to a smaller size ?
 You should use the [API](https://github.com/Pita/etherpad-lite/wiki/HTTP-API-Draft) to delete certain pads from your set of pads.
 
 ## How can I limit to a certain set of pads ?
-I wish to offer a certain number of pads (limiting the number of pads), and to offer a certain predefined set of pads with names "test", "mypad", "sandbox". Is this possible?
+I wish to offer a certain number of pads (limiting the number of pads), and to offer a certain predefined set of pads with names "test", "mypad", "sandbox". Is this possible?  No, you should put a feature request in for this.
 
 ## How can I run a password-protected Etherpad lite with https:// using Apache ?
 Basically see [[How-to-put-Etherpad-Lite-behind-a-reverse-Proxy]].
