@@ -25,7 +25,7 @@ var/dirty.db grows quickly. How can this be cut down to a smaller size?  Product
 You should use the [API](https://github.com/Pita/etherpad-lite/wiki/HTTP-API-Draft) to delete certain pads from your set of pads.
 
 ## Has someone already written an adminstration web page where I can send API commands to manage my Etherpad lite online?
-(A simple jQuery- and EP-API-powered example framework in the git repository which can fire API calls would be a nice to have and a quick answer and solution to several questions and problems such a pad deletion and pad-wise passwort protection.)
+(A simple jQuery- and EP-API-powered example framework in the git repository which can fire API calls would be a nice to have and a quick answer and solution to several questions and problems such a pad deletion and pad-wise passwort protection. Filed as improvement bug [192](https://github.com/Pita/etherpad-lite/issues/192).
 
 ## How can I limit to a certain set of pads ?
 I wish to offer a certain number of pads (limiting the number of pads), and to offer a certain predefined set of pads with names "test", "mypad", "sandbox". Is this possible?  No, you should put a feature request in for this.
