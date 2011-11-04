@@ -5,6 +5,15 @@
 
 Feel free to add a +1/-1 with your name if you like or dislike the idea
 
+=== server access ===
+* nice urls: refactoring server.js, so that basic calls to a pad use a nice url like (or this should go at least onto a To Do list)
+:: https://www.example.com/pad/padname
+and _all_ applets, js, imagess, i.e. all resources (res) use the subdirectory /res
+:: https://www.example.com/pad/res/.....
+It is currently very difficult to have "nice urls" - see my RewriteRules in the EPL Wiki - and still have difficulties when accessing through firewalls.
+
+The server.js should be cooperative when parsing the requests, I mean, a better server.js can make the most of the RewriteRules obsolete, which will make everything more robust, secure, and testable.
+
 === installation issues ===
 * Create a one line install script, like npm has (-1 micah -1 emirotin); can be a make script
 * Make it easier to install and edit. (-1 micah)
@@ -34,6 +43,7 @@ Feel free to add a +1/-1 with your name if you like or dislike the idea
 * Markdown support like pagedown (+1 rspeer), but making something that's both Markdown and live-editable is going to be interesting from an interface point of view. Not impossible, but interesting.
 
 === authentication, authorisation, security, user adminstration, multi-user issues ===
+* detect "REMOTE_USER" detected in the server.js - when it is available after a user authentication (Basic or negotiated, i.e. Kerberos)
 * External authentication for users (i.e. connect to ldap, oauth, OpenID etc) (+1 sdague, +1 wikinaut)
 * Password protected / encrypted pads (+1 0ip, +1 jcharaoui, +1 flosse, +1 MyPixelsOnYourScreen, +1 erucolindo, +1 micah, +1 wikinaut)
 * Add teampads/private pads/pro pads, like in the original Etherpad (+1 scanferla, +1 flosse, +1 martindale, +1 JanCBorchardt, +1 cube, +1 micah).
