@@ -15,12 +15,15 @@ The `abiword` executable should now be installed to `/usr/bin/abiword` but you c
 
 == Download and compile abiword on SLE-11 (Suse-Linux Enterprise Edition) ==
 * download the latest abiword release and untar to its subdirectory (on my system, there was a problem which I could overcome by disabling gnome-vfs):
+
 <pre>
  ./configure --enable-plugins="command" --without-gnomevfs
  make
  make install
 </pre>
+
 * test the installation
+
 <pre>
  # which abiword
  /usr/bin/abiword
@@ -28,6 +31,7 @@ The `abiword` executable should now be installed to `/usr/bin/abiword` but you c
  AbiWord command line plugin: Type "quit" to exit
  AbiWord:>
 </pre>
+
 == Set up Etherpad lite to use abiword ==
 Now you need to configure Etherpad Lite to your AbiWord installation. Open `{path to etherpad}settings.json` in a text editor. If you want to use VIM from the command line, assuming Etherpad Lite is installed to `/usr/local/etherpad-lite`, run `sudo vim /usr/local/etherpad-lite`.
 
