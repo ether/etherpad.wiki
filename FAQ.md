@@ -19,7 +19,10 @@ Tell me about your experience as an administrator/user of etherpad lite. We're h
 That's up to the community to decide, we believe Etherpad Lite solves a lot of the problems the original Etherpad software question wasn't able to solve however by completely rewriting we have removed some functionality that may be core to certain users.
 
 ## How can I prune the database, i.e. keep only the last n "revisions" ? 
-var/dirty.db grows quickly. How can this be cut down to a smaller size?  Production instances should use MySQL or some mature database storage mechanism.  Dirty.db is not really designed for production and is just included so you can easily get started with Etherpad Lite.
+var/dirty.db and also MySQL grows quickly. How can this be cut down to a smaller size?  Production instances should use MySQL or some mature database storage mechanism.  Dirty.db is not really designed for production and is just included so you can easily get started with Etherpad Lite.
+
+## Is there a built-in mechanism for pruning ?
+???
 
 ## How can I view all existing pads and delete certain pads from my set of pads ?
 You should use the [API](https://github.com/Pita/etherpad-lite/wiki/HTTP-API-Draft) to delete certain pads from your set of pads.
