@@ -20,9 +20,9 @@ The server.js should be cooperative when parsing the requests, I mean, a better 
 
 === pad administration ===
 * on random pad name creation: before actually creating a random pad name, prompt the user to allow her to modify the generated hash to enable pad names like http://www.example.com/Wikinaut--To-Do-List-xBDztF8hjreDRktteg
-* Delete pads (+1 toco,+1 devoutskeptic, +1 Masses-Fallacy, +1 scanferla, +1 flosse, +1 erucolindo, +1 JanCBorchardt +1 micah)
+* Delete pads (+1 toco,+1 devoutskeptic, +1 Masses-Fallacy, +1 scanferla, +1 flosse, +1 erucolindo, +1 JanCBorchardt +1 micah, +1 johnmclear)
 * Allow deletion of a pad for the user who created it (implementation idea: when a pad is created, show a long special token hash in an alert box, and store it in the database, perhaps store it in a cookie for this user. When the cookie is present, show a "delete this pad" button for this user.)
-* Adminpanel (dashboard) to manage all pads on the server (+1 0ip, +1 toco, +1 devoutskeptic, +1 Maja88, +1 Masses-Fallacy, +1 scanferla, +1 bingjie, +1 bong0, +1 erucolindo, +1 JanCBorchardt). See developer version on http://beta.etherpad.org/example_big.php? and source https://github.com/TomNomNom/etherpad-lite-client
+* Adminpanel (dashboard) to manage all pads on the server (+1 0ip, +1 toco, +1 devoutskeptic, +1 Maja88, +1 Masses-Fallacy, +1 scanferla, +1 bingjie, +1 bong0, +1 erucolindo, +1 JanCBorchardt). See developer version on http://beta.etherpad.org/example_big.php? and source https://github.com/TomNomNom/etherpad-lite-client.  
 * auto-prune the database: remove edit revisions which fulfill some criteria. Examples are: delete the oldest, keep last n revisions, remove m-out-of-n revisions, keep revisions of the last n days... keep the last 200 revisions, but at least one revision per day... keep major revisions, i.e. revisions which differ substantially in more than n characters.
 
 === import / export ===
@@ -32,14 +32,14 @@ The server.js should be cooperative when parsing the requests, I mean, a better 
 * http://code.google.com/p/google-code-prettify/ (easy to integrate and to customize, lightweight)
 * 60$ bounty for the implementor](http://gun.io/contracts/7/add-syntax-highlighting-to-etherpad-lite) & someone tried it before (https://github.com/Pita/etherpad-lite/issues/121)
 * Create tests and may some kind of code style checker (+1 rspeer +1 emirotin)
-* implement Multimedia (Video/Audio player, Pictures) (+1 0ip, +1 Maja88, +1 devoutskeptic, +1 bingjie, +1 MyPixelsOnYourScreen, -1 rspeer, +1 cronopio, +1 JanCBorchardt, -1 micah)
-* Tables (+1 0ip, +1 scanferla , +1 bingjie, +1 jcharaoui, +1 MyPixelsOnYourScreen, -1 rspeer, +1 JanCBorchardt)
+* implement Multimedia (Video/Audio player, Pictures) (+1 0ip, +1 Maja88, +1 devoutskeptic, +1 bingjie, +1 MyPixelsOnYourScreen, -1 rspeer, +1 cronopio, +1 JanCBorchardt, -1 micah, +1 johnmclear)
+* Tables (+1 0ip, +1 scanferla , +1 bingjie, +1 jcharaoui, +1 MyPixelsOnYourScreen, -1 rspeer, +1 JanCBorchardt, +1 johnmclear)
 * when importing from clipboard or import, have a clean-up function which eliminates excess white spaces, and/or new lines.
 
 === page editing and rendering ===
 * More font(-size) options (+1 MyPixelsOnYourScreen, +1 wikinaut: add webfonts and dejavu font http://sourceforge.net/projects/dejavu/develop)
-* Display authors in timeslider (+1 devoutskeptic, +1 MyPixelsOnYourScreen, +1 rspeer, +1 erucolindo, +1 wikinaut +1 emirotin)
-* Ability to hide authorship colors like in EP (+1 Masse-Fallacy +1 MyPixelsOnYourScreen +1 emirotin)
+* Display authors in timeslider (+1 devoutskeptic, +1 MyPixelsOnYourScreen, +1 rspeer, +1 erucolindo, +1 wikinaut +1 emirotin, +1 johnmclear)
+* Ability to hide authorship colors like in EP (+1 Masse-Fallacy +1 MyPixelsOnYourScreen +1 emirotin, +1 johnmclear)
 * Interpage links, so etherpad becomes a wiki (+1 MyPixelsOnYourScreen, +1 rspeer, +1 erucolindo, +1 JanCBorchardt)
 * RSS Feed for updates (e.g. the 10 most recent pages)
 * Syntax highligther plugin: processing, c, ruby, js, ... (+1 0ip, +1 scanferla, +1 devjones, +1 geier, +1 martindale,+1 bong0, +1 rspeer, +1 JanCBorchardt +1 emirotin - I can suggest http://pygmentizer.appspot.com/)
