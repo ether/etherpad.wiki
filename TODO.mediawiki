@@ -6,11 +6,11 @@
 Feel free to add a +1/-1 with your name if you like or dislike the idea
 
 === server access ===
-* nice urls: refactoring server.js, so that basic calls to a pad use a nice url like (or this should go at least onto a To Do list)
+* nice urls: refactoring server.js, so that basic calls to a pad use a nice url like ( Solved in https://github.com/Wikinaut/etherpad-lite/commit/2f0e45efe331d7a98c98ae2f3e5d385c6f71878c#commitcomment-707339 )
 *: https://www.example.com/pad/padname
 and _all_ applets, js, imagess, i.e. all resources (res) use the subdirectory /res
 *: https://www.example.com/pad/res/.....
-It is currently very difficult to have "nice urls" - see my RewriteRules in the EPL Wiki - and still have difficulties when accessing through firewalls. Solved in https://github.com/Wikinaut/etherpad-lite/commit/2f0e45efe331d7a98c98ae2f3e5d385c6f71878c#commitcomment-707339
+It is currently very difficult to have "nice urls" - see my RewriteRules in the EPL Wiki - and still have difficulties when accessing through firewalls.
 
 The server.js should be cooperative when parsing the requests, I mean, a better server.js can make the most of the RewriteRules obsolete, which will make everything more robust, secure, and testable.
 
