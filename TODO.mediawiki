@@ -15,8 +15,7 @@ It is currently very difficult to have "nice urls" - see my RewriteRules in the 
 The server.js should be cooperative when parsing the requests, I mean, a better server.js can make the most of the RewriteRules obsolete, which will make everything more robust, secure, and testable.
 
 === installation issues ===
-* Create a one line install script, like npm has (-1 micah -1 emirotin); can be a make script
-* Make it easier to install and edit. (-1 micah)
+* Make it easier to install and edit and create a one-line install (make) script like npm has (-1 micah -1 emirotin)
 * Add instructions for other, non-Debian Linux OS's on the Wiki. (-1 micah +1 emirotin -- put link to external article describing node.js install - would be enough)
 
 === pad administration ===
