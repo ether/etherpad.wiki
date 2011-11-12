@@ -72,3 +72,5 @@ Apparently I'm the first one to use -1's, so I hope I'm not causing offense.
 I think adding things that aren't text (multimedia and tables) to an EtherPad would take away some of the "liteness" of EtherPad Lite, causing bloat in the document model and complicating the interface. That kind of feature should be a plugin. --rspeer
 
 I think the work can start with support for pictures, and a button for enable/disable pictures o maybe a document privilege for some user to add/remove pictures. I will fork and study more the code. Thanks for all the work.--cronopio
+
+I am not a techie so i dont know if i just look over something, but i would luv a embed code which just takes out/exports the content of the pad, not the whole editor with all the surrounding editor button. (I am looking for a way where a single central social editing place will update content on several websites at the same time)(MyPixelsOnYourScreen)
