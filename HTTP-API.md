@@ -180,6 +180,10 @@ Pad content can be updated and retrieved through the API
   * `{code: 1, message:"padID does not exist", data: null}`
   * `{code: 1, message:"text too long", data: null}`
 
+* **getHTML(padID, [rev])** returns the text of a pad formatted as HTML<br><br>*Example returns:*
+  * `{code: 0, message:"ok", data: {html:"Welcome Text<br>More Text"}}`
+  * `{code: 1, message:"padID does not exist", data: null}`
+
 ## Pad
 Group pads are normal pads, but with the name schema GROUPID$PADNAME. A security manager controls access of them and its forbidden for normal pads to include a $ in the name. 
 
