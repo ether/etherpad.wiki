@@ -6,4 +6,3 @@
 * https://pad.tem.li/ (SSL, untrusted)
 * http://pad.fnordig.de/ or https://pad.fnordig.de/ (SSL)
 * http://fallaciouspads.net or http://pads.fallaciouslands.net
-* http://pad.masch.it or https://pad.masch.it (SSL, untrusted) [back in action!]
