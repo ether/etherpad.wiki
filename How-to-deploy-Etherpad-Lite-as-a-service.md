@@ -163,3 +163,109 @@ end script
 1. Download and extract [nssm](https://iain.cx/src/nssm/), the non-sucking service manager. This application allows you to host an executable as a Windows service.
 2. Install the service: `nssm.exe install etherpad C:\etherpad-location\bin\node.exe C:\etherpad-location\node\server.js`. Nssm creates the service under the Local System account, so you might want to consider changing this afterwards.
 3. Launch it: Run `net start etherpad`.
+
+## CentOS 6
+
+1. Create a user called etherpad-lite
+2. Install etherpad-lite under /srv/etherpad-lite (or where ever you want)
+3. Ensure the etherpad-lite user have full access to the git folder
+4. Copy following script to /etc/init.d/ and configure the variables. 
+5. Make sure the script is marked as executable: `chmod +x /etc/init.d/etherpad-lite`
+6. Enable it with `chkconfig etherpad-lite on`
+7. After a update the scripts "bin/InstallDeps.sh/ and (!) "bin/run.sh" must be run once manual as root.
+
+```
+#!/bin/sh
+#
+# etherpad-lite – this script starts and stops the etherpad light daemon
+#
+# chkconfig: - 64 36
+# Default-Start: 2 3 4 5
+# Default-Stop: 0 1 2 3 4 6
+# Required-Start:
+# description: etherpad lite is a collaboration editor
+# processname: node
+# config: /srv/etherpad-lite/settings.json
+# pidfile: none
+# lockfile: /var/lock/subsys/etherpad-light
+
+# Source function library.
+. /etc/rc.d/init.d/functions
+
+# Source networking configuration.
+. /etc/sysconfig/network
+
+# Check that networking is up.
+[ "$NETWORKING" = "no" ] && exit 0
+
+progname="Etherpad Lite"
+path="/srv/etherpad-lite/node"
+prog="/usr/local/bin/node"
+parameter="server.js"
+log="/srv/etherpad-lite/log/error.log"
+conf="/srv/etherpad-lite/settings.json"
+user="etherpad-lite"
+lockfile="/var/lock/subsys/etherpad-light"
+
+logpath=$(dirname $log)
+
+start() {
+        [ -x $prog ] || exit 5
+        [ -f $conf ] || exit 6
+        [ -d $logpath ] || mkdir $logpath
+        [ -f $log ] || touch $log
+        chown $user $logpath
+        chown $user $log
+
+        echo -n $"Starting $progname: "
+        cd $path
+        daemon --user=$user "$prog $parameter >>$log &"
+        retval=$?
+        echo
+        [ $retval -eq 0 ] && touch $lockfile
+        return $retval
+}
+
+stop() {
+        echo -n $"Stopping $progname: "
+        killproc $prog
+        retval=$?
+        echo
+        [ $retval -eq 0 ] && rm -f $lockfile
+        return $retval
+}
+
+restart() {
+        stop
+        start
+}
+
+rh_status() {
+        status $prog
+}
+
+rh_status_q() {
+        rh_status >/dev/null 2>&1
+}
+
+case "$1" in
+        start)
+                rh_status_q && exit 0
+                $1
+        ;;
+        stop)
+                rh_status_q || exit 0
+                $1
+        ;;
+        restart)
+                $1
+        ;;
+        status)
+                rh_status
+        ;;
+        *)
+                echo $"Usage: $0 {start|stop|status|restart}"
+                exit 2
+esac
+
+```
