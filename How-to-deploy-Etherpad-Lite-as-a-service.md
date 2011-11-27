@@ -177,7 +177,7 @@ end script
 ```
 #!/bin/sh
 #
-# etherpad-lite – this script starts and stops the etherpad light daemon
+# etherpad-lite -this script starts and stops the etherpad light daemon
 #
 # chkconfig: - 64 36
 # Default-Start: 2 3 4 5
