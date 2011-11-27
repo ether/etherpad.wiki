@@ -164,7 +164,7 @@ end script
 2. Install the service: `nssm.exe install etherpad C:\etherpad-location\bin\node.exe C:\etherpad-location\node\server.js`. Nssm creates the service under the Local System account, so you might want to consider changing this afterwards.
 3. Launch it: Run `net start etherpad`.
 
-## CentOS 6
+## CentOS 6 (SysV Init)
 
 1. Create a user called etherpad-lite
 2. Install etherpad-lite under /srv/etherpad-lite (or where ever you want)
