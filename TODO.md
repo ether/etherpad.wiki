@@ -49,6 +49,7 @@ The server.js should be cooperative when parsing the requests, I mean, a better 
 * Markdown support like pagedown (+1 rspeer), but making something that's both Markdown and live-editable is going to be interesting from an interface point of view. Not impossible, but interesting.
 * add a basic spell checker
 * add a shortcut function, e.g. a set of pre-programmed abbreviations which gets expanded as you type
+* add support for headings, this would be **very** useful for average to long documents. And, what would be really nice, a dynamically generated clickable table of contents...
 
 === authentication, authorisation, security, user adminstration, multi-user issues ===
 * detect "REMOTE_USER" detected in the server.js - when it is available after a user authentication (Basic or negotiated, i.e. Kerberos)
