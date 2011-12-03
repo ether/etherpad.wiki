@@ -17,5 +17,5 @@ The above code will hide the chat AND the line numbers.
 * `showChat` : false/true
 * `useMonospaceFont` : false/true
 * `userName` : string
-* 'noColors' : true/false
+* `noColors` : true/false
 
