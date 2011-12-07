@@ -35,6 +35,7 @@ The server.js should be cooperative when parsing the requests, I mean, a better 
 * implement Multimedia (Video/Audio player, Pictures) (+1 0ip, +1 Maja88, +1 devoutskeptic, +1 bingjie, +1 MyPixelsOnYourScreen, -1 rspeer, +1 cronopio, +1 JanCBorchardt, -1 micah, +1 johnmclear)
 * Tables (+1 0ip, +1 scanferla , +1 bingjie, +1 jcharaoui, +1 MyPixelsOnYourScreen, -1 rspeer, +1 JanCBorchardt, +1 johnmclear)
 * when importing from clipboard or import, have a clean-up function which eliminates excess white spaces, and/or new lines.
+* Cleanup exports code (i. e. factor out common code in ExportDokuWiki.js and ExportHtml.js, see #141)
 
 === page editing and rendering ===
 * as a switchable option: mark <s>deletions</s> with "strike-through" attribute instead of actually deleting
