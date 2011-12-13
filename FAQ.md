@@ -33,6 +33,8 @@ You should use the [API](https://github.com/Pita/etherpad-lite/wiki/HTTP-API-Dra
 ## How can I limit to a certain set of pads ?
 I wish to offer a certain number of pads (limiting the number of pads), and to offer a certain predefined set of pads with names "test", "mypad", "sandbox". Is this possible?  No, you should put a feature request in for this.
 
+However, you _can_ create a set of predefined pads, and then prevent users from creating new ones. Create the pads you want, then enable the "editOnly" option, which prevents the creation of new pads (except through the API).
+
 ## How can I run a password-protected Etherpad lite with https:// using Apache ?
 Basically see [[How-to-put-Etherpad-Lite-behind-a-reverse-Proxy]] for password-protecting the access to your Etherpad-Lite installation as such, not to single pads.
 
