@@ -23,13 +23,13 @@ Portal maps the internal userid to an etherpad author.
 
 Portal maps the internal userid to an etherpad group:
 
-> Request: `http://pad.domain/api/createGroupIfNotExistsFor?apikey=secret&groupMapper=7`
+> Request: `http://pad.domain/api/1/createGroupIfNotExistsFor?apikey=secret&groupMapper=7`
 > 
 > Response: `{code: 0, message:"ok", data: {groupID: "g.s8oes9dhwrvt0zif"}}`
 
 Portal creates a pad in the userGroup
 
-> Request: `http://pad.domain/api/createGroupPad?apikey=secret&groupID=g.s8oes9dhwrvt0zif&padName=samplePad&text=This is the first sentence in the pad`
+> Request: `http://pad.domain/api/1/createGroupPad?apikey=secret&groupID=g.s8oes9dhwrvt0zif&padName=samplePad&text=This is the first sentence in the pad`
 > 
 > Response: `{code: 0, message:"ok", data: null}`
 
@@ -47,7 +47,7 @@ A portal (such as WordPress) wants to transform the contents of a pad that multi
 
 Portal retrieves the contents of the pad for entry into the db as a blog post:
 
-> Request: `http://pad.domain/api/getText?apikey=secret&padID=g.s8oes9dhwrvt0zif$123`
+> Request: `http://pad.domain/api/1/getText?apikey=secret&padID=g.s8oes9dhwrvt0zif$123`
 > 
 > Response: `{code: 0, message:"ok", data: {text:"Welcome Text"}}`
 
