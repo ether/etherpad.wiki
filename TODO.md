@@ -41,7 +41,7 @@ The server.js should be cooperative when parsing the requests, I mean, a better 
 * as a switchable option: mark <s>deletions</s> with "strike-through" attribute instead of actually deleting
 * indentation and lists: bullets (already implemented available; unordered list, ul). Add: numbered list (ordered list, ol) (WIP, jtlebi). Add: only indentation without numbers or bullets (done, jtlebi, https://github.com/Pita/etherpad-lite/pull/231)
 * More font(-size) options (+1 MyPixelsOnYourScreen, +1 wikinaut: add webfonts and dejavu font http://sourceforge.net/projects/dejavu/develop )
-* Display authors in timeslider (+1 devoutskeptic, +1 MyPixelsOnYourScreen, +1 rspeer, +1 erucolindo, +1 wikinaut +1 emirotin, +1 johnmclear)
+* Display authors in timeslider (+1 devoutskeptic, +1 MyPixelsOnYourScreen, +1 rspeer, +1 erucolindo, +1 wikinaut +1 emirotin, +1 johnmclear +1 kunoFM)
 * Ability to hide authorship colors like in EP (+1 Masse-Fallacy +1 MyPixelsOnYourScreen +1 emirotin, +1 johnmclear)
 * Interpage links, so etherpad becomes a wiki (+1 MyPixelsOnYourScreen, +1 rspeer, +1 erucolindo, +1 JanCBorchardt)
 * RSS Feed for updates (e.g. the 10 most recent pages)
