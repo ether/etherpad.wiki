@@ -65,3 +65,5 @@ Answer: this is currently topic of feature request https://github.com/Pita/ether
  # make install
 
  # ldconfig
+
+## How changeset is constructed from what I edit on the pad?
