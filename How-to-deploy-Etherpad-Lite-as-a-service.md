@@ -270,3 +270,12 @@ esac
 
 ```
 ## Arch Linux
+This is not an ideal solution, but it's good if you want a quick and easy way to make a sysvinit script for your Arch installation. Feel free to contribute a better way.
+
+1. Download the Ubuntu sysvinit script to /etc/rc.d/etherpad-lite and configure the variables.
+
+2. Install the start-stop-daemon with `pacman -S start-stop-daemon`.
+
+3. Download the init-functions file [here](http://codepad.org/zd2ZTlxy) and save it as `/lib/lsb/init-functions`, or anywhere you want really. You could also put its contents in /etc/rc.d/functions, but keep in mind you will have to change the line `. /lib/lsb/init-functions` to reflect your change.
+
+4. That's it! You should have a basic functioning script to start and stop Etherpad-Lite with. The commands are `rc.d start etherpad-lite`, `rc.d stop etherpad-lite`, and `rc.d restart etherpad-lite`.
