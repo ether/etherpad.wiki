@@ -279,3 +279,5 @@ This is not an ideal solution, but it's good if you want a quick and easy way to
 3. Download the init-functions file [here](http://codepad.org/zd2ZTlxy) and save it as `/lib/lsb/init-functions`, or anywhere you want really. You could also put its contents in /etc/rc.d/functions, but keep in mind you will have to change the line `. /lib/lsb/init-functions` to reflect your change.
 
 4. That's it! You should have a basic functioning script to start and stop Etherpad-Lite with. The commands are `rc.d start etherpad-lite`, `rc.d stop etherpad-lite`, and `rc.d restart etherpad-lite`.
+
+5. If you want Etherpad-Lite to start automatically at boot, place the string `etherpad-lite` in the `DAEMONS` section in /etc/rc.conf, like this: `DAEMONS=(syslog-ng network netfs ntpd sshd crond httpd mysqld inspircd etherpad-lite)`
