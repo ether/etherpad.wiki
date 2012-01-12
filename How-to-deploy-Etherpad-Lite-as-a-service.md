@@ -218,8 +218,7 @@ start() {
         chown $user $log
 
         echo -n $"Starting $progname: "
-        cd $path
-        daemon --user=$user "$prog $parameter >>$log &"
+        daemon --user=$user "cd $path; $prog $parameter >>$log &"
         retval=$?
         echo
         [ $retval -eq 0 ] && touch $lockfile
