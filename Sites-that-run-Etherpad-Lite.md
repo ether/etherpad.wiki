@@ -1,3 +1,4 @@
+* http://notes.occupy.net/
 * https://pad.riseup.net (SSL, tor exit enclave and hidden service, pads removed after 30days of inactivity)
 * http://nextlevelpad.telecomix.org/
 * http://pad.factor.cc/ or https://factor.cc/pad/ (SSL)
