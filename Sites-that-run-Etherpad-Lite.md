@@ -1,3 +1,4 @@
+* http://www.virtualpol.com/ (Self-governing democratic platforms ecosystem)
 * http://notes.occupy.net/
 * https://pad.riseup.net (SSL, tor exit enclave and hidden service, pads removed after 30days of inactivity)
 * http://nextlevelpad.telecomix.org/
