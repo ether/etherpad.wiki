@@ -32,7 +32,8 @@ The server.js should be cooperative when parsing the requests, I mean, a better 
 * Plugin system for etherpad lite (+1 themasch, +1 sciflow, +1 woodypl, +1 jhollinger)
 * http://code.google.com/p/google-code-prettify/ (easy to integrate and to customize, lightweight)
 * Create tests and may some kind of code style checker (+1 rspeer +1 emirotin)
-* implement Multimedia (Video/Audio player, Pictures) (+1 0ip, +1 Maja88, +1 devoutskeptic, +1 bingjie, +1 MyPixelsOnYourScreen, -1 rspeer, +1 cronopio, +1 JanCBorchardt, -1 micah, +1 johnmclear, +1 nodiscc)
+* implement Multimedia (Video/Audio player, Pictures) (+1 0ip, +1 Maja88, +1 devoutskeptic, +1 bingjie, +1 MyPixelsOnYourScreen, -1 rspeer, +1 cronopio, +1 JanCBorchardt, -1 micah, +1 johnmclear, -1 nodiscc)
+** Simple picture insertion and resizing (+1 nodiscc)
 * Tables (+1 0ip, +1 scanferla , +1 bingjie, +1 jcharaoui, +1 MyPixelsOnYourScreen, -1 rspeer, +1 JanCBorchardt, +1 johnmclear)
 * when importing from clipboard or import, have a clean-up function which eliminates excess white spaces, and/or new lines.
 * Cleanup exports code (i. e. factor out common code in ExportDokuWiki.js and ExportHtml.js, see #141)
