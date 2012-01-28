@@ -63,4 +63,4 @@ Answer: this is currently topic of feature request https://github.com/Pita/ether
 
 ## How changeset is constructed from what I edit on the pad?
 
-See PDF files in the documentation folder https://github.com/Pita/etherpad-lite/tree/master/doc .
+See PDF files in the documentation folder https://github.com/Pita/etherpad-lite/tree/master/doc/easysync .
