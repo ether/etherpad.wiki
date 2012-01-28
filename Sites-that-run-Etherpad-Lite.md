@@ -11,3 +11,4 @@
 * https://notes.typo3.org/ (SSL)
 * http://pad.planka.nu/
 * https://pad.lqdn.fr/ (SSL)
+* http://www.partidopirata.es (internal, testing) - Pirate Party of Spain
