@@ -50,20 +50,15 @@ Answer: this is currently topic of feature request https://github.com/Pita/ether
 
 ## How can I compile AbiWord (on Linux with gkt2) which is needed for import/export of pads ?
 
- cd /usr/local/src
-
- svn co http://svn.abisource.com/abiword/trunk abiword
-
- cd abiword
-
- ./autogen.sh
-
- ./configure --enable-plugins="command" --with-gtk2
-
- make
-
- # make install
-
- # ldconfig
+```
+  cd /usr/local/src
+  svn co http://svn.abisource.com/abiword/trunk abiword
+  cd abiword
+  ./autogen.sh
+  ./configure --enable-plugins="command" --with-gtk2
+  make
+  # make install
+  # ldconfig
+```
 
 ## How changeset is constructed from what I edit on the pad?
