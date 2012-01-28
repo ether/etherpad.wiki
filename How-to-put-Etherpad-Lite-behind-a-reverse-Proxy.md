@@ -5,6 +5,42 @@ Feel free to add your own config examples. We recommend using Nginx, cause it ca
 General Apache security advice [added 2011-11-26]:<br/>
 Apache users should carefully check their version, and generally check their conf files for a potential security issue as described in http://www.h-online.com/open/news/item/Apache-patch-patches-poorly-1385107.html which could allow access to internal systems if the reverse proxy rules are configured incorrectly. The following configuration appears to be correct and safe, as the proxy statements ends with a closing "/".
 
+### With SSL enabled
+```Apache
+<IfModule mod_ssl.c>
+    <VirtualHost *:443>
+        ServerAdmin support@example.org
+        ServerName etherpad.example.org
+        ServerSignature Off
+        CustomLog /var/log/apache2/etherpad_access.log combined
+        ErrorLog /var/log/apache2/etherpad_error.log
+        ErrorLog syslog:local2
+
+        <Location />
+            AuthType Basic
+            AuthName "Welcome to the example.org Etherpad"
+            AuthUserFile /path/to/svn.passwd
+            AuthGroupFile /path/to/svn.group
+            Require group etherpad
+        </Location>
+
+        <IfModule mod_proxy.c>
+            ProxyVia On
+            ProxyRequests Off
+            ProxyPass / http://etherpad.internal.example.org:9001/
+            ProxyPassReverse / http://etherpad.internal.example.org:9001/
+            ProxyPreserveHost on
+            <Proxy *>
+                Options FollowSymLinks MultiViews
+                AllowOverride All
+                Order allow,deny
+                allow from all
+            </Proxy>
+        </IfModule>
+    </VirtualHost>
+</IfModule>
+```
+
 ### With SSL enabled, requiring authentication and allowing nice urls
 ```apache
 <IfModule mod_ssl.c>
