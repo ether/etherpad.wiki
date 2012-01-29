@@ -5,9 +5,34 @@ This is extremely early work - one might even say speculation - on a proposed pl
  * custom js and css will remain, but should not be confused with plugins
 * It should allow easy use of templates, as should some parts of core
 * Plugins should (generally) be npm modules, but we must allow for "proprietary" plugins that aren't published
+ * npm plugins should possibly have a prefix - maybe "epl-"?
 * Some existing features (e.g. timeslider, chat, import/export) should be pulled out into plugins, but would still be shipped with core
  * This helps ensure a quality API and gives plugin authors some great examples
  * This implies that plugins should be on the same "level" as core components; they will have deep access to the system
+ * This moves EPLite towards a "platform" mentality, rather than "an app with some integration points"
+* Common, tedious things should be made trivial (e.g. serving custom static assets, rendering templates, adding buttons to the editor)
+* "Convention over configuration" - a plugin should be functional (though probably not finished) with but a few lines of code. The author shouldn't even have to `require` anything up-front.
+
+## A trivial example
+This example should present the absolute minimum amount of code needed to create a plugin that does some small thing.
+
+This plugin is an npm module named "epl-huzzah". This is its index.js file.
+<pre>
+var plugin = module.exports;
+
+plugin.name = "huzzah";
+plugin.version = "1.0";
+
+plugin.init = function() {
+  // Add a button to the pad editor which takes user to the route below. Any ideas?
+  plugin.addButton(...
+
+  // Add a route to the app
+  plugin.env.app.get('/p/:pad/huzzah', function(req, res) {
+    res.send(req.params.pad + "! Huzzah!");
+  });
+}
+</pre>
 
 ## Examples of functionality/plugins
 * Monospace button (could also be custom JS)
