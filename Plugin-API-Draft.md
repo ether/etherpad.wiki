@@ -15,3 +15,56 @@ This is extremely early work - one might even say speculation - on a proposed pl
 * A complete Admin UI
 * Integrated OpenID/BrowserID auth
 * Core features (chat, timeslider, import/export)
+
+## A contrived example
+Code layout
+<pre>
+npm_modules
+ epl-example
+  lib
+   example.js
+  templates
+   huzzah.ejs
+  static
+   js
+    a.js
+    b.js
+   css
+    c.css
+  package.json
+</pre>
+
+example.js
+<pre>
+var plugin = module.exports;
+
+// Required settings
+plugin.name = 'example';
+plugin.version = '1.0';
+
+// Optional settings with sensible defaults. These are the defaults.
+plugin.templates = 'templates'; // Name of plugin's template dir
+plugin.static = 'static'; // Name of plugin's static assets dir
+
+// Right before this hook, the plugin is assigned a new prototype, which contains the API
+plugin.init = function() {
+  plugin.serveJS(); // Everything in static/js will be available under "/plugins/example/js/"
+  this.serveCSS(); // Same as above. Yes, plugin == this.
+  plugin.addMinifiedJS('pad.js', 'c.js'); // Appends "c.js" to the virtual pad.js minified file
+
+  var root = this.rootPath; // The full filesystem path to the plugin's root dir
+  // plugin.env holds useful info and objects from core, such as the express app, socketio handler, etc.
+  var eplRoot = this.env.rootPath; // The full filesystem path to the EPL installation
+  plugin.env.console.log("Logging!");
+
+  // Direct access to the Express app - it's a great framework, why not?
+  plugin.env.app.get('/some/path, function(req, res) {
+    // A helper which gives "res.render" the full path to this plugin's templates
+    plugin.render(res, 'huzzah');
+  });
+
+  // Add a component to the socketio handler
+  var iothing = require('something else in lib');
+  plugin.env.socketIO.addComponent('example, iothing);
+}
+</pre>
