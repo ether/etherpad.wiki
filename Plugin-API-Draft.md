@@ -19,22 +19,29 @@ This is extremely early work - one might even say speculation - on a proposed pl
 ## A contrived example
 Code layout
 <pre>
-npm_modules
- epl-example
-  lib
+npm_modules/
+ epl-example/
+  index.js
+  lib/
    example.js
-  templates
+   socketio_thing.js
+  templates/
    huzzah.ejs
-  static
-   js
+  static/
+   js/
     a.js
     b.js
-   css
+   css/
     c.css
   package.json
 </pre>
 
-example.js
+index.js
+<pre>
+module.exports = require('./lib/example.js');
+</pre>
+
+lib/example.js
 <pre>
 var plugin = module.exports;
 
@@ -50,7 +57,7 @@ plugin.static = 'static'; // Name of plugin's static assets dir
 plugin.init = function() {
   plugin.serveJS(); // Everything in static/js will be available under "/plugins/example/js/"
   this.serveCSS(); // Same as above. Yes, plugin == this.
-  plugin.addMinifiedJS('pad.js', 'c.js'); // Appends "c.js" to the virtual pad.js minified file
+  plugin.addMinifiedJS('pad.js', 'b.js'); // Appends "c.js" to the virtual pad.js minified file
 
   var root = this.rootPath; // The full filesystem path to the plugin's root dir
   // plugin.env holds useful info and objects from core, such as the express app, socketio handler, etc.
@@ -64,7 +71,7 @@ plugin.init = function() {
   });
 
   // Add a component to the socketio handler
-  var iothing = require('something else in lib');
+  var iothing = require('./socketio_thing');
   plugin.env.socketIO.addComponent('example, iothing);
 }
 </pre>
