@@ -35,10 +35,10 @@ plugin.init = function() {
 </pre>
 
 ## Examples of functionality/plugins
-* Monospace button (could also be custom JS)
-* Syntax highlighting (could also be custom JS)
-* A complete Admin UI
-* Integrated OpenID/BrowserID auth
+* Monospace button (also possible with custom JS)
+* Syntax highlighting (also possible with custom JS)
+* A complete Admin UI (largely possible through HTTP API, but not always ideal)
+* Integrated OpenID/BrowserID auth (largely possible through HTTP API, but not always ideal)
 * Core features (chat, timeslider, import/export)
 
 ## Hooks, or server.js pieces which plugins should have direct access to
