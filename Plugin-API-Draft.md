@@ -16,8 +16,21 @@ This is extremely early work - one might even say speculation - on a proposed pl
 * Integrated OpenID/BrowserID auth
 * Core features (chat, timeslider, import/export)
 
+## Hooks, or server.js pieces which plugins should have direct access to
+* The express app
+* SocketIORouter
+* The async object from server.js - easier if they don't have to `require` it
+* All the other plugins
+* the console, version, root path, server.js.exports.maxAge
+* Minify.js - they should be able to append files to pad.js/timeslider.js, or create new minified chains
+* Hooks for customizing various parts of the pad editor
+ * Adding buttons
+ * ...
+* Database store access, for creating new types of objects
+* Hooks into pad creation and changes, group creation, author creation, etc.
+
 ## A contrived example
-Code layout
+Litter this with code examples of how you'd like things to work.
 <pre>
 npm_modules/
  epl-example/
