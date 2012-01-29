@@ -35,11 +35,15 @@ plugin.init = function() {
 </pre>
 
 ## Examples of functionality/plugins
-* Monospace button (also possible with custom JS)
-* Syntax highlighting (also possible with custom JS)
-* A complete Admin UI (largely possible through HTTP API, but not always ideal)
-* Integrated OpenID/BrowserID auth (largely possible through HTTP API, but not always ideal)
+* Monospace button
+* Syntax highlighting
+* A complete Admin UI
+* Integrated OpenID/BrowserID auth
 * Core features (chat, timeslider, import/export)
+
+**Devil's advocate:** Much of the above list is currently possible with custom JS/CSS or the HTTP API. Is a plugin API really necessary?
+
+**Response:** Custom JS/CSS is great, but it's only for UI changes. The HTTP API is great for _integrating_ EPLite with other applications. But if you want to _extend_ EPLite, writing a custom "front-end" app is often a cumbersome way to go about it.
 
 ## Hooks, or server.js pieces which plugins should have direct access to
 * The express app
