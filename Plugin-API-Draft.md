@@ -99,7 +99,7 @@ plugin.static = 'static'; // Name of plugin's static assets dir
 plugin.init = function() {
   plugin.serveJS(); // Everything in static/js will be available under "/plugins/example/js/"
   this.serveCSS(); // Same as above. Yes, plugin == this.
-  plugin.addMinifiedJS('pad.js', 'b.js'); // Appends "c.js" to the virtual pad.js minified file
+  plugin.addMinifiedJS('pad.js', 'b.js'); // Appends "b.js" to the virtual pad.js minified file
 
   var root = this.rootPath; // The full filesystem path to the plugin's root dir
   // plugin.env holds useful info and objects from core, such as the express app, socketio handler, etc.
@@ -121,7 +121,7 @@ plugin.init = function() {
 ## Other thoughts, concerns
 * Core will need to convert pad.html and timeslider.html to templates. Which engine should we use?
  * [EJS](https://github.com/visionmedia/ejs) - Simple, HTML with embedded JS, should look familiar to most everyone **+1 jhollinger**
- * [Jade/HAML](http://jade-lang.com/) - Clean, pseudo-HTML with embedded JS, higher learning curve **-1 jhollinger**
+ * [Jade/HAML](http://jade-lang.com/) - Clean, pseudo-HTML with embedded JS, higher learning curve, somewhat "snooty" in this author's opinion **-1 jhollinger**
  * [JSDOM + Weld](http://blog.nodejitsu.com/micro-templates-are-dead) - Intriguing, but very high learning curve
 * How to ensure that a plugin works with a specific version of etherpad lite?
 * How to enable plugins? Live via an admin interface or in a config file?
