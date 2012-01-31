@@ -90,10 +90,12 @@ exit 0
 ```
 
 ##Ubuntu 10.04 (upstart)
-
- * tailor EPHOME and EPUSER
- * save to /etc/init/etherpad-lite.conf
- * sudo start etherpad-lite
+1. Create a user called etherpad-lite
+2. Create a log folder for the service /var/log/etherpad-lite
+3. Ensure the etherpad-lite user have full access to the log and the git folder
+4. Save the following script to /etc/init/etherpad-lite.conf
+5  Set EPHOME and EPUSER to the proper values
+5. Run sudo start etherpad-lite
 
 ```
 description "etherpad-lite"
