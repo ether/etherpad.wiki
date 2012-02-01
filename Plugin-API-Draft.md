@@ -129,3 +129,4 @@ plugin.init = function() {
 * We need to find a way to get a list of all etherpad lite plugins in
 the npm registry.
 * We need some way so etherpad lite can find the the installed plugins. 
+* Some plugins will need configs
