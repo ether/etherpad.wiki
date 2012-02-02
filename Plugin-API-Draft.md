@@ -15,26 +15,6 @@ This is extremely early work - one might even say speculation - on a proposed pl
 * It should use a "global" hooks system
  * i.e. use of hooks should not be isolated to plugins. core should use hooks to build (and obviously execute) as much behavior as possible
 
-## A trivial example
-This example should present the absolute minimum amount of code needed to create a plugin that does some small thing.
-
-This plugin is an npm module named "epl-huzzah". This is its index.js file.
-<pre>
-var plugin = module.exports;
-
-plugin.name = "huzzah";
-plugin.version = "1.0";
-
-plugin.init = function(on) {
-  // Add a routes to the app
-  on.init.app(function(app) {
-    app.get('/p/:pad/huzzah', function(req, res) {
-      plugin.render(res, 'my_template');
-    });
-  });
-}
-</pre>
-
 ## Examples of functionality/plugins
 * Monospace button
 * Syntax highlighting
@@ -144,3 +124,4 @@ plugin.init = function(on) {
 the npm registry.
 * We need some way so etherpad lite can find the the installed plugins. 
 * Some plugins will need configs
+* Lots of references to static/js/plugins.js, but it's not obvious (to jhollinger) if they do anything
