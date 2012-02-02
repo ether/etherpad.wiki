@@ -12,6 +12,8 @@ This is extremely early work - one might even say speculation - on a proposed pl
  * This moves EPLite towards a "platform" mentality, rather than "an app with some integration points"
 * Common, tedious things should be made trivial (e.g. serving custom static assets, rendering templates, adding buttons to the editor)
 * "Convention over configuration" - a plugin should be functional (though probably not finished) with but a few lines of code. The author shouldn't even have to `require` anything up-front.
+* It should use a "global" hooks system
+ * i.e. use of hooks should not be isolated to plugins. core should use hooks to build (and obviously execute) as much behavior as possible
 
 ## A trivial example
 This example should present the absolute minimum amount of code needed to create a plugin that does some small thing.
@@ -23,13 +25,12 @@ var plugin = module.exports;
 plugin.name = "huzzah";
 plugin.version = "1.0";
 
-plugin.init = function() {
-  // Add a button to the pad editor which takes user to the route below. Any ideas?
-  plugin.addButton(...
-
-  // Add a route to the app
-  plugin.env.app.get('/p/:pad/huzzah', function(req, res) {
-    res.send(req.params.pad + "! Huzzah!");
+plugin.init = function(on) {
+  // Add a routes to the app
+  on.init.app(function(app) {
+    app.get('/p/:pad/huzzah', function(req, res) {
+      plugin.render(res, 'my_template');
+    });
   });
 }
 </pre>
@@ -40,16 +41,13 @@ plugin.init = function() {
 * A complete Admin UI
 * Integrated OpenID/BrowserID auth
 * Core features (chat, timeslider, import/export)
-
-**Devil's advocate:** Much of the above list is currently possible with custom JS/CSS or the HTTP API. Is a plugin API really necessary?
-
-**Response:** Custom JS/CSS is great, but it's only for UI changes. The HTTP API is great for _integrating_ EPLite with other applications. But if you want to _extend_ EPLite, writing a custom "front-end" app is often a cumbersome way to go about it.
+* Emailing pad change notifications to authors
 
 ## Hooks, or server.js pieces which plugins should have direct access to
 * The express app
 * SocketIORouter
-* The async object from server.js - easier if they don't have to `require` it
-* All the other plugins
+* The async object from server.js (easier if they don't have to `require`/dependencyify it)
+* All the other plugins?
 * the console, version, root path, server.js.exports.maxAge
 * Minify.js - they should be able to append files to pad.js/timeslider.js, or create new minified chains
 * Hooks for customizing various parts of the pad editor
@@ -96,25 +94,41 @@ plugin.templates = 'templates'; // Name of plugin's template dir
 plugin.static = 'static'; // Name of plugin's static assets dir
 
 // Right before this hook, the plugin is assigned a new prototype, which contains the API
-plugin.init = function() {
-  plugin.serveJS(); // Everything in static/js will be available under "/plugins/example/js/"
-  this.serveCSS(); // Same as above. Yes, plugin == this.
-  plugin.addMinifiedJS('pad.js', 'b.js'); // Appends "b.js" to the virtual pad.js minified file
+plugin.init = function(on) {
+  on.init.app(function(app) {
+    plugin.serveJS(app); // Serves <plugin>/static/js/ under "/plugins/example/js/"
+    plugin.serveCSS(app); // CSS equivalent to above
 
-  var root = this.rootPath; // The full filesystem path to the plugin's root dir
-  // plugin.env holds useful info and objects from core, such as the express app, socketio handler, etc.
-  var eplRoot = this.env.rootPath; // The full filesystem path to the EPL installation
-  plugin.env.console.log("Logging!");
-
-  // Direct access to the Express app - it's a great framework, why not?
-  plugin.env.app.get('/some/path, function(req, res) {
-    // A helper which gives "res.render" the full path to this plugin's templates
-    plugin.render(res, 'huzzah');
+    app.get('/some/path, function(req, res) {
+      plugin.render(res, 'huzzah'); // Calls "res.render" using a plugin's template
+    });
   });
 
-  // Add a component to the socketio handler
-  var iothing = require('./socketio_thing');
-  plugin.env.socketIO.addComponent('example, iothing);
+  on.init.socketIO(function(socketIO) {
+    var iothing = require('./socketio_thing');
+    socketIO.addComponent('example, iothing);
+  });
+
+  on.init.minify(function(minify) {
+    // Appends "b.js" to the virtual pad.js minified file
+    minify.addJS('pad.js', plugin.jsPath('b.js'));
+    // Creates a new minified chain called "foo.js" and adds two files from the plugin
+    minify.addJS('foo.js', plugin.jsPath('foo1.js'));
+    minify.addJS('foo.js', plugin.jsPath('foo2.js'));
+  });
+
+  // Add a button to the pad editor. Any more specific ideas?
+  on.pad.editor(function(editor) {
+    editor.addButton(...
+  });
+
+  on.pad.change(function(pad, changeset) {
+    // email authors about changeset
+  });
+
+  plugin.rootPath; // The full filesystem path to the plugin's root dir
+  plugin.env.rootPath; // The full filesystem path to the EPL installation
+  plugin.env.console.log("Logging!");
 }
 </pre>
 
