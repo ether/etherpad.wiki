@@ -114,9 +114,10 @@ plugin.init = function(on) {
 
 ## Other thoughts, concerns
 * Core will need to convert pad.html and timeslider.html to templates. Which engine should we use?
- * [EJS](https://github.com/visionmedia/ejs) - Simple, HTML with embedded JS, should look familiar to most everyone **+1 jhollinger**
+ * [EJS](https://github.com/visionmedia/ejs) - Simple, HTML with embedded JS, should look familiar to most everyone **+1 jhollinger** **+1 Pita**
  * [Jade/HAML](http://jade-lang.com/) - Clean, pseudo-HTML with embedded JS, higher learning curve, somewhat "snooty" in this author's opinion **-1 jhollinger**
  * [JSDOM + Weld](http://blog.nodejitsu.com/micro-templates-are-dead) - Intriguing, but very high learning curve
+ * [hogan.js](https://github.com/twitter/hogan.js) - Looks even simpler then EJS
 * How to ensure that a plugin works with a specific version of etherpad lite?
 * How to enable plugins? Live via an admin interface or in a config file?
 * How can we detect plugins that are jamming up async due to dropped callbacks?
