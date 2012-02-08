@@ -231,7 +231,28 @@ server {
     }
 ```
 
+## IIS 6 - This is currently part tested.
 
+You need to download and install Ionics Isapi Rewrite Filter, when installing select the site you wish to use to reverse proxy.
+Browse to your websites root and create a file called IIRF.ini
+
+Add this to the file:
+```IIS6
+RewriteBase OFF
+ProxyPass          ^/pad/(.*)$   http://etherpad.internal.example.org:9001/
+ProxyPass          ^/p/(.*)$   http://etherpad.internal.example.org:9001/p/$1
+ProxyPass          ^/static/(.*)$   http://etherpad.internal.example.org:9001/static/$1
+ProxyPass          ^/socket.io/(.*)$   http://etherpad.internal.example.org:9001/socket.io/$1
+ProxyPass          ^/minified/(.*)$   http://etherpad.internal.example.org:9001/minified/$1
+ProxyPass          ^/ep/(.*)$   http://etherpad.internal.example.org:9001/ep/$1
+ProxyPass          ^/api/(.*)$   http://etherpad.internal.example.org:9001/api/$1
+ProxyPass          ^/error/(.*)$   http://etherpad.internal.example.org:9001/error/$1
+ProxyPass          ^/jserror/(.*)$   http://etherpad.internal.example.org:9001/jserror/$1
+ProxyPassReverse   /	http://etherpad.internal.example.org:9001/
+```
+Save and close
+
+Stop and Start the IIS site.
 
 ## IIS 7.0
 
