@@ -162,7 +162,7 @@ end script
 
 ##Windows (nssm)
 
-1. Download and extract [nssm](https://iain.cx/src/nssm/), the non-sucking service manager. This application allows you to host an executable as a Windows service.
+1. Download and extract [nssm](https://iain.cx/src/nssm/), the non-sucking service manager. This application allows you to host an executable as a Windows service.  Put the nssm binary into a folder that is set in your PATH IE \windows\system32
 2. Install the service: `nssm.exe install etherpad C:\etherpad-location\bin\node.exe C:\etherpad-location\node\server.js`. Nssm creates the service under the Local System account, so you might want to consider changing this afterwards.
 3. Launch it: Run `net start etherpad`.
 
