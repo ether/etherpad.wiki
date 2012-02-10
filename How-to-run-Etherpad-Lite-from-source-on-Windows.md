@@ -1,3 +1,5 @@
+**This guide currently does not work**
+
 This describes how to run Etherpad Lite on Windows from the source distribution (ie for developers wanting to hack on Etherpad Lite in a Windows environment). If you just want to run Etherpad Lite on Windows, see [the main README](https://github.com/Pita/etherpad-lite/blob/master/README.md) for installation instructions.
 
 1. Fork and clone etherpad-lite
