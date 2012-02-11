@@ -15,6 +15,7 @@
 * [How to use Etherpad-Lite with jQuery](https://github.com/Pita/etherpad-lite/wiki/How-to-use-Etherpad-Lite-with-jQuery)
 * [How to use Etherpad Lite with MySQL](https://github.com/Pita/etherpad-lite/wiki/How-to-use-Etherpad-Lite-with-MySQL)
 * [Embed Parameters](https://github.com/Pita/etherpad-lite/wiki/Embed-Parameters)
+* [How to use Etherpad Lite on MediaWiki pages (MediaWiki extension)](https://www.mediawiki.org/wiki/Extension:EtherpadLite)
 * [How to migrate the database from Etherpad to Etherpad Lite](https://github.com/Pita/etherpad-lite/wiki/How-to-migrate-the-database-from-Etherpad-to-Etherpad-Lite)
 * [How to enable importing and exporting different file formats in Ubuntu or OpenSuse or SLES with AbiWord](https://github.com/Pita/etherpad-lite/wiki/How-to-enable-importing-and-exporting-different-file-formats-in-Ubuntu-or-OpenSuse-or-SLES-with-AbiWord)
 * [How to deploy Etherpad Lite to CloudFoundry.com](https://github.com/Pita/etherpad-lite/wiki/How-to-deploy-Etherpad-Lite-on-Cloudfoundry.com)
