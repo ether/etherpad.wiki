@@ -105,7 +105,9 @@ stop on runlevel [!2345]
 
 env EPHOME=/usr/local/etherpad-lite
 env EPLOGS=/var/log/etherpad-lite
-env EPUSER=nobody
+env EPUSER=etherpad-lite
+
+respawn
 
 pre-start script
     chdir $EPHOME
