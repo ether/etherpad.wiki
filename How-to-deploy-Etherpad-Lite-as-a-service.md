@@ -120,7 +120,7 @@ end script
 
 script
   cd $EPHOME/node
-  exec su -s /bin/sh -c 'exec "$0" "$@"' $EPUSER node server.js \
+  exec su -s /bin/sh -c 'exec "$0" "$@"' $EPUSER -- node server.js \
                         >> $EPLOGS/access.log \
                         2>> $EPLOGS/error.log
 end script
