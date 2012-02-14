@@ -16,6 +16,6 @@ The above code will hide the chat AND the line numbers.
 * `showControls` : false/true
 * `showChat` : false/true
 * `useMonospaceFont` : false/true
-* `userName` : string
+* `userName` : rawurlencoded string (example: "userName=Etherpad%20User")
 * `noColors` : false/true
 
