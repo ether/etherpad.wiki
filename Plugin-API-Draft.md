@@ -24,6 +24,7 @@ A working of example of how some of this *could* be implemented lives at https:/
 * Integrated OpenID/BrowserID auth
 * Core features (chat, timeslider, import/export)
 * Emailing pad change notifications to authors
+* The colou?r picker - the packaged one could be extended or completely overwritten
 
 ## Hooks, or server.js pieces which plugins should have direct access to
 * The express app
