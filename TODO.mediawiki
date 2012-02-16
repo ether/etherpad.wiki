@@ -77,4 +77,4 @@ I think the work can start with support for pictures, and a button for enable/di
 
 I am not a techie so i dont know if i just look over something, but i would luv a embed code which just takes out/exports the content of the pad, not the whole editor with all the surrounding editor button. (I am looking for a way where a single central social editing place will update content on several websites at the same time)(MyPixelsOnYourScreen)
 
-Have you considered implementing Redis? I don't know the exact performance needs of etherpad as far as DB access, but in some cases I'd just rather not have an SQL server at all, and SQLite for heavy write traffic is dubious.
+Have you considered implementing Redis? I don't know the exact performance needs of etherpad as far as DB access, but in some cases I'd just rather not have an SQL server at all, and SQLite for heavy write traffic is dubious. -- thepicard
