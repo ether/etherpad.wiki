@@ -116,7 +116,7 @@ plugin.init = function(on) {
 
 ## Other thoughts, concerns
 * Core will need to convert pad.html and timeslider.html to templates. Which engine should we use?
- * [EJS](https://github.com/visionmedia/ejs) - Simple, HTML with embedded JS, should look familiar to most everyone **+1 jhollinger** **+1 Pita**
+ * [EJS](https://github.com/visionmedia/ejs) - Simple, HTML with embedded JS, should look familiar to most everyone **+1 jhollinger** **+1 Pita** **+1 fourplusone**
  * [Jade/HAML](http://jade-lang.com/) - Clean, pseudo-HTML with embedded JS, higher learning curve, somewhat "snooty" in this author's opinion **-1 jhollinger**
  * [JSDOM + Weld](http://blog.nodejitsu.com/micro-templates-are-dead) - Intriguing, but very high learning curve
  * [hogan.js](https://github.com/twitter/hogan.js) - Looks even simpler then EJS
@@ -131,3 +131,4 @@ the npm registry.
 * Should there be async as well as sync Hooks?
  * async hooks for thinks like authentication, middleware (and almost everything server side)
  * sync hooks editor related stuff like input validation etc
+* A branch on Pita/etherpad-lite where some code (i.e. parts ofhttps://github.com/jhollinger/etherpad-lite/tree/plugin_api_ideas) could be pulled into/discussed
