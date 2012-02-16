@@ -128,3 +128,6 @@ the npm registry.
 * We need some way so etherpad lite can find the the installed plugins. 
 * Some plugins will need configs
 * Lots of references to static/js/plugins.js, but it's not obvious (to jhollinger) if they do anything
+* Should there be async as well as sync Hooks?
+ * async hooks for thinks like authentication, middleware (and almost everything server side)
+ * sync hooks editor related stuff like input validation etc
