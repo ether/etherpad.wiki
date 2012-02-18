@@ -32,6 +32,7 @@ Writing in ALL CAPS or using HTML tags can make your contribution difficult to r
 Help look after your community. The community is here for the benefit and enjoyment of members like you. If you notice content within the community that is in appropriate or does not abide by the guidelines, please report it to our site moderators via the Contact Us form.
 
 [Use the Discussion Group to request mentoring.](http://groups.google.com/group/etherpad-open-source-discuss)
+
 [We track issues and accept feature requests here.](https://github.com/Pita/etherpad-lite/issues)
 
 # Basic programming guidelines
