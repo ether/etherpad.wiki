@@ -2,7 +2,9 @@ We do our best to welcome all newcommers to the Etherpad Foundation.  Thank you 
 
 The guidelines are here to:
 1. Help you become a valuable contributor to the community.
+
 2. Explain what kind of conduct to avoid.
+
 3. Make sure the community is enjoyable for - and respectful of - all our users.
 
 Please interact with other users accordingly and conduct yourself as you would in any professional setting.
