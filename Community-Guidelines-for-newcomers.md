@@ -1,4 +1,4 @@
-We do our best to welcome all newcommers to the Etherpad Foundation.  Thank you for taking a moment to review our guidelines.  
+We do our best to welcome all newcomers to the Etherpad Foundation.  Thank you for taking a moment to review our guidelines.  
 
 The guidelines are here to:
 
