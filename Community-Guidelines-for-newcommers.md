@@ -31,9 +31,12 @@ It's up to you, and only you, to decide whether or not to share personal informa
 Writing in ALL CAPS or using HTML tags can make your contribution difficult to read. Excessive typographic symbols, special characters, and instant/text messaging slang can be equally hard to read and may also be confusing to users who are unfamiliar with their meanings. Try to follow standard email etiquette.
 Help look after your community. The community is here for the benefit and enjoyment of members like you. If you notice content within the community that is in appropriate or does not abide by the guidelines, please report it to our site moderators via the Contact Us form.
 
+## Useful links.
 [Use the Discussion Group to request mentoring.](http://groups.google.com/group/etherpad-open-source-discuss)
 
 [We track issues and accept feature requests here.](https://github.com/Pita/etherpad-lite/issues)
+
+[Other contact methods.](http://etherpad.org/contact/)
 
 # Basic programming guidelines
 @pitapoison, please complete this.  I found this book really useful: http://www.amazon.com/JavaScript-Good-Parts-Douglas-Crockford/dp/0596517742 for basic formatting and design details.
