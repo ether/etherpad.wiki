@@ -18,6 +18,12 @@ This abstract describes an idea for a real-time co-browsing experience, with a p
 
 # Engagement with the wider world
 
+* Some Etherpad-related bounties are available to work on on [Gun.IO](http://gun.io).
+
 * There has been [discussion](http://strategy.wikimedia.org/wiki/Proposal:Etherpad-based_editing) of Etherpad-based editing for Mediawiki pages.
 
 * Etherpad will be used as the default editor for the new PlanetMath.org mathematics community website.
+
+# Upcoming
+
+* Expect to see more information for new developers on [OpenHatch](http://openhatch.org/).
