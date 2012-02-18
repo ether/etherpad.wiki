@@ -1,6 +1,7 @@
 We do our best to welcome all newcommers to the Etherpad Foundation.  Thank you for taking a moment to review our guidelines.  
 
 The guidelines are here to:
+
 1. Help you become a valuable contributor to the community.
 
 2. Explain what kind of conduct to avoid.
