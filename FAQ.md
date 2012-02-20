@@ -4,7 +4,7 @@
 No, it isn't. We don't want to copy every feature of Etherpad. We try to copy the good parts and replace/remove the bad parts. We will never include a feature just because it's in Etherpad.
 
 ## I want to include Etherpad Lite into my web application, can I do that?
-Yes. That's one of the main goals of Etherpad Lite. We're working on an [API](https://github.com/Pita/etherpad-lite/wiki/HTTP-API-Draft) that allows you to manage pads. The API will allow you to map your users and their permissions to Etherpad, so you don't need to manage two user systems.
+Yes. That's one of the main goals of Etherpad Lite. We're working on an [API](https://github.com/Pita/etherpad-lite/wiki/HTTP-API) that allows you to manage pads. The API will allow you to map your users and their permissions to Etherpad, so you don't need to manage two user systems.
 
 ## Is it stable?
 At the moment there are daily changes. We will do a stable release on the 1st of December 2011.
@@ -25,7 +25,7 @@ Both var/dirty.db and MySQL grow quickly. How can this be cut down to a smaller 
 ???
 
 ## How can I view all existing pads and delete certain pads from my set of pads?
-You should use the [API](https://github.com/Pita/etherpad-lite/wiki/HTTP-API-Draft) to delete certain pads from your set of pads.
+You should use the [API](https://github.com/Pita/etherpad-lite/wiki/HTTP-API) to delete certain pads from your set of pads.
 
 ## Has someone already written an adminstration web page where I can send API commands to manage my Etherpad Lite online?
 (A simple jQuery- and EP-API-powered example framework in the git repository which can fire API calls would be a nice-to-have and a quick answer and solution to several questions and problems such as pad deletion and pad-wise password protection. Filed as improvement bug [192](https://github.com/Pita/etherpad-lite/issues/192).
