@@ -226,6 +226,7 @@ server {
     location /pad {        
         rewrite                /pad/(.*) /$1 break;
         proxy_pass             http://localhost:9001/;
+        proxy_redirect         / /pad/;
         proxy_set_header       Host $host;
         proxy_buffering off;
     }
