@@ -1,6 +1,6 @@
 [Wordpress Etherpad Lite Plugin](http://wordpress.org/extend/plugins/wp-etherpad-lite/)
 
-[Drupal sandbox plugin](http://drupal.org/project/etherpad)
+[Drupal plugin](http://drupal.org/project/etherpad)
 
 [Mediawiki plugin](http://www.mediawiki.org/wiki/Extension:EtherpadLite)
 
