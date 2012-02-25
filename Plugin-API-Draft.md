@@ -132,4 +132,4 @@ the npm registry.
 * Should there be async as well as sync Hooks?
  * async hooks for thinks like authentication, middleware (and almost everything server side)
  * sync hooks editor related stuff like input validation etc
-* A branch on Pita/etherpad-lite where some code (i.e. parts ofhttps://github.com/jhollinger/etherpad-lite/tree/plugin_api_ideas) could be pulled into/discussed
+* A branch on Pita/etherpad-lite where some code (i.e. parts of https://github.com/jhollinger/etherpad-lite/tree/plugin_api_ideas) could be pulled into/discussed **+1 jhollinger**
