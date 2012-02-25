@@ -44,13 +44,12 @@ Litter this with code examples of how you'd like things to work.
 <pre>
 npm_modules/
  epl-example/
-  index.js
-  lib/
-   example.js
+  index.js (main file)
+  lib/ (optional, for use by main file)
    socketio_thing.js
-  templates/
+  templates/ (optional, default template location)
    huzzah.ejs
-  static/
+  static/ (optional, default static file location)
    js/
     a.js
     b.js
@@ -61,23 +60,28 @@ npm_modules/
 
 index.js
 <pre>
-module.exports = require('./lib/example.js');
-</pre>
-
-lib/example.js
-<pre>
 var plugin = module.exports;
 
-// Required settings
+// Required config
 plugin.name = 'example';
 plugin.version = '1.0';
 
-// Optional settings with sensible defaults. These are the defaults.
+// Optional config with sensible defaults. These are the defaults.
 plugin.templates = 'templates'; // Name of plugin's template dir
 plugin.static = 'static'; // Name of plugin's static assets dir
 
-// Right before this hook, the plugin is assigned a new prototype, which contains the API
+// Optional pre-init hook. Run before any plugins' init hooks.
+plugin.preInit = function() {
+}
+
+// Optional post-init hook. Run after all plugins' init hooks.
+plugin.postInit = function() {
+}
+
+// The primary callback, passed the hooks object.
+// Right before preInit, the module is assigned a new prototype, which contains the API.
 plugin.init = function(on) {
+  // Hook for access to the Express app
   on.init.app(function(app) {
     plugin.serveJS(app); // Serves <plugin>/static/js/ under "/plugins/example/js/"
     plugin.serveCSS(app); // CSS equivalent to above
@@ -87,11 +91,13 @@ plugin.init = function(on) {
     });
   });
 
+  // Hook for access to the socket.io handler
   on.init.socketIO(function(socketIO) {
     var iothing = require('./socketio_thing');
     socketIO.addComponent('example, iothing);
   });
 
+  // Hook for adding minified files
   on.init.minify(function(minify) {
     // Appends "b.js" to the virtual pad.js minified file
     minify.addJS('pad.js', plugin.jsPath('b.js'));
@@ -105,10 +111,12 @@ plugin.init = function(on) {
     editor.addButton(...
   });
 
+  // Hook for saving a changset
   on.pad.change(function(pad, changeset) {
     // email authors about changeset
   });
 
+  // These (and other) attributes are inherited from the plugin's prototype, which automatically assigned
   plugin.rootPath; // The full filesystem path to the plugin's root dir
   plugin.env.rootPath; // The full filesystem path to the EPL installation
   plugin.env.console.log("Logging!");
