@@ -70,3 +70,7 @@ cd ../..
 bin/run.sh
 lynx http://YOUR_SERVER_IP:YOUR_SERVER_PORT/apples
 ```
+
+# Step 7.
+[Read some more about the plugin framework including how to manage parts.]
+(https://github.com/Pita/etherpad-lite/wiki/More-Etherpad-plugin-reading)
