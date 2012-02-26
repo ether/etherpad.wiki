@@ -45,6 +45,19 @@ nano epp.json
 }
 ```
 # Step 4.
+Create your actual plugin Javascript code.
+```bash
+nano apples.js
+```
+```javascript
+exports.expressCreateServer = function (hook_name, args, cb) {
+  args.app.get('/otherpart', function(req, res) {
+      res.send("<em>Abra cadabra</em>");
+  });
+}
+```
+
+# Step 5.
 Install your plugin:
 ```bash
 npm install epp_my_example
