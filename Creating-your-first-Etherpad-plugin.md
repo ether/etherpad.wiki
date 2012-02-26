@@ -3,8 +3,8 @@ Creating your own plugin in Etherpad Lite is really simple.   You will need some
 # Step 1.
 ```bash
 cd {DIR_WHERE_ETHERPAD_LITE_IS_INSTALLED/plugins-available}
-mkdir epp_my_example
-cd epp_my_example
+mkdir ep_my_example
+cd ep_my_example
 npm init
 ```
 You can safely accept all the default settings suggested by npm init
@@ -17,7 +17,7 @@ nano package.json
 ```
 ```javascript
 {
-  "name": "epp_my_example",  // Your plugin name must begin with epp_  
+  "name": "ep_my_example",  // Your plugin name must begin with ep_  
   "description": "Adds an Apple response on /apples",
   "version": "0.0.1",
   "author": "RedHog (Egil Moeller) <egil.moller@freecode.no>",
@@ -38,7 +38,7 @@ nano epp.json
     {
       "name": "apples",
       "hooks": {
-        "expressCreateServer": "epp_my_example/apples:expressCreateServer"
+        "expressCreateServer": "ep_my_example/apples:expressCreateServer"
       }
     }
   ]
