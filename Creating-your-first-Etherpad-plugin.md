@@ -1,4 +1,4 @@
-Creating your own plugin in Etherpad Lite is really simple.   You will need some basic Javascript understanding.
+Creating your own plugin in Etherpad Lite is really simple.   You will need some basic Javascript understanding.  This documentation is written for linux users but can be extremely simply transferred over to other operating systems.
 
 # Step 1.
 ```bash
