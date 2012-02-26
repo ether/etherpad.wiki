@@ -28,9 +28,9 @@ nano package.json
 ```
 # Step 3.
 
-Edit your plugin config file **epp.json**
+Edit your plugin config file **ep.json**
 ```bash
-nano epp.json
+nano ep.json
 ```
 ```javascript
 {
@@ -60,13 +60,13 @@ exports.expressCreateServer = function (hook_name, args, cb) {
 # Step 5.
 Install your plugin:
 ```bash
-npm install epp_my_example
+npm install ep_my_example
 ```
 
 
 # More Reading
 A plugin is made up of a number of files.  These files are:
-## epp.json
+## ep.json
 This file registers callback functions (hooks), and indicates the parts of a plugin and the order of execution, you will only need to edit this if your plugin conflicts with other plugins.
 ## plugin.js
 Where the functions that will be called are
@@ -81,33 +81,33 @@ A functions job is to perform a desired task.  Your must then specify which hook
 Pre/Post defines the order in which parts of a plugin are executed.  This is required to ensure that plugins and their hooks are executed in the correct order.
 Pre defines parts that must be excected previously to this part executing.
 
-===={epp_monospace/epp.json}====
+===={ep_monospace/ep.json}====
 ```javascript
 {
   "parts": [
     { /* You need at least one part like this */
       "name": "plugin",
       "pre": [],
-      "post": ["epp_onemoreplugin/partone"]
+      "post": ["ep_onemoreplugin/partone"]
       "hooks": {
-        "toolbarButtons": "epp_monospace/plugin:getSomeToolbarButtons",
-        "changeToMonospace": "epp_monospace/plugin:getSomePopups",
+        "toolbarButtons": "ep_monospace/plugin:getSomeToolbarButtons",
+        "changeToMonospace": "ep_monospace/plugin:getSomePopups",
  }
         },
     { /* You can add as many parts as you want here... This is not required but it's in for reference purpose */
       "name": "otherpart",
-      "pre": ["epp_my_example/somepart", "epp_otherplugin/main"],
+      "pre": ["ep_my_example/somepart", "ep_otherplugin/main"],
       "post": [],
       "hooks": {
-        "somehookname": "epp_my_example/otherpart:somehook",
-        "morehook": "epp_my_example/otherpart:morehook"
+        "somehookname": "ep_my_example/otherpart:somehook",
+        "morehook": "ep_my_example/otherpart:morehook"
       }
     }
   ]
 }
 ```
-Each part must exist as a submodule that can be loaded using node.js:s require statement as require("epp_my_example/mypart");
+Each part must exist as a submodule that can be loaded using node.js:s require statement as require("ep_my_example/mypart");
 
 Each hook must exist as a function inside a module that can be loaded with require(); (
 
-For example the hook "epp_my_example/plugin:getSomeToolbarButtons" means the plugin framework will do hook_fn = require("epp_my_example/plugin").getSomeToolbarButtons;
+For example the hook "ep_my_example/plugin:getSomeToolbarButtons" means the plugin framework will do hook_fn = require("ep_my_example/plugin").getSomeToolbarButtons;
