@@ -29,7 +29,9 @@ nano package.json
 # Step 3.
 
 Edit your plugin config file **epp.json**
+```bash
 nano epp.json
+```
 ```javascript
 {
   "parts": [
