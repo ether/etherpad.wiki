@@ -4,20 +4,20 @@ You will need some basic Javascript understanding.
 
 # Step 1.
 ```bash
-  cd {DIR_WHERE_ETHERPAD_LITE_IS_INSTALLED/plugins-available}
-
-  mkdir epp_my_example
-
-  cd epp_my_example
-
-  npm init
+cd {DIR_WHERE_ETHERPAD_LITE_IS_INSTALLED/plugins-available}
+mkdir epp_my_example
+cd epp_my_example
+npm init
 ```
 You can safely accept all the default settings suggested by npm init
 
 # Step 2.
 
 Edit your plugin config file **package.json**
-_nano package.json_
+```bash
+nano package.json
+```
+```javascript
 {
   "name": "epp_my_example",  // Your plugin name must begin with epp_  
   "description": "Adds an Apple response on /apples",
@@ -27,11 +27,12 @@ _nano package.json_
   "dependencies": {},
   "engines": { "node": ">= 0.4.1 < 0.7.0" }
 }
-
+```
 # Step 3.
 
 Edit your plugin config file **epp.json**
-_nano epp.json_
+nano epp.json
+```javascript
 {
   "parts": [
     {
@@ -42,10 +43,12 @@ _nano epp.json_
     }
   ]
 }
-
+```
 # Step 4.
 Install your plugin:
-_npm install epp_my_example_
+```bash
+npm install epp_my_example
+```
 
 
 # More Reading
@@ -66,6 +69,7 @@ Pre/Post defines the order in which parts of a plugin are executed.  This is req
 Pre defines parts that must be excected previously to this part executing.
 
 ===={epp_monospace/epp.json}====
+```javascript
 {
   "parts": [
     { /* You need at least one part like this */
@@ -89,7 +93,7 @@ Pre defines parts that must be excected previously to this part executing.
     }
   ]
 }
-
+```
 Each part must exist as a submodule that can be loaded using node.js:s require statement as require("epp_my_example/mypart");
 
 Each hook must exist as a function inside a module that can be loaded with require(); (
