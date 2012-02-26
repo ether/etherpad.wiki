@@ -1,15 +1,17 @@
-
 Creating your own plugin in Etherpad Lite is really simple.
 
 You will need some basic Javascript understanding.
 
 # Step 1.
-
+```bash
   cd {DIR_WHERE_ETHERPAD_LITE_IS_INSTALLED/plugins-available}
-  mkdir epp_my_example
-  cd epp_my_example
-  npm init
 
+  mkdir epp_my_example
+
+  cd epp_my_example
+
+  npm init
+```
 You can safely accept all the default settings suggested by npm init
 
 # Step 2.
