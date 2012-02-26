@@ -63,6 +63,8 @@ Install your plugin:
 npm install ep_my_example
 ```
 
+# Step 6.
+Start your server and test it by visiting http://YOUR_SERVER_IP:YOUR_SERVER_PORT/apples
 
 # More Reading
 A plugin is made up of a number of files.  These files are:
