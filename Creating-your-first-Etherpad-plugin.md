@@ -52,7 +52,7 @@ nano apples.js
 ```javascript
 exports.expressCreateServer = function (hook_name, args, cb) {
   args.app.get('/apples', function(req, res) {
-      res.send("<em>Abra cadabra</em>");
+    res.send("<em>Abra cadabra</em>");
   });
 }
 ```
@@ -100,7 +100,6 @@ Pre defines parts that must be excected previously to this part executing.
       "post": [],
       "hooks": {
         "somehookname": "epp_my_example/otherpart:somehook",
-       
         "morehook": "epp_my_example/otherpart:morehook"
       }
     }
