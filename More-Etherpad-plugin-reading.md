@@ -40,8 +40,19 @@ Pre defines parts that must be excected previously to this part executing.
   ]
 }
 ```
-Each part must exist as a submodule that can be loaded using node.js:s require statement as require("ep_my_example/mypart");
 
-Each hook must exist as a function inside a module that can be loaded with require(); (
+Each part must exist as a submodule that can be loaded using node.js:s require statement as 
+```javascript
+require("ep_my_example/mypart");
+```
 
-For example the hook "ep_my_example/plugin:getSomeToolbarButtons" means the plugin framework will do hook_fn = require("ep_my_example/plugin").getSomeToolbarButtons;
+Each hook must exist as a function inside a module that can be loaded with require(); 
+
+For example the hook 
+```javascript
+ep_my_example/plugin:getSomeToolbarButtons
+```
+means the plugin framework will do 
+```javascript
+hook_fn = require("ep_my_example/plugin").getSomeToolbarButtons;
+```
