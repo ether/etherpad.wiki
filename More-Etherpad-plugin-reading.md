@@ -5,7 +5,7 @@ This file registers callback functions (hooks), and indicates the parts of a plu
 ## plugin.js
 Where the functions that will be called are
 ## package.json
-Where npm dependancies are dictated, the name and description of the plugin is set.
+Where npm dependencies are dictated, the name and description of the plugin is set.
 
 
 A functions job is to perform a desired task.  Your must then specify which hooks will call a function.  For example, if you write a function called HelloWorld() you must then specify in which hook you wish for this function to be executed.  Hooks are hard coded in Etherpad, [see this reference point] <-- to be done.  Here are the most commonly used hooks..
