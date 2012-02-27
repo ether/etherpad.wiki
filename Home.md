@@ -1,12 +1,3 @@
-## General
-
-* [Sites that run Etherpad Lite](https://github.com/Pita/etherpad-lite/wiki/Sites-that-run-Etherpad-Lite)
-* [FAQ](https://github.com/Pita/etherpad-lite/wiki/FAQ) 
-* [API](https://github.com/Pita/etherpad-lite/wiki/HTTP-API)
-* [Plugins](https://github.com/Pita/etherpad-lite/wiki/Plugin-API-Draft)
-* [TODO](https://github.com/Pita/etherpad-lite/wiki/TODO)
-* [Third Party integration plugins](https://github.com/Pita/etherpad-lite/wiki/Third-party-web-services-that-have-support-for-Etherpad-Lite)
-
 ## How to's
 
 * [How to install Etherpad Lite](https://github.com/Pita/etherpad-lite/blob/master/README.md)
@@ -21,3 +12,13 @@
 * [How to enable importing and exporting different file formats in Ubuntu or OpenSuse or SLES with AbiWord](https://github.com/Pita/etherpad-lite/wiki/How-to-enable-importing-and-exporting-different-file-formats-in-Ubuntu-or-OpenSuse-or-SLES-with-AbiWord)
 * [How to deploy Etherpad Lite to CloudFoundry.com](https://github.com/Pita/etherpad-lite/wiki/How-to-deploy-Etherpad-Lite-on-Cloudfoundry.com)
 * [How to run Etherpad Lite from source on Windows](https://github.com/Pita/etherpad-lite/wiki/How-to-run-Etherpad-Lite-from-source-on-Windows) (for developers)
+
+
+## General
+
+* [Sites that run Etherpad Lite](https://github.com/Pita/etherpad-lite/wiki/Sites-that-run-Etherpad-Lite)
+* [FAQ](https://github.com/Pita/etherpad-lite/wiki/FAQ) 
+* [API](https://github.com/Pita/etherpad-lite/wiki/HTTP-API)
+* [Plugins](https://github.com/Pita/etherpad-lite/wiki/Plugin-API-Draft)
+* [TODO](https://github.com/Pita/etherpad-lite/wiki/TODO)
+* [Third Party integration plugins](https://github.com/Pita/etherpad-lite/wiki/Third-party-web-services-that-have-support-for-Etherpad-Lite)
