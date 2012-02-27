@@ -13,3 +13,5 @@ Wolfgang has 6 kids, they are the bane of his existance but he still loves them.
 Tazir's life is incredibly hostile.  His only real access to technology is via his smartphone which he uses to get regular blog/twitter updates about the violance in his area.  He uses ushahidi and other crowd sourcing technology to join protests in an attempt to topple the current governing regeim.  Tazir doesn't know about Etherpad, he hasn't heard of Etherpad and he is not really aware of what really-real time collaboration services can do for him.  Tazir's cousin, Iqram is an Etherpad power user.  He is currently using a self hosted Etherpad instance to provide lawyers a space to redraft the Syrian consitution.  Iqram is very similar to  Anders.  Tazir is not. Tazir could find etherpad useful to provide real time status updates in the form of images, text updates and general reporting of activities..  
 
 Note for developers: Timestamp needs discussing..  
+
+Credits for this idea to Lydia Pintscher who suggested this idea.
