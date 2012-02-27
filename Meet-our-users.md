@@ -14,4 +14,4 @@ Tazir's life is incredibly hostile.  His only real access to technology is via h
 
 Note for developers: Timestamp needs discussing..  
 
-Credits for this idea to Lydia Pintscher who suggested this idea.
+Credit to this idea to Lydia Pintscher who suggested this idea.
