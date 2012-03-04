@@ -6,15 +6,18 @@ In case you're not familiar with Cloud Foundry, it's an opensource platform as a
 * Login using your cf account `vmc login you_email_address`
 
 ### Get the code and configure
-* Get etherpad code with cf support: `git clone git://github.com/andl/etherpad-lite.git; cd etherpad-lite; git checkout cf-support`
-* Install node, npm and other dependency as usual.
-* Open `settings.json` and modify `pollingDuration` from 20 to **10**. The default 20 seconds polling duration of Socket.io is too long for cloud foundry.
+* Get etherpad code with cf support: `git clone git://github.com/rozcietrzewiacz/etherpad-lite.git; cd etherpad-lite`
+* Install `node`, `npm` and other dependencies as usual.
+* Copy/rename `settings.json.template` to `settings.json` and adjust the settings to your liking.
 
-### Upload application and bind mysql
-* Move to etherpad-lite folder. Execute `vmc push my-etherpad --no-start --mem 128M -n`. This command create a application called my-etherpad with 128M memory.
-* Create a mysql service `vmc create-service mysql`. VMC returns an alias like `Creating Service [mysql-1075b]: OK`
-* Bind mysql to application using the alias `vmc bind-service mysql-1075b my-etherpad`
-* Start the application `vmc start my-etherpad`
+### Upload Etherpad to CloudFoundry and bind a MySQL database service to it.
+* Create a MySQL service (replace *myDatabase* with a name of your choice) : `vmc create-service mysql myDatabase`
+* **[crucial step]** Make sure you're in the `etherpad-lite` folder and upload your Etherpad to the cloud with (replace *myEtherpad* with any name you want) : **`vmc push myEtherpad --mem=128 --runtime node06`**. You'll be asked a few questions this point - for most of them, you can just press <kbd>Enter</kbd>, but make sure to answer **`y`** to the following two:
+ - `Would you like to bind any services to 'myEtherpad'?`
+ - `Would you like to use an existing provisioned service?` - at this point, you'll be asked to select the service - choose the database service you've just created.
+  Also, note the URL at which your Etherpad-Lite installation will be available.
+* If all went well, you should now be able to point your browser to the url of your new Etherpad and start a new pad. Enjoy!
 
-### Example
-http://etherpad.cloudfoundry.com/p/hello
+### Notes
+* The `--runtime node06` option is currently necessary, since `vmc` does not properly recognize needed version of `node`. If omitted, a `0.4.*` version would be used by default, which does not work with current Etherpad-Lite due to missing `zlib` dependency.
+* One can also skip creating a `mysql` service before pushing, and create it when prompted.
