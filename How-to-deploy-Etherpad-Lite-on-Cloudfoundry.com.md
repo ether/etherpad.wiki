@@ -20,4 +20,4 @@ In case you're not familiar with Cloud Foundry, it's an opensource platform as a
 
 ### Notes
 - The `--runtime node06` option is currently necessary, since `vmc` does not properly recognize needed version of `node`. If omitted, a `0.4.*` version would be used by default, which does not work with current Etherpad-Lite due to missing `zlib` dependency.
-- One can also skip creating a `mysql` service before pushing, and create it when prompted.
+- One can also skip creating a `mysql` service before pushing, and create it when prompted by the `push` command.
