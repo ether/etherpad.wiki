@@ -1,5 +1,3 @@
-## FAQ
-
 ### Is this an Etherpad copy?
 No, it isn't. We don't want to copy every feature of Etherpad. We try to copy the good parts and replace/remove the bad parts. We will never include a feature just because it's in Etherpad.
 
