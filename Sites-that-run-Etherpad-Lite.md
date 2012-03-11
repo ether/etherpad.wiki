@@ -7,7 +7,6 @@
 * http://willyou.typewith.me/
 * https://pad.tem.li/ (SSL)
 * http://pad.fnordig.de/ or https://pad.fnordig.de/ (SSL)
-* http://fallaciouspads.net or http://pads.fallaciouslands.net
 * https://notes.typo3.org/ (SSL)
 * http://pad.planka.nu/
 * https://pad.lqdn.fr/ (SSL)
