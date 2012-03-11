@@ -5,7 +5,7 @@ No, it isn't. We don't want to copy every feature of Etherpad. We try to copy th
 Yes. That's one of the main goals of Etherpad Lite. We're working on an [API](https://github.com/Pita/etherpad-lite/wiki/HTTP-API) that allows you to manage pads. The API will allow you to map your users and their permissions to Etherpad, so you don't need to manage two user systems.
 
 ### Is it stable?
-At the moment there are daily changes. We will do a stable release on the 1st of December 2011.
+I can be regarded as stable.
 
 ### I want to use Etherpad Lite with database X, can I do that?
 Yes, but you have to add support. Adding support for a new database backend is very easy. Etherpad Lite uses simple key values. All you need is a database driver for node. We're using a database module called [ueberDB](https://github.com/Pita/ueberDB). Just fork it and add support for your database. 
