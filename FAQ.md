@@ -22,8 +22,8 @@ Both var/dirty.db and MySQL grow quickly. Production instances should use MySQL 
 ### How can I view all existing pads and delete certain pads from my set of pads?
 You should use the [API](https://github.com/Pita/etherpad-lite/wiki/HTTP-API) to delete certain pads from your set of pads.
 
-### Has someone already written an adminstration web page where I can send API commands to manage my Etherpad Lite online?
-(A simple jQuery- and EP-API-powered example framework in the git repository which can fire API calls would be a nice-to-have and a quick answer and solution to several questions and problems such as pad deletion and pad-wise password protection. Filed as improvement bug [192](https://github.com/Pita/etherpad-lite/issues/192).
+### Is there an adminstration web page where I can send API commands to manage my Etherpad Lite online?
+A simple jQuery- and EP-API-powered example framework in the git repository which can fire API calls would be a nice-to-have and a solution for pad deletion and pad password protection. Filed as improvement bug [192](https://github.com/Pita/etherpad-lite/issues/192).
 
 ### How can I limit to a certain set of pads? I wish to offer a certain number of pads (limiting the number of pads), and to offer a certain predefined set of pads with names "test", "mypad", "sandbox". Is this possible?
 No, you should put a feature request in for this.
