@@ -16,7 +16,7 @@
 
 ## General
 
-* [Sites that run Etherpad Lite](https://github.com/Pita/etherpad-lite/wiki/Sites-that-run-Etherpad-Lite)
+* [Sites That Run Etherpad Lite](https://github.com/Pita/etherpad-lite/wiki/Sites-that-run-Etherpad-Lite)
 * [FAQ](https://github.com/Pita/etherpad-lite/wiki/FAQ) 
 * [API](https://github.com/Pita/etherpad-lite/wiki/HTTP-API)
 * [Plugins](https://github.com/Pita/etherpad-lite/wiki/Plugin-API-Draft)
