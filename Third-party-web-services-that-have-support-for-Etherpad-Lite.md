@@ -7,3 +7,5 @@
 [PmWiki](http://www.pmwiki.org/wiki/Cookbook/EtherpadInclusion)
 
 [Atlassian](https://plugins.atlassian.com/plugin/details/530139)
+
+[Django client](https://github.com/sfyn/django_etherpad_lite)
