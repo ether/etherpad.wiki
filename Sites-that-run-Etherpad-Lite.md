@@ -19,3 +19,4 @@
 * http://pad.tn/
 * http://pad.anonymous-austria.com/
 * http://etherpad.brownbag.me/
+* http://paste.neersighted.com/
