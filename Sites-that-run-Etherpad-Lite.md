@@ -17,3 +17,4 @@
 * http://pad.xfce.org/
 * http://pad.tn/
 * http://pad.anonymous-austria.com/
+* http://etherpad.brownbag.me/
