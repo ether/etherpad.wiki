@@ -295,3 +295,37 @@ ListenHTTP
   End
 End
 ```
+
+## node-http-proxy
+
+Simple proxy server implemented in node.js with node-http-proxy.  This proxies on port 80 and 443.  The port 80 proxy proxies to port 81 (where Apache is listening), and the port 443 proxy connects to Etherpad on port 9001.
+
+```javascript
+var fs = require('fs'),                                                                                                                                                              
+http = require('http'),                                                                                                                                                              
+https = require('https'),                                                                                                                                                            
+httpProxy = require('http-proxy');                                                                                                                                                   
+                                                                                                                                                                                     
+//                                                                                                                                                                                   
+// Create a HTTP proxy server                                                                                                                                                        
+//                                                                                                                                                                                   
+var regular_proxy = httpProxy.createServer(81, 'localhost').listen(80);                                                                                                              
+                                                                                                                                                                                     
+var routes_json = {                                                                                                                                                                  
+"server.org/pad": "127.0.0.1:9001",                                                                                                                                                  
+".*": "127.0.0.1:81"                                                                                                                                                                 
+};                                                                                                                                                                                   
+                                                                                                                                                                                     
+//                                                                                                                                                                                   
+// Create a HTTPS proxy server                                                                                                                                                       
+//                                                                                                                                                                                   
+var ssl_proxy = httpProxy.createServer({                                                                                                                                             
+    router: routes_json,                                                                                                                                                             
+    https: {                                                                                                                                                                         
+        key: fs.readFileSync('/etc/apache2/ssl/server.org.key', 'utf8'),                                                                                                             
+        cert: fs.readFileSync('/etc/apache2/ssl/server.org.crt', 'utf8'),                                                                                                            
+        ca: fs.readFileSync('/etc/apache2/ssl/gd_bundle.crt', 'utf8')                                                                                                                
+    },                                                                                                                                                                               
+}).listen(443);                                                                                                                                                                      
+
+```
