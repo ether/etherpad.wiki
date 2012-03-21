@@ -1,6 +1,6 @@
 * http://www.virtualpol.com/ (Self-governing democratic platforms ecosystem)
 * http://notes.occupy.net/
-* https://pad.riseup.net (SSL, tor exit enclave and hidden service, pads removed after 30days of inactivity)
+* https://pad.riseup.net/ (SSL, tor exit enclave and hidden service, pads removed after 30days of inactivity)
 * http://nextlevelpad.telecomix.org/
 * http://pad.factor.cc/ or https://factor.cc/pad/ (SSL)
 * http://beta.primarypad.com/
@@ -13,10 +13,11 @@
 * http://www.partidopirata.es (internal, testing) - Pirate Party of Spain
 * http://beta.publishwith.me or https://beta.publishwith.me (SSL)
 * http://qikpad.co.uk/
-* http://dev.ardupad.cc
+* http://dev.ardupad.cc/
 * http://pad.xfce.org/
 * http://pad.tn/
 * http://pad.anonymous-austria.com/
 * http://etherpad.brownbag.me/
 * http://paste.neersighted.com/
 * http://wuselpad.ironhide.de/
+* http://piratenpad.de/
