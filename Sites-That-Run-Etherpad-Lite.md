@@ -1,4 +1,5 @@
 * http://notes.occupy.net/
+* http://pad.dmptr.com/ (Has import enabled)
 * https://pad.riseup.net/ (SSL, tor exit enclave and hidden service, pads removed after 30days of inactivity)
 * http://nextlevelpad.telecomix.org/
 * http://pad.factor.cc/ or https://pad.factor.cc (SSL) or http://factor.cc/pad/ or https://factor.cc/pad/ (SSL)
