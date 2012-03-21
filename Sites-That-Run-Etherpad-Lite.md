@@ -20,3 +20,4 @@
 * http://paste.neersighted.com/
 * http://wuselpad.ironhide.de/
 * http://piratenpad.de/
+* http://pad.tihlde.org/
