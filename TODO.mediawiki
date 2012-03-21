@@ -79,4 +79,6 @@ I am not a techie so i dont know if i just look over something, but i would luv 
 
 Have you considered implementing Redis? I don't know the exact performance needs of etherpad as far as DB access, but in some cases I'd just rather not have an SQL server at all, and SQLite for heavy write traffic is dubious. -- thepicard
 
-Please implement the Pad management and User management of EP again, we loved it and wait for it desperately ;-) TinaJamPearl
+Please implement the Pad management and User management of EP again, we loved it and wait for it desperately ;-) 
+I realized that you have a httpAuth option - would it be possible to add this to the windows version, too? would be very helpfull.
+TinaJamPearl
