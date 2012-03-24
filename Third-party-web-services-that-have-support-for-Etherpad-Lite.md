@@ -8,4 +8,4 @@
 
 [Atlassian](https://plugins.atlassian.com/plugin/details/530139)
 
-[Django client](https://github.com/sfyn/django_etherpad_lite)
+[Django client](https://github.com/sfyn/django-etherpad-lite)
