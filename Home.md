@@ -12,6 +12,7 @@
 * [How to enable importing and exporting different file formats in Ubuntu or OpenSuse or SLES with AbiWord](https://github.com/Pita/etherpad-lite/wiki/How-to-enable-importing-and-exporting-different-file-formats-in-Ubuntu-or-OpenSuse-or-SLES-with-AbiWord)
 * [How to deploy Etherpad Lite to CloudFoundry.com](https://github.com/Pita/etherpad-lite/wiki/How-to-deploy-Etherpad-Lite-on-Cloudfoundry.com)
 * [How to run Etherpad Lite from source on Windows](https://github.com/Pita/etherpad-lite/wiki/How-to-run-Etherpad-Lite-from-source-on-Windows) (for developers)
+* [How to use Vagrant to build a local Etherpad Lite development VM](https://github.com/rhelmer/etherpad-vagrant#readme)
 
 
 ## General
