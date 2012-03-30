@@ -13,7 +13,7 @@
 * [How to deploy Etherpad Lite to CloudFoundry.com](https://github.com/Pita/etherpad-lite/wiki/How-to-deploy-Etherpad-Lite-on-Cloudfoundry.com)
 * [How to run Etherpad Lite from source on Windows](https://github.com/Pita/etherpad-lite/wiki/How-to-run-Etherpad-Lite-from-source-on-Windows) (for developers)
 * [How to use Vagrant to build a local Etherpad Lite development VM](https://github.com/rhelmer/etherpad-vagrant#readme)
-
+* [How to get a list of all pads](https://github/Pita/etherpad-lite/wiki/How-to-list-all-pads)
 
 ## General
 
