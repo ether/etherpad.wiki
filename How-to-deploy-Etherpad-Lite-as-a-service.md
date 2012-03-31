@@ -284,3 +284,11 @@ This is not an ideal solution, but it's good if you want a quick and easy way to
 4. That's it! You should have a basic functioning script to start and stop Etherpad-Lite with. The commands are `rc.d start etherpad-lite`, `rc.d stop etherpad-lite`, and `rc.d restart etherpad-lite`.
 
 5. If you want Etherpad-Lite to start automatically at boot, place the string `etherpad-lite` in the `DAEMONS` section in /etc/rc.conf, like this: `DAEMONS=(syslog-ng network netfs ntpd sshd crond httpd mysqld inspircd etherpad-lite)`
+
+## Slackware Linux/Porteus Linux/Byzantium Linux/You like to do things manually.
+
+1. Create a user 'etherpad-lite'
+2. Copy this initscript into the directory /etc/rc.d: https://github.com/Byzantium/Byzantium/blob/master/porteus/etherpad-lite/rc.etherpad-lite
+3. Edit the script, change the username the 'pad instance will run as.  Also change the value of the $HOMEDIR variable to be wherever Etherpad-Lite was installed to.
+4. **chmod 0755 /etc/rc.d/rc.etherpad-lite**
+5. Add the command **/etc/rc.d/rc.etherpad-lite start** to the /etc/rc.d/rc.local script if you prefer.
