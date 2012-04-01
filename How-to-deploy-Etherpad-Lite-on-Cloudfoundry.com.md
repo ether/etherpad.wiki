@@ -7,7 +7,7 @@ In case you're not familiar with Cloud Foundry, it's an opensource platform as a
 
 ### Get the code and configure
 * Get etherpad code with cf support: `git clone git://github.com/rozcietrzewiacz/etherpad-lite.git; cd etherpad-lite`
-* Install `node`, `npm` and other dependencies as usual.
+* Install `node`, `npm` and other dependencies as usual. (npm install)
 * Copy/rename `settings.json.template` to `settings.json` and adjust the settings to your liking.
 
 ### Upload Etherpad to CloudFoundry and bind a MySQL database service to it.
@@ -21,5 +21,3 @@ In case you're not familiar with Cloud Foundry, it's an opensource platform as a
 ### Notes
 - The `--runtime node06` option is currently necessary, since `vmc` does not properly recognize needed version of `node`. If omitted, a `0.4.*` version would be used by default, which does not work with current Etherpad-Lite due to missing `zlib` dependency.
 - One can also skip creating a `mysql` service before pushing, and create it when prompted by the `push` command.
-- Current Problem: CloudFoundry can't find the 'server.js' file in the 'node' folder.
--- See this cloudfoundry support entry: http://support.cloudfoundry.com/entries/21224627-node-js-error-301-application-not-found-vmc-not-searching-in-subfolder
