@@ -8,7 +8,7 @@ In case you're not familiar with Cloud Foundry, it's an opensource platform as a
 ### Get the code and configure
 * Get etherpad code with cf support: `git clone git://github.com/rozcietrzewiacz/etherpad-lite.git; cd etherpad-lite`
 * Install `node` as usual
-* Install `npm` and other dependencies with bin/installDeps.sh
+* Install `npm` and other dependencies with `bin/installDeps.sh`
 * Copy/rename `settings.json.template` to `settings.json` and adjust the settings to your liking.
 
 ### Upload Etherpad to CloudFoundry and bind a MySQL database service to it.
