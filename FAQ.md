@@ -56,4 +56,4 @@ This is currently a feature request: https://github.com/Pita/etherpad-lite/issue
 ```
 
 ### How is the changeset constructed from what I edit on the pad?
-See PDF files in the documentation folder: https://github.com/Pita/etherpad-lite/tree/master/doc/easysync .
+See PDF files in the [documentation folder](https://github.com/Pita/etherpad-lite/tree/master/doc/easysync) .
