@@ -23,3 +23,4 @@
 * [Plugins](https://github.com/Pita/etherpad-lite/wiki/Plugin-API-Draft)
 * [TODO](https://github.com/Pita/etherpad-lite/wiki/TODO)
 * [Third Party integration plugins](https://github.com/Pita/etherpad-lite/wiki/Third-party-web-services-that-have-support-for-Etherpad-Lite)
+* [Plugin Whishlist](https://github.com/Pita/etherpad-lite/wiki/Plugin-Wishlist)
