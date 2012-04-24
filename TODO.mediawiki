@@ -28,7 +28,7 @@ The server.js should be cooperative when parsing the requests, I mean, a better 
 
 === import / export ===
 * Printbutton (+1 MyPixelsOnYourScreen, +1 nodiscc, +1 TinaJamPearl)
-* Import/Export in native JSON with full pad history & authordata (+1 rspeer)
+* Import/Export in native JSON with full pad history & authordata (+1 rspeer, +1 dcht00)
 * Plugin system for etherpad lite (+1 themasch, +1 sciflow, +1 woodypl, +1 jhollinger)
 * http://code.google.com/p/google-code-prettify/ (easy to integrate and to customize, lightweight)
 * Create tests and may some kind of code style checker (+1 rspeer +1 emirotin)
