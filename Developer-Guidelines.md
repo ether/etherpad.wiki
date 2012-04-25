@@ -13,7 +13,8 @@ Please talk to people on the mailing list before you change this page
 
 ## How to code:
 * **Please write comments**. I don't mean you have to comment every line and every loop. I just mean, if you do anything thats a bit complex or a bit weird, please leave a comment. It's easy to do that if you do while you're writing the code. Keep in mind that you will probably leave the project at some point and that other people will read your code. Undocumented huge amounts of code are worthless
-* Use 2 spaces as indent. Never ever use tabs
+* Never ever use tabs
+* Indentation: JS/CSS: 2 spaces; HTML: 4 spaces
 * Don't overengineer. Don't try to solve any possible problem in one step. Try to solve problems as easy as possible and improve the solution over time
 * Do generalize sooner or later - if an old solution hacked together according to the above point, poses more problems than it solves today, reengineer it, with the lessons learned taken into account.
 * Keep it compatible to API-Clients/older DBs/configurations. Don't make incompatible changes the protocol/database format without good reasons
