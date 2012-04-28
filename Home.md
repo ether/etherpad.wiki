@@ -32,7 +32,7 @@
 
 * [Embedding a pad using the jQuery plugin](https://github.com/Pita/etherpad-lite/wiki/How-to-use-Etherpad-Lite-with-jQuery)
 * [Using Embed Parameters](https://github.com/Pita/etherpad-lite/wiki/Embed-Parameters)
-* [Integerating EPL in a third party app](https://github.com/Pita/etherpad-lite/wiki/Third-party-web-services-that-have-support-for-Etherpad-Lite) (e.g. Drupal)
+* [Integrating EPL in a third party app](https://github.com/Pita/etherpad-lite/wiki/Third-party-web-services-that-have-support-for-Etherpad-Lite) (Drupal, MediaWiki, WordPress, Atlassian, PmWiki)
 
 ### for Developers
 
