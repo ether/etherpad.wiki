@@ -4,12 +4,13 @@
 * [Sites that run Etherpad Lite](https://github.com/Pita/etherpad-lite/wiki/Sites-that-run-Etherpad-Lite)
 * [Third party apps with EPL support](https://github.com/Pita/etherpad-lite/wiki/Third-party-web-services-that-have-support-for-Etherpad-Lite)
 
-### For Developers
+### For Admins and Developers
 
+* [Plugins (available)](Plugins)
+* [Plugins (whishlist)](https://github.com/Pita/etherpad-lite/wiki/Plugin-Wishlist)
 * [Project to-do list](https://github.com/Pita/etherpad-lite/wiki/TODO)
 * [HTTP API](https://github.com/Pita/etherpad-lite/wiki/HTTP-API)
 * [Plugin API](https://github.com/Pita/etherpad-lite/wiki/Plugin-API-Draft)
-* [Plugin Whishlist](https://github.com/Pita/etherpad-lite/wiki/Plugin-Wishlist)
 
 ## How to's
 
