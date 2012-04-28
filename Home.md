@@ -6,7 +6,7 @@
 
 ### For Admins and Developers
 
-* [Plugins (available)](https://github.com/Pita/etherpad-lite/wiki/Plugins)
+* [Plugins (available)](https://github.com/etinquis/etherpad-plugins)
 * [Plugins (whishlist)](https://github.com/Pita/etherpad-lite/wiki/Plugin-Wishlist)
 * [Project to-do list](https://github.com/Pita/etherpad-lite/wiki/TODO)
 * [HTTP API](https://github.com/Pita/etherpad-lite/wiki/HTTP-API)
