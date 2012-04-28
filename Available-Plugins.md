@@ -1,5 +1,3 @@
-### List of available plugins
-
 * [ep_authornames](https://github.com/etinquis/etherpad-plugins)
 * [ep_copypad](https://github.com/redhog/ep_copypad)
 * ep_disable_change_author_name
