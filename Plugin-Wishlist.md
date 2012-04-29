@@ -6,9 +6,8 @@ This page provides space for some feature requests, that should / could / are wa
 * Spell check (see [#315](https://github.com/Pita/etherpad-lite/issues/315))
 * Import/Export with Google Docs (see [#432](https://github.com/Pita/etherpad-lite/issues/432))
 * partial Monospace'd sections (see [#460](https://github.com/Pita/etherpad-lite/issues/460))
-* add an edit tool button for inserting horizontal line (hr) tag
+* edit tool button for inserting horizontal line (hr) tag
+* edit tool button for quick insert of one's "signature" at the current cursor as shown here —— Wikinaut 2012-04-29 12:07 CET
 * partial code highlight sections (Javascript, PHP, ...)
 * QR code generator for pad link (and read-only link) (instead of built in QR code; see [#564](https://github.com/Pita/etherpad-lite/issues/564))
 * Administration panel plugin for pad creation, pad deletion, user and group creation, password maintenance (see [#192](https://github.com/Pita/etherpad-lite/issues/192))
-
-...
