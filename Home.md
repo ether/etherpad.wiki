@@ -6,11 +6,12 @@
 
 ### For Admins and Developers
 
-* [Plugins (available)](https://github.com/Pita/etherpad-lite/wiki/Available-Plugins)
-* [Plugins (wishlist)](https://github.com/Pita/etherpad-lite/wiki/Plugin-Wishlist)
+* [EPL Developer guidelines](https://github.com/Pita/etherpad-lite/wiki/Developer-Guidelines)
 * [Project to-do list](https://github.com/Pita/etherpad-lite/wiki/TODO)
 * [HTTP API](https://github.com/Pita/etherpad-lite/wiki/HTTP-API)
 * [Plugin API](https://github.com/Pita/etherpad-lite/wiki/Plugin-API-Draft)
+* [Plugins (available)](https://github.com/Pita/etherpad-lite/wiki/Available-Plugins)
+* [Plugins (wishlist)](https://github.com/Pita/etherpad-lite/wiki/Plugin-Wishlist)
 
 ## How to's
 
