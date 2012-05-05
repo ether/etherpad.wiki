@@ -17,6 +17,7 @@ The server.js should be cooperative when parsing the requests, I mean, a better 
 === installation issues ===
 * Make it easier to install and edit and create a one-line install (make) script like npm has (-1 micah -1 emirotin)
 * Add instructions for other, non-Debian Linux OS's on the Wiki. (-1 micah +1 emirotin -- put link to external article describing node.js install - would be enough)
+* Package it for (at least) Debian and try to have it integrated to official repos (+1 matlopes)
 
 === pad administration ===
 * on random pad name creation: before actually creating a random pad name, prompt the user to allow her to modify the generated hash to enable pad names like http://www.example.com/Wikinaut--To-Do-List-xBDztF8hjreDRktteg (assigned to Wikinaut)
@@ -37,6 +38,7 @@ The server.js should be cooperative when parsing the requests, I mean, a better 
 * Tables (+1 0ip, +1 scanferla , +1 bingjie, +1 jcharaoui, +1 MyPixelsOnYourScreen, -1 rspeer, +1 JanCBorchardt, +1 johnmclear)
 * when importing from clipboard or import, have a clean-up function which eliminates excess white spaces, and/or new lines.
 * Cleanup exports code (i. e. factor out common code in ExportDokuWiki.js and ExportHtml.js, see #141)
+* use the interoperable TextWheel format to easily push final text to CMS and any other system using it (see https://code.google.com/p/textwheel/wiki/TextWheel ) 
 
 === page editing and rendering ===
 * as a switchable option: mark <s>deletions</s> with "strike-through" attribute instead of actually deleting
@@ -55,9 +57,9 @@ The server.js should be cooperative when parsing the requests, I mean, a better 
 
 === authentication, authorisation, security, user adminstration, multi-user issues ===
 * detect "REMOTE_USER" detected in the server.js - when it is available after a user authentication (Basic or negotiated, i.e. Kerberos) (+1 spicewiesel,+1 schinken, +1 aperezdc)
-* External authentication for users (i.e. connect to ldap, oauth, OpenID etc) (+1 sdague, +1 wikinaut)
-* Password protected / encrypted pads (+1 0ip, +1 jcharaoui, +1 flosse, +1 MyPixelsOnYourScreen, +1 erucolindo, +1 micah, +1 wikinaut, +1 nodiscc, +1 snaut, +1 spruce, +1 TinaJamPearl)
-* Add teampads/private pads/pro pads, like in the original Etherpad (+1 scanferla, +1 flosse, +1 martindale, +1 JanCBorchardt, +1 cube, +1 micah, +1 spruce, +1 TinaJamPearl).
+* External authentication for users (i.e. connect to ldap, oauth, OpenID etc) (+1 sdague, +1 wikinaut +1 matlopes)
+* Password protected / encrypted pads (+1 0ip, +1 jcharaoui, +1 flosse, +1 MyPixelsOnYourScreen, +1 erucolindo, +1 micah, +1 wikinaut, +1 nodiscc, +1 snaut, +1 spruce, +1 TinaJamPearl, +1 matlopes)
+* Add teampads/private pads/pro pads, like in the original Etherpad (+1 scanferla, +1 flosse, +1 martindale, +1 JanCBorchardt, +1 cube, +1 micah, +1 spruce, +1 TinaJamPearl, +1 matlopes).
 
 === miscellaneous ===
 * Robustness: the server shouldn't go down over a single error (+1 rspeer)
