@@ -22,7 +22,7 @@
 * [Deploying EPL to CloudFoundry.com](https://github.com/Pita/etherpad-lite/wiki/How-to-deploy-Etherpad-Lite-on-Cloudfoundry.com)
 * [Putting EPL behind a reverse Proxy](https://github.com/Pita/etherpad-lite/wiki/How-to-put-Etherpad-Lite-behind-a-reverse-Proxy)
 
-### Advanced measurements
+### Advanced steps
 
 * [Migrating from old Etherpad to EPL](https://github.com/Pita/etherpad-lite/wiki/How-to-migrate-the-database-from-Etherpad-to-Etherpad-Lite)
 * [Using EPL with MySQL](https://github.com/Pita/etherpad-lite/wiki/How-to-use-Etherpad-Lite-with-MySQL)
