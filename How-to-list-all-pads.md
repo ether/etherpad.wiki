@@ -12,6 +12,12 @@ mysql -u USER -pPSW etherpad_lite -e 'select store.key from store' \
    | awk '{if ($1!="2") {print $2 }}'
 ```
 
+or even simpler:
+
+```sql
+select distinct substring(store.key,5,locate(':',store.key,5)-5) from store where store.key like "pad:%"
+```
+
 sqlite3:
 
 ```bash
