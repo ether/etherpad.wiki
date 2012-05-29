@@ -220,6 +220,24 @@ server {
     rewrite     ^(.*)   https://$server_name$1 permanent;
 }
 ```
+
+In newer versions of nginx you can use:
+
+```nginx
+server {
+        listen       443 ssl;
+        server_name  pad.example.com;
+
+        access_log  /var/log/nginx/eplite.access.log;
+        error_log   /var/log/nginx/eplite.error.log;
+
+        ssl_certificate      /etc/nginx/ssl/eplite.crt;
+        ssl_certificate_key  /etc/nginx/ssl/eplite.key;
+
+        location / { ... }
+}
+...
+```
 ### from subdirectory URL
 
 ```nginx
