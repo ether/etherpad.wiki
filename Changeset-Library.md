@@ -148,3 +148,5 @@ This is an atext. An atext has two parts: text and attribs. The text is just the
   attribs: '' }
 </pre>
 The attribs are again a bunch of operators like .ops in the changeset was. But these operators are only + operators. They describe which part of the text has which attributes
+
+For more information see ./doc/easysync/easysync-notes.txt in the source.
