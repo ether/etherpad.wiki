@@ -12,6 +12,7 @@
 * [Plugin API](https://github.com/Pita/etherpad-lite/wiki/Plugin-API-Draft)
 * [Plugins (available)](https://github.com/Pita/etherpad-lite/wiki/Available-Plugins)
 * [Plugins (wishlist)](https://github.com/Pita/etherpad-lite/wiki/Plugin-Wishlist)
+* [Changeset Library documentation](https://github.com/Pita/etherpad-lite/wiki/Changeset-Library)
 
 ## How to's
 
