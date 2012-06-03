@@ -66,6 +66,8 @@ Apache users should carefully check their version, and generally check their con
 	    RewriteRule /p/*$ https://etherpad.example.org/ [NC,L]
 	    RewriteCond %{REQUEST_URI} !^/p/
 	    RewriteCond %{REQUEST_URI} !^/static/
+	    RewriteCond %{REQUEST_URI} !^/pluginfw/
+	    RewriteCond %{REQUEST_URI} !^/javascripts/
 	    RewriteCond %{REQUEST_URI} !^/socket.io/
 	    RewriteCond %{REQUEST_URI} !^/ep/
 	    RewriteCond %{REQUEST_URI} !^/minified/
@@ -261,6 +263,8 @@ RewriteBase OFF
 ProxyPass          ^/pad/(.*)$   http://etherpad.internal.example.org:9001/
 ProxyPass          ^/p/(.*)$   http://etherpad.internal.example.org:9001/p/$1
 ProxyPass          ^/static/(.*)$   http://etherpad.internal.example.org:9001/static/$1
+ProxyPass          ^/pluginfw/(.*)$   http://etherpad.internal.example.org:9001/pluginfw/$1
+ProxyPass          ^/javascripts/(.*)$   http://etherpad.internal.example.org:9001/javascripts/$1
 ProxyPass          ^/socket.io/(.*)$   http://etherpad.internal.example.org:9001/socket.io/$1
 ProxyPass          ^/minified/(.*)$   http://etherpad.internal.example.org:9001/minified/$1
 ProxyPass          ^/ep/(.*)$   http://etherpad.internal.example.org:9001/ep/$1
