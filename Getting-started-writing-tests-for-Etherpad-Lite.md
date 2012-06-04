@@ -8,7 +8,7 @@ Checkout the latest develop
 
 `cd etherpad-lite`
 
-`git checkout develop`
+`git checkout feature/testing`
 
 `bin/installDeps.sh`
 
