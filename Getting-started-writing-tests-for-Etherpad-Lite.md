@@ -15,3 +15,5 @@ To get started writing tests checkout the latest develop
 Edit config.js
 
 Add your saucelabs username/key (If you need one then please get in touch and we will provide you with one)
+
+`node runner.js`
