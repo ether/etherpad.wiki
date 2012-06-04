@@ -31,3 +31,7 @@ Add your saucelabs username/key (If you need one then please get in touch and we
 **To run one test in one browser:**
 
 `node runner.js --spec=makeTextBold.js --browser=firefox`
+
+**To get help / instructions:**
+
+`node runner.js --help`
