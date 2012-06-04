@@ -9,3 +9,9 @@ To get started writing tests checkout the latest develop
 `git checkout develop`
 
 `bin/installDeps.sh`
+
+`cp config.tmp.js config.js`
+
+Edit config.js
+
+Add your saucelabs username/key (If you need one then please get in touch and we will provide you with one)
