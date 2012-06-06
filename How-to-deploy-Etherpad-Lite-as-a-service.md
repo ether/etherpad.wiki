@@ -176,7 +176,7 @@ end script
 4. Copy following script to /etc/init.d/ and configure the variables. 
 5. Make sure the script is marked as executable: `chmod +x /etc/init.d/etherpad-lite`
 6. Enable it with `chkconfig etherpad-lite on`
-7. After a update the scripts "bin/InstallDeps.sh/ and (!) "bin/run.sh" must be run once manual as root.
+7. After a update the script "bin/run.sh" must be run once manual as root.
 
 ```
 #!/bin/sh
@@ -203,11 +203,11 @@ end script
 [ "$NETWORKING" = "no" ] && exit 0
 
 progname="Etherpad Lite"
-path="/srv/etherpad-lite/node"
+path="/srv/etherpad-lite"
 prog="/usr/local/bin/node"
-parameter="server.js"
-log="/srv/etherpad-lite/log/error.log"
-conf="/srv/etherpad-lite/settings.json"
+parameter="node_modules/ep_etherpad-lite/node/server.js"
+log="$path/log/error.log"
+conf="$path/settings.json"
 user="etherpad-lite"
 lockfile="/var/lock/subsys/etherpad-light"
 
