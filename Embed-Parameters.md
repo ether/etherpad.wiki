@@ -18,4 +18,7 @@ The above code will hide the chat AND the line numbers.
 * `useMonospaceFont` : false/true
 * `userName` : rawurlencoded string (example: "userName=Etherpad%20User")
 * `noColors` : false/true
+* `alwaysShowChat` : false/true
 
+showChat false will disable access to chat
+alwaysShowChat will show the chat full size on the page.
