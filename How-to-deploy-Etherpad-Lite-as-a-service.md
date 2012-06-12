@@ -119,8 +119,8 @@ pre-start script
 end script
 
 script
-  cd $EPHOME/node
-  exec su -s /bin/sh -c 'exec "$0" "$@"' $EPUSER -- node server.js \
+  cd $EPHOME/
+  exec su -s /bin/sh -c 'exec "$0" "$@"' $EPUSER -- node node_modules/ep_etherpad-lite/node/server.js \
                         >> $EPLOGS/access.log \
                         2>> $EPLOGS/error.log
 end script
