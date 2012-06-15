@@ -11,11 +11,15 @@ All of these methods are called with two arguments:
 
 ## aceRegisterBlockElements
 
+Called from: src/static/js/ace2_inner.js
+
 Things in context: None
 
 The return value of this hook will add elements into the "lineMarkerAttribute" category, making the aceDomLineProcessLineAttributes hook (documented below) call for those elements.
 
 ## aceDomLineProcessLineAttributes
+
+Called from: src/static/js/domline.js
 
 Things in context:
 
@@ -32,6 +36,8 @@ The preHtml and postHtml values will be added to the HTML display of the element
 
 ## aceCreateDomLine
 
+Called from: src/static/js/domline.js
+
 Things in context:
 
 1. domline - the current DOM line being processed
@@ -44,3 +50,38 @@ The return value of this hook should have the following structure:
 `{ extraOpenTags: String, extraCloseTags: String, cls: String }`
 
 extraOpenTags and extraCloseTags will be added before and after the element in question, and cls will be the new class of the element going forward.
+
+## acePostWriteDomLineHTML
+
+Called from: src/static/js/domline.js
+
+Things in context:
+
+1. node - the DOM node that just got written to the page
+
+This hook is for right after a node has been fully formatted and written to the page.
+
+## aceAttribsToClasses
+
+Called from: src/static/js/linestylefilter.js
+
+Things in context:
+
+1. linestylefilter - the JavaScript object that's currently processing the ace attributes
+2. key - the current attribute being processed
+3. value - the value of the attribute being processed
+
+This hook is called during the attribute processing procedure, and should be used to translate key, value pairs into valid HTML classes that can be inserted into the DOM.
+
+The return value for this function should be a list of classes, which will then be parsed into a valid class string.
+
+## aceGetFilterStack
+
+Called from: src/static/js/linestylefilter.js
+
+Things in context:
+
+1. linestylefilter - the JavaScript object that's currently processing the ace attributes
+2. browser - an object indicating which browser is accessing the page
+
+This hook is called to apply custom regular expression filters to a set of styles. The one example available is the ep_linkify plugin, which adds internal links. They use it to find the telltale `[[ ]]` syntax that signifies internal links, and finding that syntax, they add in the internalHref attribute to be later used by the aceCreateDomLine hook (documented above).
