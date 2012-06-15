@@ -10,3 +10,16 @@
 * ep_tokbox
 * ep_twitter_links
 * [ep_linkify](https://github.com/fourplusone/etherpad-plugins)
+
+## Installing plugins
+
+    cd etherpad-lite
+    npm install ep_*name*
+
+Then restart `etherpad-lite`: it will detect the new plugin and use it.
+
+## To remove a plugin
+
+    npm uninstall ep_*name*
+
+And restart `etherpad-lite`.
