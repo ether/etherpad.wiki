@@ -9,14 +9,6 @@ All of these methods are called with two arguments:
 1. name - the name of the hook being called
 2. context - an object with some relevant information about the context of the call
 
-## aceRegisterBlockElements
-
-Called from: src/static/js/ace2_inner.js
-
-Things in context: None
-
-The return value of this hook will add elements into the "lineMarkerAttribute" category, making the aceDomLineProcessLineAttributes hook (documented below) call for those elements.
-
 ## aceDomLineProcessLineAttributes
 
 Called from: src/static/js/domline.js
@@ -103,3 +95,36 @@ Things in context:
 1. iframeHTML - the HTML of the editor iframe up to this point, in array format
 
 This hook is called during the creation of the editor HTML. The array should have lines of HTML added to it, giving the plugin author a chance to add in meta, script, link, and other tags that go into the `<head>` element of the editor HTML document.
+
+## aceEditEvent
+
+Called from: src/static/js/ace2_inner.js
+
+Things in context:
+
+1. callstack - a bunch of information about the current action
+2. editorInfo - information about the user who is making the change
+3. rep - information about where the change is being made
+4. documentAttributeManager - information about attributes in the document (this is a mystery to me)
+
+This hook is made available to edit the edit events that might occur when changes are made. Currently you can change the editor information, some of the meanings of the edit, and so on. You can also make internal changes (internal to your plugin) that use the information provided by the edit event.
+
+## aceRegisterBlockElements
+
+Called from: src/static/js/ace2_inner.js
+
+Things in context: None
+
+The return value of this hook will add elements into the "lineMarkerAttribute" category, making the aceDomLineProcessLineAttributes hook (documented below) call for those elements.
+
+## aceInitialized
+
+Called from: src/static/js/ace2_inner.js
+
+Things in context:
+
+1. editorInfo - information about the user who will be making changes through the interface, and a way to insert functions into the main ace object (see ep_headings)
+2. rep - information about where the user's cursor is
+3. documentAttributeManager - some kind of magic
+
+This hook is for inserting further information into the ace engine, for later use in formatting hooks.
