@@ -6,6 +6,11 @@ Particularly if you're interested in development, have a look at [Community Guid
 
 Etherpad has been used in a many collaborative projects ranging from research to citizenship to creative writing.  Some interesting examples are described below.
 
+# Communication
+
+* Mailing list: https://groups.google.com/forum/?fromgroups#!forum/etherpad-lite-dev
+* IRC channel: #etherpad and #etherpad-lite-dev on irc.freenode.net
+
 # Example Applications
 
 * B. Tomlinson, J. Ross, P. André, E.P.S. Baumer, D.J. Patterson, J. Corneli, M. Mahaux, S. Nobarany, M. Lazzari, P. Penzenstadler, A.W. Torrance, D.J. Callele, G.M. Olson, M.S. Silberman, M. Ständer, F.R. Palamedi, A. Salah, E. Morrill, X. Franch, F. Mueller, J. Kaye, R.W. Black, M.L. Cohn, P.C. Shih, J. Brewer, N. Goyal, P. Näkki, J. Huang, N. Baghaei, and C. Saper. 2012. “Massively Distributed Authorship of Academic Papers.” ACM Conference on Human Factors in Computing Systems (CHI 2012) Extended Abstracts (alt.chi). 10 pages. [http://altchi.org/submissions/submission_wmt_0.pdf](http://altchi.org/submissions/submission_wmt_0.pdf)
