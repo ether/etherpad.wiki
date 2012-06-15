@@ -191,7 +191,7 @@ Things in context:
 
 If this hook returns an error, the callback to the install function gets an error, too. This seems useful for adding in features when a particular plugin is installed.
 
-## init_<plugin name>
+## init_`<plugin name>`
 
 Called from: src/static/js/pluginfw/plugins.js
 
