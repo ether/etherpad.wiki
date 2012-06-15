@@ -129,6 +129,16 @@ Things in context:
 
 This hook is for inserting further information into the ace engine, for later use in formatting hooks.
 
+## postAceInit
+
+Called from: src/static/js/pad.js
+
+Things in context:
+
+1. ace - the ace object that is applied to this editor.
+
+There doesn't appear to be any example available of this particular hook being used, but it gets fired after the editor is all set up.
+
 # Other client hooks
 
 These hooks are for other parts of the software on the client side, that is, when the editor is being used.
@@ -160,3 +170,31 @@ Things in context:
 5. cls - the HTML class string of the node
 
 This hook is called after the content of a node is collected by the usual methods. The cc object can be used to do a bunch of things that modify the content of the pad. See, for example, the heading1 plugin for etherpad original.
+
+## pluginUninstall
+
+Called from: src/static/js/pluginfw/installer.js
+
+Things in context:
+
+1. plugin_name - self-explanatory
+
+If this hook returns an error, the callback to the uninstall function gets an error as well. This mostly seems useful for handling additional features added in based on the installation of other plugins, which is pretty cool!
+
+## pluginInstall
+
+Called from: src/static/js/pluginfw/installer.js
+
+Things in context:
+
+1. plugin_name - self-explanatory
+
+If this hook returns an error, the callback to the install function gets an error, too. This seems useful for adding in features when a particular plugin is installed.
+
+## init_<plugin name>
+
+Called from: src/static/js/pluginfw/plugins.js
+
+Things in context: None
+
+This function is called after a specific plugin is initialized. This would probably be more useful than the previous two functions if you only wanted to add in features to one specific plugin.
