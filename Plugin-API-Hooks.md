@@ -85,3 +85,21 @@ Things in context:
 2. browser - an object indicating which browser is accessing the page
 
 This hook is called to apply custom regular expression filters to a set of styles. The one example available is the ep_linkify plugin, which adds internal links. They use it to find the telltale `[[ ]]` syntax that signifies internal links, and finding that syntax, they add in the internalHref attribute to be later used by the aceCreateDomLine hook (documented above).
+
+## aceEditorCSS
+
+Called from: src/static/js/ace.js
+
+Things in context: None
+
+This hook is provided to allow custom CSS files to be loaded. The return value should be an array of paths relative to the plugins directory.
+
+## aceInitInnerdocbodyHead
+
+Called from: src/static/js/ace.js
+
+Things in context:
+
+1. iframeHTML - the HTML of the editor iframe up to this point, in array format
+
+This hook is called during the creation of the editor HTML. The array should have lines of HTML added to it, giving the plugin author a chance to add in meta, script, link, and other tags that go into the `<head>` element of the editor HTML document.
