@@ -1,3 +1,5 @@
+**WARNING: This page is NO LONGER APPLICABLE, please check https://github.com/Pita/etherpad-lite/wiki/Plugin-API-Hooks for more helpful information....**
+
 This is extremely early work - one might even say speculation - on a proposed plugin API. Please add, delete, +1, or -1.
 
 A working of example of how some of this *could* be implemented lives at https://github.com/jhollinger/etherpad-lite/tree/plugin_api_ideas. Note *node/server.js* and the new *node/features* directory, where much of the core functionality has been implemented like plugins.
