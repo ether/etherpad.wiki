@@ -198,3 +198,87 @@ Called from: src/static/js/pluginfw/plugins.js
 Things in context: None
 
 This function is called after a specific plugin is initialized. This would probably be more useful than the previous two functions if you only wanted to add in features to one specific plugin.
+
+# Server Hooks
+
+These hooks get called on the server-side, so they're probably not helpful for showing things to the user.
+
+## expressConfigure
+
+Called from: src/node/server.js
+
+Things in context:
+
+1. app - the main application object
+
+This is a helpful hook for changing the behavior and configuration of the application. It's called right after the application gets configured.
+
+## expressCreateServer
+
+Called from: src/node/server.js
+
+Things in context:
+
+1. app - the main application object (helpful for adding new paths and such)
+
+This hook gets called after the application object has been created, but before it starts listening. This is similar to the expressConfigure hook, but it's not guaranteed that the application object will have all relevant configuration variables.
+
+## eejsBlock_`<name>`
+
+Called from: src/node/eejs/index.js
+
+Things in context:
+
+1. content - the content of the block
+
+This hook gets called (I think) upon the rendering of an ejs template block. For any specific kind of block, you can change how that block gets rendered by modifying the content object passed in.
+
+## socketio
+
+Called from: src/node/hooks/express/socketio.js
+
+Things in context:
+
+1. app - the application object
+2. io - the socketio object
+
+I have no idea what this is useful for, someone else will have to add this description.
+
+## authorize
+
+Called from: src/node/hooks/express/webaccess.js
+
+Things in context:
+
+1. req - the request object
+2. res - the response object
+3. next - ?
+4. resource - the path being accessed
+
+This is useful for modifying the way authentication is done, especially for specific paths.
+
+## authenticate
+
+Called from: src/node/hooks/express/webaccess.js
+
+Things in context:
+
+1. req - the request object
+2. res - the response object
+3. next - ?
+4. username - the username used (optional)
+5. password - the password used (optional)
+
+This is useful for modifying the way authentication is done.
+
+## authFailure
+
+Called from: src/node/hooks/express/webaccess.js
+
+Things in context:
+
+1. req - the request object
+2. res - the response object
+3. next - ?
+
+This is useful for modifying the way authentication is done.
