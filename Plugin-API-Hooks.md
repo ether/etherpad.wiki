@@ -282,3 +282,11 @@ Things in context:
 3. next - ?
 
 This is useful for modifying the way authentication is done.
+
+# Common things in context
+
+## editorInfo
+
+### ace_replaceRange(start, end, text)
+
+This function replaces a range (from `start` to `end`) with `text`.
