@@ -283,6 +283,21 @@ Things in context:
 
 This is useful for modifying the way authentication is done.
 
+## handleMessage
+
+Called from: src/node/handler/PadMessageHandler.js
+
+Things in context:
+
+1. message - the message being handled
+2. client - the client object from socket.io
+
+This was added in for the ep_wikiauth plugin, but it enables you to modify messages as they come in and are handled. The return value of this function will be the new message.
+
+Useful for changing the type, removing the message (by returning `null`), or modifying the content of the message.
+
+NOTE: This was added in [MarkTraceur's fork](https://github.com/MarkTraceur/etherpad-lite), but is not yet included in the Pita repository (this one). Be sure you know what version you're running.
+
 # Common things in context
 
 ## editorInfo
