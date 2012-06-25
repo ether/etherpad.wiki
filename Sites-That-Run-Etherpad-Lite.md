@@ -23,3 +23,5 @@
 * http://piratenpad.de/
 * http://pad.tihlde.org/ or https://tihlde.org/etherpad/ (SSL)
 * http://piratepad.be
+* http://etherpad.wmflabs.org/wiki (login, click "collaborate" rather than edit)
+* http://etherpad.wmflabs.org/pad (wikitext formatting buttons)
