@@ -22,3 +22,4 @@
 * http://wuselpad.ironhide.de/
 * http://piratenpad.de/
 * http://pad.tihlde.org/ or https://tihlde.org/etherpad/ (SSL)
+* http://piratepad.be
