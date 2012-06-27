@@ -5,6 +5,63 @@ All hooks, registered to these events are called with two arguments:
 1. name - the name of the hook being called
 2. context - an object with some relevant information about the context of the call
 
+# creating a plugin
+replace all CAPITALIZED names with whatever you want
+
+## folder structure
+create a folder with the following structure:
+
+    | ep_pluginname
+    + ep.json
+    + package.json
+    + YOURFILE.js
+
+## ep.json (sample)
+	{
+		"parts": [
+			{
+				"name": "PLUGIN_NAME",
+				"hooks": {
+					"authorize" : "ep_FOLDERNAME/YOURFILE:FUNCTIONNAME1",
+					"authenticate": "ep_FOLDERNAME/YOURFILE:FUNCTIONNAME2",
+					"expressCreateServer": "ep_FOLDERNAME/YOURFILE:FUNCTIONNAME3",
+				}
+			}
+		]
+	}
+
+## package.json (sample)
+This is the usual npm file, so you know what to do here
+
+    {
+    	"name": "ep_registration",
+    	"version": "0.0.1",
+    	"description": "provides etherpad with a registration feature via email",
+    	"author": "niklasfi (Niklas Fischer) <niklasfi@gmail.com>",
+    	"contributors": [],
+    	"dependencies": {"nodemailer": "0.3.20"},
+    	"engines": { "node": ">= 0.6.0"}
+    }
+
+## YOURFILE.js
+    exports.FUNCTIONNAME1 = function(req, res, next, ressource){
+        …
+    }
+
+    exports.FUNCTIONNAME2 = function(req, res, next, username, password){
+        …
+    }
+
+    exports.FUNCTIONNAME3 = function(hook_name, args,cb){
+        …
+    }
+
+
+
+## installing
+
+npm install PATH/TO/YOUR/PLUGIN
+
 # ace hooks
 These hooks are called during or in order to set up the formatting process.
 
