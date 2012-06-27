@@ -11,7 +11,7 @@ replace all CAPITALIZED names with whatever you want
 ## folder structure
 create a folder with the following structure:
 
-    | ep_pluginname
+    | ep_PLUGINNAME
     + ep.json
     + package.json
     + YOURFILE.js
@@ -20,7 +20,7 @@ create a folder with the following structure:
 	{
 		"parts": [
 			{
-				"name": "PLUGIN_NAME",
+				"name": "PLUGINNAME",
 				"hooks": {
 					"authorize" : "ep_FOLDERNAME/YOURFILE:FUNCTIONNAME1",
 					"authenticate": "ep_FOLDERNAME/YOURFILE:FUNCTIONNAME2",
@@ -34,12 +34,12 @@ create a folder with the following structure:
 This is the usual npm file, so you know what to do here
 
     {
-    	"name": "ep_registration",
+    	"name": "ep_PLUGINNAME",
     	"version": "0.0.1",
-    	"description": "provides etherpad with a registration feature via email",
-    	"author": "niklasfi (Niklas Fischer) <niklasfi@gmail.com>",
+    	"description": "DESCRIPTION",
+    	"author": "USERNAME (REAL NAME) <MAIL@EXAMPLE.COM>",
     	"contributors": [],
-    	"dependencies": {"nodemailer": "0.3.20"},
+    	"dependencies": {"MODULE": "0.3.20"},
     	"engines": { "node": ">= 0.6.0"}
     }
 
