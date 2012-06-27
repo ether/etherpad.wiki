@@ -60,7 +60,7 @@ This is the usual npm file, so you know what to do here
 
 ## installing
 
-npm install PATH/TO/YOUR/PLUGIN
+npm install PATH/TO/YOUR/PLUGIN (in your etherpad-lite folder)
 
 # ace hooks
 These hooks are called during or in order to set up the formatting process.
