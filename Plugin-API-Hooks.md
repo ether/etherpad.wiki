@@ -6,7 +6,10 @@ All hooks, registered to these events are called with two arguments:
 2. context - an object with some relevant information about the context of the call
 
 # creating a plugin
-replace all CAPITALIZED names with whatever you want
+ + If you don't want to copy and paste all these files, you can clone the ep_base repository 
+`git clone git@github.com:niklasfi/ep_base`
+
+ + replace all CAPITALIZED names with whatever you want
 
 ## folder structure
 create a folder with the following structure:
