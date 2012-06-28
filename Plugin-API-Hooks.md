@@ -27,7 +27,7 @@ create a folder with the following structure:
 				"hooks": {
 					"authorize" : "ep_FOLDERNAME/YOURFILE:FUNCTIONNAME1",
 					"authenticate": "ep_FOLDERNAME/YOURFILE:FUNCTIONNAME2",
-					"expressCreateServer": "ep_FOLDERNAME/YOURFILE:FUNCTIONNAME3",
+					"expressCreateServer": "ep_FOLDERNAME/YOURFILE:FUNCTIONNAME3"
 				}
 			}
 		]
