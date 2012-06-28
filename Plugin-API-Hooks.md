@@ -33,6 +33,8 @@ create a folder with the following structure:
 		]
 	}
 
+You can omit `:FUNCTIONNAME` in `ep.json` if the name of the function you want to attach to a hook equals the name of the hook. So `"authorize" : "ep_FOLDERNAME/YOURFILE"` will call `exports.authorize` in `ep_FOLDERNAME/YOURFILE`
+
 ## package.json (sample)
 This is the usual npm file, so you know what to do here
 
