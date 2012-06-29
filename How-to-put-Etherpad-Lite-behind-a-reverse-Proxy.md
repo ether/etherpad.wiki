@@ -62,6 +62,7 @@ Apache users should carefully check their version, and generally check their con
 
         <IfModule mod_proxy.c>
             # the following allows "nice" urls such as https://etherpad.example.org/padname
+            # But, some users reported issues with this
 	    RewriteEngine On
 	    RewriteRule /p/*$ https://etherpad.example.org/ [NC,L]
 	    RewriteCond %{REQUEST_URI} !^/p/
