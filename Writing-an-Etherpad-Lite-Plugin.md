@@ -30,4 +30,4 @@ You can change this file if you'd like, to give your plugin a little bit of docu
 
 This is where the bulk of your changes should go. First, you should rename it to reflect the name of your plugin. You can choose any filename you'd like, really. The traditional "index.js" is also available, though some people choose not to use it.
 
-Each export can either be the name of the hook, or any name you'd like. If you give the functions names other than the hook names, you'll need to specifically name which functions go to which hooks; if you name the functions after the hooks, no such specification is necessary.
+Each export can either be the name of the hook, or any name you'd like. If you give the functions names other than the hook names, you'll need to specifically name which functions go to which hooks in ep.json; if you name the functions after the hooks, no such specification is necessary.
