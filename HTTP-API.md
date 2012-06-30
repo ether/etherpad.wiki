@@ -199,6 +199,9 @@ Group pads are normal pads, but with the name schema GROUPID$PADNAME. A security
   * `{code: 0, message:"ok", data: {revisions: 56}}`
   * `{code: 1, message:"padID does not exist", data: null}`
 
+* **getUsersCount(padID)** returns the number of user that are currently editing this pad <br><br>*Example returns:*
+  * `{code: 0, message:"ok", data: {padUsersCount: 5}}`
+
 * **deletePad(padID)** deletes a pad <br><br>*Example returns:*
   * `{code: 0, message:"ok", data: null}`
   * `{code: 1, message:"padID does not exist", data: null}`
