@@ -224,5 +224,9 @@ Group pads are normal pads, but with the name schema GROUPID$PADNAME. A security
   * `{code: 1, message:"padID does not exist", data: null}`
 
 * **listAuthorsOfPad(padID)** returns an array of authors who contributed to this pad <br><br>*Example returns:*
-   * `{code: 0, message:"ok", data: {authorIDs : ["a.s8oes9dhwrvt0zif", "a.akf8finncvomlqva"]}`
-   * `{code: 1, message:"padID does not exist", data: null}`
+  * `{code: 0, message:"ok", data: {authorIDs : ["a.s8oes9dhwrvt0zif", "a.akf8finncvomlqva"]}`
+  * `{code: 1, message:"padID does not exist", data: null}`
+
+* **getLastEdited(padID)** returns the timestamp of the last revision of the pad <br><br>*Example returns:*
+  * `{code: 0, message:"ok", data: {lastEdited: 1340815946602}}`
+  * `{code: 1, message:"padID does not exist", data: null}`
