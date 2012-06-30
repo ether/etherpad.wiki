@@ -140,6 +140,9 @@ Theses authors are bind to the attributes the users choose (color and name).
 * **createAuthorIfNotExistsFor(authorMapper [, name])** this functions helps you to map your application author ids to etherpad lite author ids <br><br>*Example returns:*
   * `{code: 0, message:"ok", data: {authorID: "a.s8oes9dhwrvt0zif"}}`
 
+* **listPadsOfAuthor(authorID)** Returns an array of all pads this author contributed to<br><br>*Example returns:*
+  * `{code: 0, message:"ok", data: {padIDs: ["g.s8oes9dhwrvt0zif$test", "g.s8oejklhwrvt0zif$foo"]}}`
+
 -> can't be deleted cause this would involve scanning all the pads where this author was
 
 ## Session
@@ -218,3 +221,7 @@ Group pads are normal pads, but with the name schema GROUPID$PADNAME. A security
 * **isPasswordProtected(padID)** returns true or false <br><br>*Example returns:*
   * `{code: 0, message:"ok", data: {passwordProtection: true}}`
   * `{code: 1, message:"padID does not exist", data: null}`
+
+* **listAuthorsOfPad(padID)** returns an array of authors who contributed to this pad <br><br>*Example returns:*
+   * `{code: 0, message:"ok", data: {authorIDs : ["a.s8oes9dhwrvt0zif", "a.akf8finncvomlqva"]}`
+   * `{code: 1, message:"padID does not exist", data: null}`
