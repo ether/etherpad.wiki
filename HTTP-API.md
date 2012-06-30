@@ -142,6 +142,7 @@ Theses authors are bind to the attributes the users choose (color and name).
 
 * **listPadsOfAuthor(authorID)** Returns an array of all pads this author contributed to<br><br>*Example returns:*
   * `{code: 0, message:"ok", data: {padIDs: ["g.s8oes9dhwrvt0zif$test", "g.s8oejklhwrvt0zif$foo"]}}`
+  * `{code: 1, message:"authorID does not exist", data: null}`
 
 -> can't be deleted cause this would involve scanning all the pads where this author was
 
