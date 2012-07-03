@@ -120,16 +120,16 @@ Pads can belong to a group. The padID of grouppads is starting with a groupID li
 
 * **deleteGroup(groupID)** deletes a group <br><br>*Example returns:*
   * `{code: 0, message:"ok", data: null}`
-  * `{code: 1, message:"There is no group for this groupID", data: null}`
+  * `{code: 1, message:"groupID does not exist", data: null}`
 
 * **listPads(groupID)** returns all pads of this group<br><br>*Example returns:*
   * `{code: 0, message:"ok", data: {padIDs : ["g.s8oes9dhwrvt0zif$test", "g.s8oes9dhwrvt0zif$test2"]}`
-  * `{code: 1, message:"There is no group for this groupID", data: null}`
+  * `{code: 1, message:"groupID does not exist", data: null}`
 
 * **createGroupPad(groupID, padName [, text])** creates a new pad in this group <br><br>*Example returns:*
   * `{code: 0, message:"ok", data: null}`
   * `{code: 1, message:"pad does already exist", data: null}`
-  * `{code: 1, message:"There is no group for this groupID", data: null}`
+  * `{code: 1, message:"groupID does not exist", data: null}`
 
 ## Author
 Theses authors are bind to the attributes the users choose (color and name). 
