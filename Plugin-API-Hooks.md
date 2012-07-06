@@ -1,6 +1,4 @@
-This is a draft list of all current hooks into the API. MarkTraceur created this page mostly for his own reference, but hopefully it can be useful to others.
-
-All hooks, registered to these events are called with two arguments:
+All hooks registered to these events are called with two arguments:
 
 1. name - the name of the hook being called
 2. context - an object with some relevant information about the context of the call
