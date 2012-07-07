@@ -1,0 +1,23 @@
+There are a number of client libraries for Etherpad Lite's [HTTP API](https://github.com/Pita/etherpad-lite/wiki/HTTP-API). Please help us keep them up to date!
+
+## Ruby
+
+**Source** https://github.com/jhollinger/ruby-etherpad-lite
+
+**Documentation** http://jordanhollinger.com/docs/ruby-etherpad-lite/
+
+**Rubygem** https://rubygems.org/gems/etherpad-lite
+
+**EP Lite version support** 1.0 - 1.1.1
+
+## Python
+
+**Source** https://github.com/devjones/PyEtherpadLite
+
+**EP Lite version support** 1.0 - 1.1
+
+## PHP
+
+**Source** https://github.com/jwalck/etherpad-lite-client
+
+**EP Lite version support** 1.0 - 1.1
