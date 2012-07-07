@@ -10,6 +10,14 @@ There are a number of client libraries for Etherpad Lite's [HTTP API](https://gi
 
 **EP Lite version support** 1.0 - 1.1.1
 
+## Javascript (node)
+
+**Source** https://github.com/tomassedovic/etherpad-lite-client-js
+
+**npm package** http://search.npmjs.org/#/etherpad-lite-client
+
+**EP Lite version support** 1.0 - 1.1.1
+
 ## Python
 
 **Source** https://github.com/devjones/PyEtherpadLite
