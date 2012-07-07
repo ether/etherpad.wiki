@@ -16,16 +16,22 @@ There are a number of client libraries for Etherpad Lite's [HTTP API](https://gi
 
 **npm package** http://search.npmjs.org/#/etherpad-lite-client
 
-**EP Lite version support** 1.0 - 1.1.1
+**Version support** 1.0 - 1.1.1
 
 ## Python
 
 **Source** https://github.com/devjones/PyEtherpadLite
 
-**EP Lite version support** 1.0 - 1.1
+**Version support** 1.0 - 1.1
 
 ## PHP
 
 **Source** https://github.com/jwalck/etherpad-lite-client
 
-**EP Lite version support** 1.0 - 1.1
+**Version support** 1.0 - 1.1
+
+## .NET
+
+**Source** https://github.com/ja-jo/EtherpadLiteDotNet
+
+**Version support** Unknown
