@@ -2,46 +2,46 @@ There are a number of client libraries for Etherpad Lite's [HTTP API](https://gi
 
 ## Ruby
 
-**Source** https://github.com/jhollinger/ruby-etherpad-lite
+[Source](https://github.com/jhollinger/ruby-etherpad-lite)
 
-**Documentation** http://jordanhollinger.com/docs/ruby-etherpad-lite/
+[Documentation](http://jordanhollinger.com/docs/ruby-etherpad-lite/)
 
-**Rubygem** https://rubygems.org/gems/etherpad-lite
+[Rubygem](https://rubygems.org/gems/etherpad-lite)
 
-**EP Lite version support** 1.0 - 1.1.1
+Version support 1.0 - 1.1.1
 
 ## Javascript (node)
 
-**Source** https://github.com/tomassedovic/etherpad-lite-client-js
+[Source](https://github.com/tomassedovic/etherpad-lite-client-js)
 
-**npm package** http://search.npmjs.org/#/etherpad-lite-client
+[npm package](http://search.npmjs.org/#/etherpad-lite-client)
 
-**Version support** 1.0 - 1.1.1
+Version support 1.0 - 1.1.1
 
 ## Python
 
-**Source** https://github.com/devjones/PyEtherpadLite
+[Source](https://github.com/devjones/PyEtherpadLite)
 
-**Version support** 1.0 - 1.1
+Version support 1.0 - 1.1
 
 ## PHP
 
-**Source** https://github.com/jwalck/etherpad-lite-client
+[Source](https://github.com/jwalck/etherpad-lite-client)
 
-**Version support** 1.0 - 1.1
+Version support 1.0 - 1.1
 
 ## Java
 
-**Source** https://github.com/jhollinger/java-etherpad-lite
+[Source](https://github.com/jhollinger/java-etherpad-lite)
 
-**Documentation** http://jordanhollinger.com/docs/java-etherpad-lite/
+[Documentation](http://jordanhollinger.com/docs/java-etherpad-lite/)
 
-**Jar downloads** https://github.com/jhollinger/java-etherpad-lite/downloads
+[Jar downloads](https://github.com/jhollinger/java-etherpad-lite/downloads)
 
-**Version support** 1.1 - 1.1.1
+Version support 1.1 - 1.1.1
 
 ## .NET
 
-**Source** https://github.com/ja-jo/EtherpadLiteDotNet
+[Source](https://github.com/ja-jo/EtherpadLiteDotNet)
 
-**Version support** Unknown
+Version support Unknown
