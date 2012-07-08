@@ -28,7 +28,17 @@ There are a number of client libraries for Etherpad Lite's [HTTP API](https://gi
 
 **Source** https://github.com/jwalck/etherpad-lite-client
 
+**Documentation** http://jordanhollinger.com/docs/java-etherpad-lite/
+
 **Version support** 1.0 - 1.1
+
+## Java
+
+**Source** https://github.com/jhollinger/java-etherpad-lite
+
+**Jar downloads** https://github.com/jhollinger/java-etherpad-lite/downloads
+
+**Version support** 1.1 - 1.1.1
 
 ## .NET
 
