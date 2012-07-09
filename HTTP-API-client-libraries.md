@@ -28,7 +28,7 @@ Version support 1.0 - 1.1
 
 [Source](https://github.com/TomNomNom/etherpad-lite-client)
 
-Version support 1.0 - 1.1
+Version support 1.0 - 1.1.1
 
 ## Java
 
