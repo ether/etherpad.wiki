@@ -26,7 +26,7 @@ Version support 1.0 - 1.1
 
 ## PHP
 
-[Source](https://github.com/jwalck/etherpad-lite-client)
+[Source](https://github.com/TomNomNom/etherpad-lite-client)
 
 Version support 1.0 - 1.1
 
