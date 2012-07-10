@@ -95,6 +95,32 @@ Apache users should carefully check their version, and generally check their con
     </VirtualHost>
 </IfModule>
 ```
+
+### Totally insecure, but simple
+
+Probably bad to use this on production servers, but it works!
+
+```apache
+    Redirect /pad /pad/
+
+    LoadModule  proxy_module         /usr/lib/apache2/modules/mod_proxy.so  
+    LoadModule  proxy_http_module    /usr/lib/apache2/modules/mod_proxy_http.so
+    LoadModule  headers_module       /usr/lib/apache2/modules/mod_headers.so
+    LoadModule  deflate_module       /usr/lib/apache2/modules/mod_deflate.so
+
+    ProxyVia On
+    ProxyRequests Off
+    ProxyPass /pad/ http://localhost:9001/
+    ProxyPassReverse /pad/ http://localhost:9001/
+    ProxyPreserveHost on
+    <Proxy *>
+        Options FollowSymLinks MultiViews
+        AllowOverride All
+        Order allow,deny
+        allow from all
+    </Proxy>
+```
+
 ## Mac OS-X Lion Server webapp
 
 /etc/apache2/webapps/org.etherpad.etherpad-lite.plist 
