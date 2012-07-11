@@ -1,5 +1,10 @@
 In case you're not familiar with Cloud Foundry, it's an opensource platform as a service (PaaS) project sponsored by VMware. https://github.com/cloudfoundry
 
+---
+**Note: This guide may not work as expected! E.g. it tells you to install an outdated version of Etherpad-Lite, that was hacked to support CloudFoundry.**
+
+---
+
 ### Register Cloud Foundry account
 * Register an account at http://www.cloudfoundry.com/signup
 * Install cloud foundry command line tool using gem `gem install vmc`
