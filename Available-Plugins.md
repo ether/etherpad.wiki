@@ -10,6 +10,8 @@
 * ep_tokbox
 * ep_twitter_links
 * [ep_linkify](https://github.com/fourplusone/etherpad-plugins)
+* [ep_speechinput](https://github.com/edy-b/ep_speechinput)
+* [ep_latexexport](https://github.com/edy-b/ep_latexexport) (supports ep_headings!)
 
 ## Installing plugins
 
