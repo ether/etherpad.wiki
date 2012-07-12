@@ -41,4 +41,5 @@
 ### for Developers
 
 * [Running EPL from source on Windows](https://github.com/Pita/etherpad-lite/wiki/How-to-run-Etherpad-Lite-from-source-on-Windows)
+* [Creating a plugin](https://github.com/Pita/etherpad-lite/wiki/Creating-a-plugin)
 * [Building a local EPL development VM with Vagrant](https://github.com/rhelmer/etherpad-vagrant#readme)
