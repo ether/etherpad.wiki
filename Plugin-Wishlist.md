@@ -11,4 +11,4 @@ This page provides space for some feature requests, that should / could / are wa
 * partial code highlight sections (Javascript, PHP, ...)
 * QR code generator for pad link (and read-only link) (instead of built in QR code; see [#564](https://github.com/Pita/etherpad-lite/issues/564))
 * Administration panel plugin for pad creation, pad deletion, user and group creation, password maintenance (see [#192](https://github.com/Pita/etherpad-lite/issues/192))
-* Add a comment directly on a selected word on a pad (as the google doc comment feature) and be able to see all  pad comments on a specific page (as the history page)
+* Add a comment directly on a selected word on a pad (as the google doc comment feature) and be able to see all  pad comments on a specific page (as the history page) [+1 marcelklehr]
