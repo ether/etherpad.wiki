@@ -351,11 +351,24 @@ Things in context:
 1. message - the message being handled
 2. client - the client object from socket.io
 
-This was added in for the ep_wikiauth plugin, but it enables you to modify messages as they come in and are handled. The return value of this function will be the new message.
+This hook will be called once a message arrive. If a plugin calls `callback(null)` the message will be dropped. However it is not possible to modify the message.
 
-Useful for changing the type, removing the message (by returning `null`), or modifying the content of the message.
+Plugins may also decide to implement custom behavior once a message arrives.
 
-NOTE: This was added in [MarkTraceur's fork](https://github.com/MarkTraceur/etherpad-lite), but is not yet included in the Pita repository (this one). Be sure you know what version you're running.
+**WARNING**: handleMessage will be called, even if the client is not authorized to send this message. It's up to the plugin to check permissions.
+
+Example:
+
+```
+function handleMessage ( hook, context, callback ) {
+  if ( context.message.type == 'USERINFO_UPDATE' ) {
+    // If the message type is USERINFO_UPDATE, drop the message
+    callback(null);
+  }else{
+    callback();
+  }
+};
+```
 
 # Common things in context
 
