@@ -1,3 +1,8 @@
+# Don't delete this!
+
+# What is a plugin?
+Etherpad-Lite allows you to extend its functionality with plugins. A plugin registers functions for certain API hooks (thus certain features of etherpad-lite) to add its own functionality to these.
+
 **Tip:** *If you don't want to copy and paste all these files, you can clone the ep_base repository* 
 `git clone git@github.com:niklasfi/ep_base`
 
@@ -5,11 +10,28 @@ Replace all CAPITALIZED names with whatever you want.
 
 ## Folder structure
 A basic plugin has the following folder structure:
+```
+ep_PLUGINNAME/
+ + ep.json
+ + package.json
+ + YOURFILE.js
+```
+However, a more advanced plugin should follow this folder structure:
+```
+ep_PLUGINNAME/
+ | static/
+   | js/
+   | css/
+   | image/
+ | templates/
+ + ep.json
+ + package.json
+```
+If your plugin includes client-side hooks, put them in `static/js/`. If you're adding in CSS or image files, you should put those files in `css/ `and `image/`, respectively.
 
-    ep_PLUGINNAME/
-    + ep.json
-    + package.json
-    + YOURFILE.js
+If your plugin adds or modifies the front end HTML (e.g., adding buttons or changing their functions), you should put the necessary HTML code for such operations in `templates/`, in files of type ".ejs", since Etherpad-Lite uses [EJS](https://github.com/visionmedia/ejs) for HTML templating.
+
+A Standard directory structure like this makes it easier to navigate through your code. That said, please note, that none of this is required; you could just as easily put all your files in the root directory of your plugin. (But I recommend using the above approach.)
 
 ### ep.json
 This file registers callback functions (hooks), indicates the parts of a plugin and the order of execution. Hooks are events for certain processes in Etherpad Lite; a documentation of all available hooks can be found [here](https://github.com/Pita/etherpad-lite/wiki/Plugin-API-Hooks).
