@@ -1,6 +1,4 @@
-# Don't delete this!
-
-# What is a plugin?
+## What is a plugin?
 Etherpad-Lite allows you to extend its functionality with plugins. A plugin registers functions for certain API hooks (thus certain features of etherpad-lite) to add its own functionality to these.
 
 **Tip:** *If you don't want to copy and paste all these files, you can clone the ep_base repository* 
