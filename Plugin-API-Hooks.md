@@ -3,69 +3,7 @@ All hooks registered to these events are called with two arguments:
 1. name - the name of the hook being called
 2. context - an object with some relevant information about the context of the call
 
-# creating a plugin
- + If you don't want to copy and paste all these files, you can clone the ep_base repository 
-`git clone git@github.com:niklasfi/ep_base`
-
- + replace all CAPITALIZED names with whatever you want
-
-## folder structure
-create a folder with the following structure:
-
-    | ep_PLUGINNAME
-    + ep.json
-    + package.json
-    + YOURFILE.js
-
-## ep.json (sample)
-	{
-		"parts": [
-			{
-				"name": "PLUGINNAME",
-				"hooks": {
-					"authorize" : "ep_FOLDERNAME/YOURFILE:FUNCTIONNAME1",
-					"authenticate": "ep_FOLDERNAME/YOURFILE:FUNCTIONNAME2",
-					"expressCreateServer": "ep_FOLDERNAME/YOURFILE:FUNCTIONNAME3"
-				}
-			}
-		]
-	}
-
-You can omit `:FUNCTIONNAME` in `ep.json` if the name of the function you want to attach to a hook equals the name of the hook. So `"authorize" : "ep_FOLDERNAME/YOURFILE"` will call `exports.authorize` in `ep_FOLDERNAME/YOURFILE`
-
-## package.json (sample)
-This is the usual npm file, so you know what to do here
-
-    {
-    	"name": "ep_PLUGINNAME",
-    	"version": "0.0.1",
-    	"description": "DESCRIPTION",
-    	"author": "USERNAME (REAL NAME) <MAIL@EXAMPLE.COM>",
-    	"contributors": [],
-    	"dependencies": {"MODULE": "0.3.20"},
-    	"engines": { "node": ">= 0.6.0"}
-    }
-
-## YOURFILE.js
-    exports.FUNCTIONNAME1 = function(req, res, next, ressource){
-        …
-    }
-
-    exports.FUNCTIONNAME2 = function(req, res, next, username, password){
-        …
-    }
-
-    exports.FUNCTIONNAME3 = function(hook_name, args,cb){
-        …
-    }
-
-
-
-## installing
-
-npm install PATH/TO/YOUR/PLUGIN (in your etherpad-lite folder)
-
-# ace hooks
+# Ace hooks
 These hooks are called during or in order to set up the formatting process.
 
 ## aceDomLineProcessLineAttributes
