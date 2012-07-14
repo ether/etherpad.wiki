@@ -96,7 +96,7 @@ You can safely accept all the default settings suggested by npm init.
 
 ## Step 2.
 Edit your plugin config file **package.json**
-```javascript
+```json
 {
   "name": "ep_my_example",  // Your plugin name must begin with ep_  
   "description": "Adds an Apple response on /apples",
@@ -109,7 +109,7 @@ Edit your plugin config file **package.json**
 ```
 ## Step 3.
 Edit your plugin config file **ep.json**
-```javascript
+```json
 {
   "parts": [
     {
