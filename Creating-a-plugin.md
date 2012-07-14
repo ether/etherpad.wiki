@@ -1,4 +1,6 @@
-## What is a plugin?
+# Don't remove this!
+
+# What is a plugin?
 Etherpad-Lite allows you to extend its functionality with plugins. A plugin registers functions for certain API hooks (thus certain features of etherpad-lite) to add its own functionality to these.
 
 **Tip:** *If you don't want to copy and paste all these files, you can clone the ep_base repository* 
@@ -25,11 +27,11 @@ ep_PLUGINNAME/
  + ep.json
  + package.json
 ```
-If your plugin includes client-side hooks, put them in `static/js/`. If you're adding in CSS or image files, you should put those files in `css/ `and `image/`, respectively.
+If your plugin includes client-side hooks, put them in `static/js/`. If you're adding in CSS or image files, you should put those files in `static/css/ `and `static/image/`, respectively.
 
-If your plugin adds or modifies the front end HTML (e.g., adding buttons or changing their functions), you should put the necessary HTML code for such operations in `templates/`, in files of type ".ejs", since Etherpad-Lite uses [EJS](https://github.com/visionmedia/ejs) for HTML templating.
+If your plugin adds or modifies the front end HTML (e.g. adding buttons or changing their functions), you should put the necessary HTML code for such operations in `templates/`, in files of type ".ejs", since Etherpad-Lite uses [EJS](https://github.com/visionmedia/ejs) for HTML templating.
 
-A Standard directory structure like this makes it easier to navigate through your code. That said, please note, that none of this is required; you could just as easily put all your files in the root directory of your plugin. (But I recommend using the above approach.)
+A Standard directory structure like this makes it easier to navigate through your code. That said, please note, that none of this is actually *required* to make your plugin run, but it might come in handy some day...
 
 ### ep.json
 This file registers callback functions (hooks), indicates the parts of a plugin and the order of execution. Hooks are events for certain processes in Etherpad Lite; a documentation of all available hooks can be found [here](https://github.com/Pita/etherpad-lite/wiki/Plugin-API-Hooks).
@@ -37,7 +39,7 @@ This file registers callback functions (hooks), indicates the parts of a plugin 
 {
   "parts": [
     {
-      "name": "PLUGINNAME",
+      "name": "YOURFILE",
       "hooks": {
         "authorize" : "ep_PLUGINNAME/YOURFILE:FUNCTIONNAME1",
         "authenticate": "ep_PLUGINNAME/YOURFILE:FUNCTIONNAME2",
@@ -50,7 +52,7 @@ This file registers callback functions (hooks), indicates the parts of a plugin 
 
 You can omit the `FUNCTIONNAME` part, if the function to register has got the same name as the hook. So `"authorize" : "ep_PLGUINNAME/YOURFILE"` will call the function `exports.authorize` in `ep_PLUGINRNAME/YOURFILE`
 
-## package.json
+### package.json
 This must be an ordinary npm [package file](http://npmjs.org/doc/json.html), describing the name , version number, author, dependencies, etc. of your plugin. Additionally, it allows you to publish your plugin in the npm registry.
 ```json
 {
@@ -64,7 +66,7 @@ This must be an ordinary npm [package file](http://npmjs.org/doc/json.html), des
 }
 ```
 
-## YOURFILE.js
+### YOURFILE.js
 A normal javascript file exporting the functions, that you want to register for their corresponding API hooks.
 ```javascript
 exports.FUNCTIONNAME1 = function(req, res, next, ressource){
@@ -80,8 +82,72 @@ exports.FUNCTIONNAME3 = function(hook_name, args,cb){
 }
 ```
 
-## Installation
-To install your plugin, run the following in your etherpad-lite folder:
+# Creating your first plugin
+Creating your own plugin in Etherpad Lite is really simple.   You will need some basic Javascript understanding.
+
+## Step 1.
+```bash
+cd <path/to/etherpad-lite>/plugins-available
+mkdir ep_my_example
+cd ep_my_example
+npm init
 ```
-npm install PATH/TO/YOUR/PLUGIN
+You can safely accept all the default settings suggested by npm init.
+
+## Step 2.
+Edit your plugin config file **package.json**
+```javascript
+{
+  "name": "ep_my_example",  // Your plugin name must begin with ep_  
+  "description": "Adds an Apple response on /apples",
+  "version": "0.0.1",
+  "author": "RedHog (Egil Moeller) <egil.moller@freecode.no>",
+  "contributors": ["johnyma22 (John McLear) <john@mclear.co.uk>"],
+  "dependencies": {},
+  "engines": { "node": ">= 0.4.1 < 0.7.0" }
+}
 ```
+## Step 3.
+Edit your plugin config file **ep.json**
+```javascript
+{
+  "parts": [
+    {
+      "name": "apples",
+      "hooks": {
+        "expressCreateServer": "ep_my_example/apples:expressCreateServer"
+      }
+    }
+  ]
+}
+```
+## Step 4.
+Create your actual plugin Javascript code.
+```javascript
+exports.expressCreateServer = function (hook_name, args, cb) {
+  args.app.get('/apples', function(req, res) {
+    res.send("<em>Abra cadabra</em>");
+  });
+}
+```
+
+## Step 5.
+Install your plugin:
+```bash
+npm install ep_my_example
+```
+
+## Step 6.
+Start your server and test:
+
+On linux, run:
+```bash
+$ ../../bin/run.sh
+```
+
+On windows:
+```batch
+..\..\start.bat
+```
+
+Now open `http://localhost:9001/apples` in your browser.
