@@ -140,6 +140,16 @@ There doesn't appear to be any example available of this particular hook being u
 
 These hooks are for other parts of the software on the client side, that is, when the editor is being used.
 
+## userJoinOrUpdate
+
+Called from: src/static/js/pad_userlist.js
+
+Things in context:
+
+1. info - the user information
+
+This hook is called on the client side whenever a user joins or changes. This can be used to create notifications or an alternate user list.
+
 ## collectContentPre
 
 Called from: src/static/js/contentcollector.js
