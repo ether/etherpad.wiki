@@ -40,6 +40,12 @@ Version support 1.0 - 1.1.1
 
 Version support 1.1 - 1.1.1
 
+## Objective-C
+
+[Source](https://github.com/alexzautke/etherpad-lite-objc)
+
+Version support 1.1.1
+
 ## .NET
 
 [Source](https://github.com/ja-jo/EtherpadLiteDotNet)
