@@ -12,6 +12,7 @@
 * [ep_linkify](https://github.com/fourplusone/etherpad-plugins)
 * [ep_speechinput](https://github.com/edy-b/ep_speechinput)
 * [ep_latexexport](https://github.com/edy-b/ep_latexexport) (supports ep_headings!)
+* [ep_datatables](https://github.com/gedion/ep_datatables) (Table support!)
 
 ## Installing plugins
 
