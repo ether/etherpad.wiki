@@ -21,7 +21,7 @@
 * [Installing Etherpad Lite](https://github.com/Pita/etherpad-lite/blob/master/README.md)
 * [Deploying EPL as a service](https://github.com/Pita/etherpad-lite/wiki/How-to-deploy-Etherpad-Lite-as-a-service)
 * [Deploying EPL to CloudFoundry.com](https://github.com/Pita/etherpad-lite/wiki/How-to-deploy-Etherpad-Lite-on-Cloudfoundry.com)
-* [Putting EPL behind a reverse Proxy](https://github.com/Pita/etherpad-lite/wiki/How-to-put-Etherpad-Lite-behind-a-reverse-Proxy)
+* [Putting EPL behind a reverse Proxy (HTTPS/SSL)](https://github.com/Pita/etherpad-lite/wiki/How-to-put-Etherpad-Lite-behind-a-reverse-Proxy)
 
 ### Advanced steps
 
