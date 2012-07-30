@@ -273,17 +273,52 @@ esac
 
 ```
 ## Arch Linux
-This is not an ideal solution, but it's good if you want a quick and easy way to make a sysvinit script for your Arch installation. Feel free to contribute a better way.
+Ok, this script can be made better, but it's a cleaner way than the old way that was mentioned in the wiki.
+Feel free to provide better suggestions / improve this script.
 
-1. Download the Ubuntu sysvinit script to /etc/rc.d/etherpad-lite and configure the variables.
+1. Create a user for etherpad and set up a "homefolder" from git.
+2. Paste the script below in to /etc/rc.d/etherpad-lite
+3. Edit the variables HOME and USER in the script to match your configuration.
+4. chmod +x /etc/rc.d/ethterpad-lite 
+5. That's it! You should have a basic functioning script to start and stop Etherpad-Lite with. The commands are rc.d start etherpad-lite, rc.d stop etherpad-lite, and rc.d restart etherpad-lite.
+6. If you want Etherpad-Lite to start automatically at boot, place the string etherpad-lite in the DAEMONS section in /etc/rc.conf, like this: DAEMONS=(syslog-ng network netfs ntpd sshd crond httpd mysqld nginx etherpad-lite)
 
-2. Install the start-stop-daemon with `pacman -S start-stop-daemon`.
+```
+#!/bin/sh
 
-3. Download the init-functions file [here](http://codepad.org/zd2ZTlxy) and save it as `/lib/lsb/init-functions`, or anywhere you want really. You could also put its contents in /etc/rc.d/functions, but keep in mind you will have to change the line `. /lib/lsb/init-functions` to reflect your change.
+. /etc/rc.conf
+. /etc/rc.d/functions
 
-4. That's it! You should have a basic functioning script to start and stop Etherpad-Lite with. The commands are `rc.d start etherpad-lite`, `rc.d stop etherpad-lite`, and `rc.d restart etherpad-lite`.
+USER="etherpad"
+HOMEDIR="/home/etherpad/etherpad-lite"
+PID=/run/etherpad-lite.pid
 
-5. If you want Etherpad-Lite to start automatically at boot, place the string `etherpad-lite` in the `DAEMONS` section in /etc/rc.conf, like this: `DAEMONS=(syslog-ng network netfs ntpd sshd crond httpd mysqld inspircd etherpad-lite)`
+case "$1" in
+        'start')
+                # Start Etherpad.
+                cd $HOMEDIR
+                /bin/su -l -c $HOMEDIR"/bin/run.sh &" $USER
+
+                # Wait five seconds for the node.js server to start up.
+                sleep 5
+
+                # Store the PID in a file.
+                ps ax | grep [s]erver.js | awk '{print $1}' > $PID
+                ;;
+        'stop')
+                # Terminate Etherpad-Lite.
+                kill `cat $PID`
+                rm -f $PID
+
+                ;;
+        'status')
+                ps ax | grep [n]ode
+                ;;
+        *)
+                echo "USAGE: $0 {start|stop|status}"
+                exit 0
+        esac                                                                                                                                                                                                                                                                                      
+```
 
 ## Slackware Linux/Porteus Linux/Byzantium Linux/You like to do things manually.
 
