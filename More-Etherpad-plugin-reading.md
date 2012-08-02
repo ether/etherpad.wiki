@@ -15,6 +15,8 @@ A functions job is to perform a desired task.  Your must then specify which hook
 Pre/Post defines the order in which parts of a plugin are executed.  This is required to ensure that plugins and their hooks are executed in the correct order.
 Pre defines parts that must be excected previously to this part executing.
 
+You can, on a basic level, think of this as double-ended dependency listing. If you have a dependency on another plugin, you can make sure it loads before yours by putting it in `"pre"`; if you are setting up things that might need to be used by a plugin later, you can ensure proper order by putting it in `"post"`. Note that it would be far more sane to use `"pre"` in almost any case, but if you want to change config variables for another plugin, or maybe modify its environment, `"post"` could definitely be useful. Also, note that dependencies should *also* be listed in your package.json, so they can be npm install'd automagically when your plugin gets installed.
+
 ===={ep_monospace/ep.json}====
 ```javascript
 {
