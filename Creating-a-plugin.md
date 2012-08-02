@@ -52,7 +52,7 @@ This file registers callback functions (hooks), indicates the parts of a plugin 
 
 You can omit the `FUNCTIONNAME` part, if the function to register has got the same name as the hook. So `"authorize" : "ep_PLGUINNAME/YOURFILE"` will call the function `exports.authorize` in `ep_PLUGINRNAME/YOURFILE`
 
-Note that there is a property called "parts" that is an array. You can use multiple parts in a plugin, and all of the parts will load. This can be helpful simply for organizational purposes, or for managing dependencies better. See the [more reading page](https://github.com/Pita/etherpad-lite/wiki/More-Etherpad-plugin-reading) for more information about pre/post for dependencies.
+Note that there is a property called "parts" that is an array. You can use multiple parts in a plugin, and all of the parts will load. This can be helpful simply for organizational purposes, or for managing dependencies better. Read more about [[Plugin dependencies]].
 
 ### package.json
 This must be an ordinary npm [package file](http://npmjs.org/doc/json.html), describing the name , version number, author, dependencies, etc. of your plugin. Additionally, it allows you to publish your plugin in the npm registry.
