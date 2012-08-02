@@ -13,3 +13,4 @@ This page provides space for some feature requests, that should / could / are wa
 * Administration panel plugin for pad creation, pad deletion, user and group creation, password maintenance (see [#192](https://github.com/Pita/etherpad-lite/issues/192))
 * Add a comment directly on a selected word on a pad (as the google doc comment feature) and be able to see all  pad comments on a specific page (as the history page) [+1 marcelklehr]
 * Add a page listing existing pads
+* export/mediawiki (similar to existing expport/dokuwiki). Appears to be easy.
