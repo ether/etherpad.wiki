@@ -9,4 +9,4 @@ Etherpad Lite provides a script to convert the Etherpad MySQL database into a Et
 5. Prepare MySQL like described [here](https://github.com/Pita/etherpad-lite/wiki/How-to-use-Etherpad-Lite-with-MySQL)
 6. Pipe the SQL into mysql `mysql -u $YOUREPLITEUSER -p$YOUREPLITEPWD -h $YOURMYSQLHOST $YOUREPLITEDATABASE < output.sql`
 
-Note:  If you get a message "Error: Cannot find module 'mysql'".  `npm install mysql`
+Note:  If you get a message "Error: Cannot find module 'mysql'".  `npm install mysql` You may need to do this for a number of different packages, including ueberDB and async.
