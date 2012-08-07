@@ -71,15 +71,15 @@ This must be an ordinary npm [package file](http://npmjs.org/doc/json.html), des
 ### YOURFILE.js
 A normal javascript file exporting the functions, that you want to register for their corresponding API hooks.
 ```javascript
-exports.FUNCTIONNAME1 = function(req, res, next, ressource){
+exports.FUNCTIONNAME1 = function(req, args, cb){
   // ...
 }
 
-exports.FUNCTIONNAME2 = function(req, res, next, username, password){
+exports.FUNCTIONNAME2 = function(req, args, cb){
  // ...
 }
 
-exports.FUNCTIONNAME3 = function(hook_name, args,cb){
+exports.FUNCTIONNAME3 = function(hook_name, args, cb){
  // ...
 }
 ```
