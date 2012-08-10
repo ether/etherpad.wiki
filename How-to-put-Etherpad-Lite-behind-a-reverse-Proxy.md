@@ -272,6 +272,7 @@ server {
 ```nginx
     location /pad {        
         rewrite                /pad/(.*) /$1 break;
+        rewrite                ^/pad$ /pad/ permanent; 
         proxy_pass             http://localhost:9001/;
         proxy_redirect         / /pad/;
         proxy_set_header       Host $host;
