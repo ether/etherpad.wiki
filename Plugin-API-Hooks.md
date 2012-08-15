@@ -3,6 +3,13 @@ All hooks registered to these events are called with two arguments:
 1. name - the name of the hook being called
 2. context - an object with some relevant information about the context of the call
 
+
+***
+
+*Please note: The following information may not apply to you (e.g. it may be outdated, or incorrect), depending on the git revision of the instance you are running. We are currently moving all documentation over to git, which should be more convenient to get up-to-date information. If you are using the latest stable version (v1.1.1), the information on this page should apply to you.*
+
+***
+
 # Ace hooks
 These hooks are called during or in order to set up the formatting process.
 
