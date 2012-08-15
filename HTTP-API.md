@@ -100,7 +100,7 @@ Authentication works via a token that is sent with each request as a post parame
 
 ## Node Interoperability
 
-All functions will also be available through a node module accessable from other node.js applications.
+All functions will also be available through a node module accessible from other node.js applications.
 
 ## JSONP
 
@@ -110,6 +110,8 @@ Simply add `&jsonp=?` to the API call.
 Example usage: http://api.jquery.com/jQuery.getJSON/
 
 # API Functions
+
+*Please note: The following information may not apply to you (e.g. it may be outdated, or incorrect), depending on the git revision of the instance you are running. We are currently moving all documentation over to git, which should be more convenient to get up-to-date information. If you are using the latest stable version (v1.1.1), the information on this page should apply to you.*
 
 ## Groups
 Pads can belong to a group. The padID of grouppads is starting with a groupID like g.asdfasdfasdfasdf$test
