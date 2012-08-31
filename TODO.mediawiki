@@ -69,6 +69,7 @@ The server.js should be cooperative when parsing the requests, I mean, a better 
 * PhpBB3 Connection/User Sync (+1 jcharaoui, +1 Maja88, +1 martindale)
 * MyBB Connection/User Sync
 * Joomla Connection/User Sync (+1 justfortherec)
+* LevelDB support (+1 ulikoehler - see https://github.com/Pita/ueberDB/pull/11)
 
 = Comments =
 Apparently I'm the first one to use -1's, so I hope I'm not causing offense.
