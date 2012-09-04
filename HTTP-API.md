@@ -136,7 +136,7 @@ Pads can belong to a group. The padID of grouppads is starting with a groupID li
   * `{code: 1, message:"groupID does not exist", data: null}`
 
 ## Author
-Theses authors are bind to the attributes the users choose (color and name). 
+Theses authors are bound to the attributes the users choose (color and name). 
 
 * **createAuthor([name])** creates a new author <br><br>*Example returns:*
   * `{code: 0, message:"ok", data: {authorID: "a.s8oes9dhwrvt0zif"}}`
@@ -149,6 +149,10 @@ Theses authors are bind to the attributes the users choose (color and name).
   * `{code: 1, message:"authorID does not exist", data: null}`
 
 -> can't be deleted cause this would involve scanning all the pads where this author was
+
+
+* **getAuthorName([name])** Returns the Author Name of the author <br><br>*Example returns:*
+  * `{code: 0, message:"ok", data: {authorName: "John McLear"}}`
 
 ## Session
 Sessions can be created between a group and an author. This allows an author to access more than one group. The sessionID will be set as a cookie to the client and is valid until a certain date. Only users with a valid session for this group, can access group pads. You can create a session after you authenticated the user at your web application, to give them access to the pads. You should save the sessionID of this session and delete it after the user logged out
