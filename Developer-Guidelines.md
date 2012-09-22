@@ -24,7 +24,7 @@ IRC channels: [#etherpad](irc://freenode/#etherpad) ([webchat](webchat.freenode.
 * Keep it compatible to API-Clients/older DBs/configurations. Don't make incompatible changes the protocol/database format without good reasons
 
 ## How to work with git
-*Make a new branch for every feature you're working on. Don't work in your master branch. This ensures that you can work you can do lot of small pull requests instead of one big one with complete different features
+* Make a new branch for every feature you're working on. Don't work in your master branch. This ensures that you can work you can do lot of small pull requests instead of one big one with complete different features
 * Don't use the online edit function of github. This only creates ugly and not working commits
 * Test before you push. Sounds easy, it isn't
 * Try to make clean commits that are easy readable
