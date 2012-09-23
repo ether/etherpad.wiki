@@ -20,9 +20,14 @@ Version support 1.0 - 1.1.1
 
 ## Python
 
-[Source](https://github.com/devjones/PyEtherpadLite)
+python-etherpad_lite:
+- [Source](https://github.com/Changaco/python-etherpad_lite)
+- [pypi package](http://pypi.python.org/pypi/etherpad_lite/)
+- Version support 1.x
 
-Version support 1.0 - 1.1
+PyEtherpadLite:
+- [Source](https://github.com/devjones/PyEtherpadLite)
+- Version support 1.0 - 1.1
 
 ## PHP
 
