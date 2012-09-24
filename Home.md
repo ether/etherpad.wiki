@@ -4,15 +4,17 @@
 * [Sites that run Etherpad Lite](https://github.com/Pita/etherpad-lite/wiki/Sites-that-run-Etherpad-Lite)
 * [Third party apps with EPL support](https://github.com/Pita/etherpad-lite/wiki/Third-party-web-services-that-have-support-for-Etherpad-Lite)
 
-### For Admins and Developers
-
-* [EPL Developer guidelines](https://github.com/Pita/etherpad-lite/wiki/Developer-Guidelines)
-* [Project to-do list](https://github.com/Pita/etherpad-lite/wiki/TODO)
+### Resources
 * [HTTP API](https://github.com/Pita/etherpad-lite/wiki/HTTP-API)
 * [Plugin framework (API hooks)](https://github.com/Pita/etherpad-lite/wiki/Plugin-API-Hooks) ([original API draft](https://github.com/Pita/etherpad-lite/wiki/Plugin-API-Draft))
 * [Plugins (available)](https://github.com/Pita/etherpad-lite/wiki/Available-Plugins)
 * [Plugins (wishlist)](https://github.com/Pita/etherpad-lite/wiki/Plugin-Wishlist)
+
+### For Developers
+* [EPL Developer guidelines](https://github.com/Pita/etherpad-lite/wiki/Developer-Guidelines)
+* [Project to-do list](https://github.com/Pita/etherpad-lite/wiki/TODO)
 * [Changeset Library documentation](https://github.com/Pita/etherpad-lite/wiki/Changeset-Library)
+* [I18n draft](https://github.com/Pita/etherpad-lite/wiki/I18n-draft)
 
 ## How to's
 
