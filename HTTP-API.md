@@ -1,5 +1,11 @@
 # HTTP API
 
+***
+
+*Please note: The following information only applies to v1.1.1, for newer versions, check out [the doc folder](https://github.com/Pita/etherpad-lite/tree/master/doc).*
+
+***
+
 ## What can I do with this API?
 The API gives another web application control of the pads. The basic functions are
 
@@ -110,10 +116,6 @@ Simply add `&jsonp=?` to the API call.
 Example usage: http://api.jquery.com/jQuery.getJSON/
 
 # API Functions
-
-***Please note: The following information may be outdated or incorrect, depending on the git revision of your Etherpad lite instance. If you are using the latest stable version, the information on this page should apply to you.***
-
-(We are currently moving all documentation over to git, which should be more convenient to get up-to-date information.)
 
 ## Groups
 Pads can belong to a group. The padID of grouppads is starting with a groupID like g.asdfasdfasdfasdf$test
