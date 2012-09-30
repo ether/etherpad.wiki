@@ -8,7 +8,7 @@ There are a number of client libraries for Etherpad Lite's [HTTP API](https://gi
 
 [Rubygem](https://rubygems.org/gems/etherpad-lite)
 
-API Version support 1.*
+API Version support 1.x
 
 ## Javascript (node)
 
