@@ -6,7 +6,7 @@ All hooks registered to these events are called with two arguments:
 
 ***
 
-*Please note: The following information may not apply to you (e.g. it may be outdated, or incorrect), depending on the git revision of the instance you are running. We are currently moving all documentation over to git, which should be more convenient to get up-to-date information. If you are using the latest stable version (v1.1.1), the information on this page should apply to you.*
+*Please note: The following information only applies to v1.1.1, for newer versions, check out [the doc folder](https://github.com/Pita/etherpad-lite/tree/master/doc).*
 
 ***
 
