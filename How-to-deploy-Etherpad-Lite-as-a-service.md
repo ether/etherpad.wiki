@@ -289,15 +289,16 @@ Feel free to provide better suggestions / improve this script.
 . /etc/rc.conf
 . /etc/rc.d/functions
 
-USER="etherpad"
-HOMEDIR="/home/etherpad/etherpad-lite"
+USER="etherpad-lite"
+HOMEDIR="/opt/etherpad-lite"
 PID=/run/etherpad-lite.pid
+LOG=/var/log/etherpad-lite.log
 
 case "$1" in
         'start')
                 # Start Etherpad.
                 cd $HOMEDIR
-                /bin/su -l -c $HOMEDIR"/bin/run.sh &" $USER
+                exec nohup sudo -u $USER bin/run.sh > $LOG 2>$1 < /dev/null &
 
                 # Wait five seconds for the node.js server to start up.
                 sleep 5
