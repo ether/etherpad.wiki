@@ -1,5 +1,25 @@
 Feel free to add your own config examples. We recommend using Nginx, cause it can handle multiple connections much better than Apache
 
+## Varnish
+```
+backend etherpad {
+  .host = "localhost";
+  .port = "9001";
+  .probe = {
+    .url = "/";
+    .interval = 5s;
+    .timeout = 1s;
+    .window = 5;
+    .threshold = 3;
+  }
+}
+
+sub vcl_recv{
+  set req.backend = etherpad;
+  return (pipe);
+}
+```
+
 ## Apache
 
 General Apache security advice [added 2011-11-26]:<br/>
