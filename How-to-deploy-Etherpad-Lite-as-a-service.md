@@ -321,6 +321,48 @@ case "$1" in
         esac                                                                                                                                                                                                                                                                                      
 ```
 
+## Gentoo
+
+1. Create a user 'etherpad-lite'
+2. Copy this initscript into directory /etc/init.d
+```
+#!/sbin/runscript
+# Copyright 1999-2012 Gentoo Foundation
+# Distributed under the terms of the GNU General Public License v2
+# $Header: $
+
+depend() {
+        need net
+        after apache2
+}
+
+start() {
+        ebegin "Starting ${RC_SVCNAME}"
+                start-stop-daemon -S -m --pidfile ${PIDFILE} -x ${NODE} -u ${USER} -d "${ETHERPATH}" -b -- ${ARGS}
+        eend $?
+}
+
+stop() {
+        ebegin "Stopping ${RC_SVCNAME}"
+                start-stop-daemon -K -x node -u ${USER} -d "${ETHERPATH}" 
+        eend $?
+}
+```
+3. **chmod 0755 /etc/init.d/etherpad-lite**
+
+4. Copy this File into Directory /etc/conf.d/ (Change as necessary)
+```
+ETHERPATH="/local/etherpad-lite/"
+ARGS="node_modules/ep_etherpad-lite/node/server.js"
+ETHERLOG="${ETHERPATH}/log/error.log"
+USER="etherpad-lite"
+PIDFILE="/var/run/etherpad-lite.pid"
+NODE="/usr/bin/node"
+```
+
+5. **rc-update add etherpad-lite default**
+6. **rc-service etherpad-lite start**
+
 ## Slackware Linux/Porteus Linux/Byzantium Linux/You like to do things manually.
 
 1. Create a user 'etherpad-lite'
