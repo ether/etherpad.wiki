@@ -332,7 +332,7 @@ case "$1" in
 # $Header: $
 
 depend() {
-        need net
+        need net mysql
         after apache2
 }
 
@@ -344,7 +344,7 @@ start() {
 
 stop() {
         ebegin "Stopping ${RC_SVCNAME}"
-                start-stop-daemon -K -x node -u ${USER} -d "${ETHERPATH}" 
+                start-stop-daemon -K -x ${NODE} -u ${USER} -d "${ETHERPATH}" 
         eend $?
 }
 ```
