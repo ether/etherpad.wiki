@@ -39,7 +39,7 @@ Portal creates a pad in the userGroup
 
 > Request: `http://pad.domain/api/1/createGroupPad?apikey=secret&groupID=g.s8oes9dhwrvt0zif&padName=samplePad&text=This is the first sentence in the pad`
 > 
-> Response: `{code: 0, message:"ok", data: null}`
+> Response: `{code: 0, message:"ok", data: "g.s8oes9dhwrvt0zif$samplePad"}`
 
 Portal starts the session for the user on the group:
 
@@ -135,7 +135,7 @@ Pads can belong to a group. The padID of grouppads is starting with a groupID li
   * `{code: 1, message:"groupID does not exist", data: null}`
 
 * **createGroupPad(groupID, padName [, text])** creates a new pad in this group <br><br>*Example returns:*
-  * `{code: 0, message:"ok", data: null}`
+  * `{code: 0, message:"ok", data: {padID: "g.s8oes9dhwrvt0zif$test"}}`
   * `{code: 1, message:"pad does already exist", data: null}`
   * `{code: 1, message:"groupID does not exist", data: null}`
 
