@@ -1,4 +1,4 @@
-These are thoughts and ideas on implementing support for multiple languages in Etherpad lite. None of this is fixed or bound to make it in for the implementation, the individual items may even be inconsistent with one another... Think of it like a brainstorming session.
+These are thoughts and ideas on implementing support for multiple languages in Etherpad lite. None of this is fixed or bound to make it in for the implementation, the individual items may even be inconsistent with one another... Think of it as a brainstorming session.
 
 Feel free to +1 or -1, add your objections and/or own thoughts/ideas!
 
