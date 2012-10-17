@@ -1,3 +1,7 @@
+### What is Etherpad?
+A web-based collaborative real-time editor, allowing authors to simultaneously edit a text document.
+More: https://en.wikipedia.org/wiki/Etherpad#Etherpad_Lite
+
 ### Is there help or general discussion available?
 Yes! We're usually found in #etherpad-lite-dev on Freenode: irc://irc.freenode.net:6667/etherpad-lite-dev
 
