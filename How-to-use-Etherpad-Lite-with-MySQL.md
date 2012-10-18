@@ -17,7 +17,7 @@
 ``ALTER TABLE `store` CONVERT TO CHARACTER SET utf8 COLLATE utf8_bin;``
 
 ## Example MySQL Socket Config.
-``
+```
 "dbType" : "mysql",
 "dbSettings" : {
     "user"    : "user",
@@ -25,4 +25,4 @@
     "password": "secret",
     "database": "database"
 }
-``
+```
