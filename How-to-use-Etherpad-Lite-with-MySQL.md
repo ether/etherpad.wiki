@@ -16,3 +16,13 @@
 
 ``ALTER TABLE `store` CONVERT TO CHARACTER SET utf8 COLLATE utf8_bin;``
 
+## Example MySQL Socket Config.
+``
+"dbType" : "mysql",
+"dbSettings" : {
+    "user"    : "user",
+    "port"    : "/var/run/mysqld/mysqld.sock",
+    "password": "secret",
+    "database": "database"
+}
+``
