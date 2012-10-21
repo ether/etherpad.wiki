@@ -14,4 +14,4 @@ This page provides space for some feature requests, that should / could / are wa
 * Add a comment directly on a selected word on a pad (as the google doc comment feature) and be able to see all  pad comments on a specific page (as the history page) [+1 marcelklehr]
 * Add a page listing existing pads
 * export/mediawiki (similar to existing export/dokuwiki). Appears to be easy.
-*Go directly to a specific line through the URL like in YouTube and going to a secific time
+* Go directly to a specific line through the URL like in YouTube and going to a secific time
