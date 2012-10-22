@@ -11,6 +11,7 @@
 * [Plugins (wishlist)](https://github.com/Pita/etherpad-lite/wiki/Plugin-Wishlist)
 
 ### For Developers
+* [Release Procedure](https://github.com/Pita/etherpad-lite/wiki/Release-procedure)
 * [EPL Developer guidelines](https://github.com/Pita/etherpad-lite/wiki/Developer-Guidelines)
 * [Project to-do list](https://github.com/Pita/etherpad-lite/wiki/TODO)
 * [Changeset Library documentation](https://github.com/Pita/etherpad-lite/wiki/Changeset-Library)
