@@ -4,7 +4,7 @@ Feel free to +1 or -1, add your objections and/or own thoughts/ideas!
 
 ## Translation model/workflow
 Two possibilities:
-* Translations should be a pugins! Implement an event like `translateString`, that can be hooked into by plugins like `ep_fr-FR`, `ep_de-DE`. (Ordinary plugins, could also use this hook, to make their own interfaces translatable).
+* Translations should be pugins! Implement an event like `translateString`, that can be hooked into by plugins like `ep_fr-FR`, `ep_de-DE`. (Ordinary plugins, could also use this hook, to make their own interfaces translatable).
 * Translations should be in core (so, any changes to translations have to be pull request'ed on the main repo)
 
 ## Implementation
