@@ -2,7 +2,7 @@
 2. Determine the new version number, following [semantic versioning](http://semver.org) spec.
 3. Move the relevant commits into a new branch `release/releases-x.x.x`
 4. Ensure, all version numbers are up-to-date
-  1. Be sure the API version is correct (new hooks shouldn't be added to already existing API versions)
+  1. Be sure the API version is correct (new endpoints shouldn't be added to already existing API versions)
   2. Update the version number in `package.json` (and elsewhere?)
 5. Create a new entry in the changelog, documenting all changes.
 6. Push `release/releases-x.x.x` to github
