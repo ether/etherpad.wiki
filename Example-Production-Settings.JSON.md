@@ -1,3 +1,4 @@
+```
 /*
   This file must be valid JSON. But comments are allowed
 
@@ -60,3 +61,4 @@
   /* The log level we are using, can be: DEBUG, INFO, WARN, ERROR */
   "loglevel": "ERROR"
 }
+```
