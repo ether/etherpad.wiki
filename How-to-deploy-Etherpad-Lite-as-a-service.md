@@ -110,7 +110,7 @@ env EPUSER=etherpad-lite
 respawn
 
 pre-start script
-    chdir $EPHOME
+    cd $EPHOME
     mkdir $EPLOGS                              ||true
     chown $EPUSER:admin $EPLOGS                ||true
     chmod 0755 $EPLOGS                         ||true
