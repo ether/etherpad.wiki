@@ -13,6 +13,7 @@
 * [ep_speechinput](https://github.com/edy-b/ep_speechinput)
 * [ep_latexexport](https://github.com/edy-b/ep_latexexport) (supports ep_headings)
 * [ep_tables](https://github.com/gedion/ep_tables) (Table support)
+* [ep_element](https://github.com/gkz/ep_element) - adds the ability to set output tag and attributes
 
 ## Installing plugins
 
