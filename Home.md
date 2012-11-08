@@ -12,7 +12,7 @@
 
 ### For Developers
 * [Release Procedure](https://github.com/Pita/etherpad-lite/wiki/Release-procedure)
-* [EPL Developer guidelines](https://github.com/Pita/etherpad-lite/wiki/Developer-Guidelines)
+* [EPL Developer guidelines](https://github.com/Pita/etherpad-lite/blob/master/CONTRIBUTING.md)
 * [Project to-do list](https://github.com/Pita/etherpad-lite/wiki/TODO)
 * [Changeset Library documentation](https://github.com/Pita/etherpad-lite/wiki/Changeset-Library)
 * [I18n draft](https://github.com/Pita/etherpad-lite/wiki/I18n-draft)
