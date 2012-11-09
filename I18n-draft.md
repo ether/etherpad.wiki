@@ -3,10 +3,9 @@ These are thoughts and ideas on implementing support for multiple languages in E
 Feel free to +1 or -1, add your objections and/or own thoughts/ideas!
 
 ## Translation model/workflow
-Three possibilities:
+Two possibilities:
 * Translations should be pugins! Implement an event like `translateString`, that can be hooked into by plugins like `ep_fr-FR`, `ep_de-DE`. (Ordinary plugins, could also use this hook, to make their own interfaces translatable). +1 
 * Translations should be in core (so, any changes to translations have to be pull request'ed on the main repo)
-* Translations should be done on http://translatewiki.net (like MediaWiki and other awesomely-i18n'd software)
 
 ## Implementation
 Two possibilities:
@@ -22,3 +21,5 @@ Things to consider:
 
 * I would heavily recommend this implementation of i18n for html pages https://github.com/fabi1cazenave/webL10n which is used on B2G/firefox OS to come. The file format of the extracted strings is good old plain .properties which is well-known among translators (note you can comment every line with #). Push en-US .properties files on http://www.babelzilla.org and you can get major languages rather soon.
  * +1, but how to treat strings, that are not part of a template, thus not in html? (see above) -- marcelklehr
+
+* Translations could be done on http://translatewiki.net (like MediaWiki and other awesomely-i18n'd software)
