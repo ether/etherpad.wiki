@@ -5,7 +5,7 @@
 * [ep_syntaxhighlighting](https://github.com/etinquis/etherpad-plugins) (of program source code etc.)
 * [ep_imageconvert](https://github.com/redhog/ep_imageconvert)
 * [ep_sketchspace](https://github.com/redhog/ep_sketchspace)
-* [ep_headings](https://github.com/fourplusone/etherpad-plugins)
+* [ep_headings](https://github.com/fourplusone/etherpad-plugins) (formatting, like h1, h2 etc)
 * ep_invite_via_email
 * ep_tokbox
 * ep_twitter_links
