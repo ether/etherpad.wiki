@@ -3,14 +3,15 @@ These are thoughts and ideas on implementing support for multiple languages in E
 Feel free to +1 or -1, add your objections and/or own thoughts/ideas!
 
 ## Translation model/workflow
-Two possibilities:
+Three possibilities:
 * Translations should be pugins! Implement an event like `translateString`, that can be hooked into by plugins like `ep_fr-FR`, `ep_de-DE`. (Ordinary plugins, could also use this hook, to make their own interfaces translatable). +1 
 * Translations should be in core (so, any changes to translations have to be pull request'ed on the main repo)
+* Translations should be done on http://translatewiki.net (like MediaWiki and other awesomely-i18n'd software)
 
 ## Implementation
 Two possibilities:
 * Translations should be resolved alongside the template parsing process, thus on the server
-* Translations should be resolved on the client side, since we can outsource CPU that way and can serve the same pad in multiple (interface) languages, easily." *
+* Translations should be resolved on the client side, since we can outsource CPU that way and can serve the same pad in multiple (interface) languages, easily."
 
 Things to consider:
 * Are there strings to be translated, that are not part of the templates / not in html?
