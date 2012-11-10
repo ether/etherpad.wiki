@@ -23,3 +23,9 @@ Things to consider:
  * +1, but how to treat strings, that are not part of a template, thus not in html? (see above) -- marcelklehr
 
 * Translations could be done on http://translatewiki.net (like MediaWiki and other awesomely-i18n'd software)
+
+* I did a start on this now and implemented one of the possible solutions that are mentioned above:
+  * translations resolved on the client side
+  * The UI will always be displayed in the suiting language (no admin setting for language)
+  * translations should are in core (this can be changes relatively easy, though)
+  * The pull request lives at https://github.com/Pita/etherpad-lite/pull/1153
