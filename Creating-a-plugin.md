@@ -34,7 +34,7 @@ If your plugin adds or modifies the front end HTML (e.g. adding buttons or chang
 A Standard directory structure like this makes it easier to navigate through your code. That said, please note, that none of this is actually *required* to make your plugin run, but it might come in handy some day...
 
 ### ep.json
-This file registers callback functions (hooks), indicates the parts of a plugin and the order of execution. Hooks are events for certain processes in Etherpad Lite; a documentation of all available hooks can be found [here](https://github.com/Pita/etherpad-lite/wiki/Plugin-API-Hooks).
+This file registers callback functions (hooks), indicates the parts of a plugin and the order of execution. Hooks are events for certain processes in Etherpad Lite; a documentation of all available hooks can be found in the docs.
 ```json
 {
   "parts": [
