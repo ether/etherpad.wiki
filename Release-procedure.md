@@ -11,7 +11,7 @@
 9. Create a new windows build
   1. Run `bin/buildForWindows.sh`
   2. Name the resulting zip file: `etherpad-lite-win-x.x.x-<git-sha>.zip`
-  3. Upload the file on github (https://github.com/Pita/etherpad-lite/downloads)
+  3. Upload the file on github (https://github.com/ether/etherpad-lite/downloads)
 10. Update the docs
   1. Build the docs with `make docs`
   2. Put the contents of `out/doc/` into a new directory `doc/vX.X.X/` inside [ether.github.com](https://github.com/ether/ether.github.com)
