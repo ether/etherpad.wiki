@@ -1,4 +1,5 @@
 # Don't remove this!
+Important Note: Before you get started you might want to use [development settings](https://github.com/ether/etherpad-lite/wiki/Example-Development-Settings.JSON) else your changes wont appear!
 
 # What is a plugin?
 Etherpad-Lite allows you to extend its functionality with plugins. A plugin registers functions for certain API hooks (thus certain features of etherpad-lite) to add its own functionality to these.
