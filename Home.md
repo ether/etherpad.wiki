@@ -5,8 +5,9 @@
 * [Third party apps with EPL support](https://github.com/ether/etherpad-lite/wiki/Third-party-web-services-that-have-support-for-Etherpad-Lite)
 
 ### Resources
-* [HTTP API](https://github.com/ether/etherpad-lite/wiki/HTTP-API)
-* [Plugin framework (API hooks)](https://github.com/ether/etherpad-lite/wiki/Plugin-API-Hooks) ([original API draft](https://github.com/ether/etherpad-lite/wiki/Plugin-API-Draft))
+* [Docs](http://etherpad.org/doc/v1.2.0)
+* [HTTP API](https://github.com/ether/etherpad-lite/wiki/HTTP-API) (outdated)
+* [Plugin framework (API hooks)](https://github.com/ether/etherpad-lite/wiki/Plugin-API-Hooks)(outdated; [original API draft](https://github.com/ether/etherpad-lite/wiki/Plugin-API-Draft))
 * [Plugins (available)](https://github.com/ether/etherpad-lite/wiki/Available-Plugins)
 * [Plugins (wishlist)](https://github.com/ether/etherpad-lite/wiki/Plugin-Wishlist)
 
