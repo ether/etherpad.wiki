@@ -2,7 +2,7 @@
 
 ***
 
-*Please note: The following information only applies to v1.1.1, for newer versions, check out [the doc folder](https://github.com/ether/etherpad-lite/tree/master/doc).*
+*Please note: The following information only applies to v1.1.1, for newer versions, check out [the doc folder](https://github.com/ether/etherpad-lite/tree/master/doc) or the [online docs](http://etherpad.org/doc/v1.2.0).*
 
 ***
 
