@@ -1,4 +1,4 @@
-There are a number of client libraries for Etherpad Lite's [HTTP API](https://github.com/Pita/etherpad-lite/wiki/HTTP-API). Please help us keep them up to date!
+There are a number of client libraries for Etherpad Lite's [HTTP API](https://github.com/ether/etherpad-lite/wiki/HTTP-API). Please help us keep them up to date!
 
 ## Ruby
 
