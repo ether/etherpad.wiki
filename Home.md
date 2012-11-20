@@ -6,6 +6,7 @@
 
 ### Resources
 * [Docs](http://etherpad.org/doc/v1.2.0)
+* [Translating](https://github.com/ether/etherpad-lite/wiki/Translating)
 * [HTTP API](https://github.com/ether/etherpad-lite/wiki/HTTP-API) (outdated)
 * [Plugin framework (API hooks)](https://github.com/ether/etherpad-lite/wiki/Plugin-API-Hooks)(outdated; [original API draft](https://github.com/ether/etherpad-lite/wiki/Plugin-API-Draft))
 * [Plugins (available)](https://github.com/ether/etherpad-lite/wiki/Available-Plugins)
