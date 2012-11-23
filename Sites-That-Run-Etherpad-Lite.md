@@ -26,3 +26,4 @@
 * http://etherpad.wmflabs.org/pad (wikitext formatting buttons)
 * http://bn.parinux.org (http://bloc-notes.parinux.org)
 * https://pad.plux.se (SSL)
+* https://etherpad.fr (SSL)
