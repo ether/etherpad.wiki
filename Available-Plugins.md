@@ -1,4 +1,4 @@
-Start your Etherpad lite with /admin (or /admin/plugins ). Browse through the list you see there.
+Start your Etherpad lite with /admin (or /admin/plugins ). Browse through the list you see there. Install or deinstall be following the instructions on the page.
 
 ### The following list is neither up to date nor comprehensive
 * [ep_authornames](https://github.com/etinquis/etherpad-plugins)
