@@ -3,7 +3,7 @@
 
 By default, Etherpad Lite runs via http:// . This is unsecure. But there is hope: as a server admin you can set up your Etherpad Lite to use the native https server which is part of Node and the Express framework in a fully secured way. You do not need Apache or Nginx.
 
-The following steps are required (description for a Linux system). 
+The following steps are required, described for a Linux system. Some intermediate files will be generated but not explained here, too keep it concise. Read the page in "References" if you are curious what they are for.
 
 * uncomment the SSL section in the settings.json.template of your EPL installation
 * generate a file epl-server.key which does not require a password
@@ -12,7 +12,7 @@ The following steps are required (description for a Linux system).
 openssl genrsa -des3 -out epl-server.key 4096
 openssl req -new -key epl-server.key -out epl-server.csr
 openssl x509 -req -days 9000 -in epl-server.csr -signkey epl-server.key -out epl-server.crt
-# make a version of the server key which does not reuqire a password
+# make a version of the server key which does not require a password
 openssl rsa -in epl-server.key -out epl-server.key.insecure
 mv epl-server.key server.key.secure
 mv epl-server.key.insecure epl-server.key
@@ -31,4 +31,5 @@ openssl x509 -req -days 9000 -in epl-server.csr -CA own-ca.crt -CAkey own-ca.key
 * these files are no longer needed unless you want create further keys as "own CA": epl-server.key.secure, epl-server.csr, own-ca.key, own-ca.crt
 * restart your server
 
+### references
 Visit the page [Creating Certificate Authorities and self-signed SSL certificates](http://web.archive.org/web/20110704035103/http://www.tc.umn.edu/~brams006/selfsign.html) if you want to know everything about CA and self-signed SSL certificates.
