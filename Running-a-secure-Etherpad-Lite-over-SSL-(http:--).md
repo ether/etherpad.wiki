@@ -8,9 +8,11 @@ The following steps are required (description for a Linux system).
 * uncomment the SSL section in the settings.json.template of your EPL installation
 * generate a file epl-server.key which does not require a password
 ```
+# generate the server key
 openssl genrsa -des3 -out epl-server.key 4096
 openssl req -new -key epl-server.key -out epl-server.csr
 openssl x509 -req -days 9000 -in epl-server.csr -signkey epl-server.key -out epl-server.crt
+# make a version of the server key which does not reuqire a password
 openssl rsa -in epl-server.key -out epl-server.key.insecure
 mv epl-server.key server.key.secure
 mv epl-server.key.insecure epl-server.key
