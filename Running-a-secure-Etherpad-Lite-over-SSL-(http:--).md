@@ -1,11 +1,11 @@
 ### under construction. use with care
 
 
-By default, Etherpad Lite runs via http:// . 
+By default, Etherpad Lite runs via http:// which is **unsecure** in many respects, for example regarding admin or user passwords, and also regarding confidential pad contents.
 
-**http:// is unsecure** in many respects, but this is not the topic of this page.
+But there is hope.
 
-But there is hope: as a server admin you can set up your Etherpad Lite to use the native https server which is part of Node and the Express framework in a fully secured way. You do not need Apache or Nginx.
+As a server admin you now can set up your Etherpad Lite to use the native https server which is part of Node and the Express framework in a fully secured way. You do not need Apache or Nginx.
 
 The following steps are described for a Linux system and assume that you want to generate **self-signed** keys with are valid for **9000 **days. A description for generating CAcert signed keys will follow.
 
