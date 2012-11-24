@@ -1,5 +1,7 @@
 ### under construction 24.11.2012 21:40 local time (20121124204010 UTC). use with care
-
+> # Disclaimer
+The following information has been carefully collected but may contain errors or may be fully or partially  outdated. Please use the description therefore with care and familiarise yourself with the concept of SSL and get a second opinion to the subject of SSL, server keys and encrypted transmission from other resources you will easily find. 
+Only deploy SSL to your production system if you exactly know what you are doing.
 
 By default, Etherpad Lite runs via http:// which is **unsecure** in many respects, for example regarding the transmission of admin or user passwords in plain text, and also regarding confidential pad contents. When using http.
 
@@ -39,8 +41,14 @@ openssl x509 -req -days 9000 -in epl-server.csr -CA own-ca.crt -CAkey own-ca.key
 
 
 * deploy the two files (epl-server.key and epl-sever.crt) on your server, so that only the etherpad user can access them
-* these files are no longer needed unless you want create further keys as "own CA": epl-server.key.secure, epl-server.csr, own-ca.key, own-ca.crt
-* restart your server
+* these files are no longer needed unless you want create further keys as "own CA":
+```
+epl-server.key.secure
+epl-server.csr
+own-ca.key
+own-ca.crt
+```
+* restart your EPL server
 
 ### references
 * [Creating Certificate Authorities and self-signed SSL certificates](http://web.archive.org/web/20110704035103/http://www.tc.umn.edu/~brams006/selfsign.html) if you want to know everything about CA and self-signed SSL certificates.
