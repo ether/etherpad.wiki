@@ -1,10 +1,11 @@
-### under construction 24.11.2012 21:40 local time (20121124204010 UTC). use with care
-> # Disclaimer
-The following information has been carefully collected but may contain errors or may be fully or partially  outdated. Please use the description with care.
+### under construction 24.11.2012 21:40 local time (20121124204010 UTC).  
+### use with care  
+### DO NOT COPY/PASTE THESE STEPS AS IT WONT WORK WITH THE CURRENT EPL VERSION  
 
-> Familiarise yourself with the SSL concept and get a second opinion of SSL, server keys and encrypted transmission by studying also other web resources.
-
-> Only deploy SSL to your production system if you exactly know what you are doing.
+> ### Disclaimer
+The following information has been carefully collected but may contain errors or may be fully or partially  outdated. Please use the description with care.  
+Familiarise yourself with the SSL concept and get a second opinion of SSL, server keys and encrypted transmission by studying also other web resources.  
+Only deploy SSL to your production system if you exactly know what you are doing.
 
 By default, Etherpad Lite runs via http:// which is **unsecure** in many respects, for example regarding the transmission of admin or user passwords in plain text, and also regarding confidential pad contents. When using http.
 
