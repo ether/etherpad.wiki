@@ -3,7 +3,10 @@
 
 By default, Etherpad Lite runs via http:// . This is unsecure. But there is hope: as a server admin you can set up your Etherpad Lite to use the native https server which is part of Node and the Express framework in a fully secured way. You do not need Apache or Nginx.
 
-The following steps are required, described for a Linux system. Some intermediate files will be generated but not explained here, too keep it concise. Read the page in "References" if you are curious what they are for.
+The following steps are described for a Linux system and assume that you want to generate **self-signed** keys with are valid for **9000 **days. A description for generating CAcert signed keys will follow.
+
+Some intermediate files will be generated but not explained here, too keep it concise. Read the page in "References" if you are curious what they are for.
+
 
 * uncomment the SSL section in the settings.json.template of your EPL installation
 * generate a file epl-server.key which does not require a password
