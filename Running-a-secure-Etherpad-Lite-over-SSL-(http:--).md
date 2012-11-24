@@ -1,4 +1,4 @@
-### under construction. use with care
+### under construction 24.11.2012 21:40 local time (20121124204010 UTC). use with care
 
 
 By default, Etherpad Lite runs via http:// which is **unsecure** in many respects, for example regarding the transmission of admin or user passwords in plain text, and also regarding confidential pad contents. When using http.
