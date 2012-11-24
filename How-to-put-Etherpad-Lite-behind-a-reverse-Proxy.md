@@ -5,6 +5,8 @@ Feel free to add your own config examples. We recommend using Nginx, cause it ca
 If you want a secure SSL connection to your Etherpad, you can also use a native Node https server, see 
 https://github.com/ether/etherpad-lite/pull/1202 .
 
+Creating Certificate Authorities and self-signed SSL certificates: http://web.archive.org/web/20110704035103/http://www.tc.umn.edu/~brams006/selfsign.html
+
 ## node-http-proxy
 
 Simple proxy server implemented in node.js with node-http-proxy.  This proxies on port 80 and 443.  The port 80 proxy proxies to port 81 (where Apache is listening), and the port 443 proxy connects to Etherpad on port 9001.
