@@ -50,8 +50,8 @@ own-ca.crt
 ```
 * restart your EPL server
 
-### general potential risk: "man in the middle" (MITM) attack
-The most important thing is to tell users what a "fingerprint of the server key" is and how they can check whether the received fingerprint in the current browser connection matches the correct server fingerprint. (Details will be added later, I just wanted to mention it.)
+### general SSL risk: "man in the middle" (MITM) attack
+An important thing is to tell users what a "fingerprint of the server key" is and how they can check whether the received fingerprint in the current browser connection matches the correct server fingerprint. (Details will be added later, I just wanted to mention it.)
 
 
 
