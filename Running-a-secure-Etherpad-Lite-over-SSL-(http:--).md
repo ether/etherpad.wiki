@@ -1,7 +1,7 @@
 ### under construction. use with care
 
 
-By default, Etherpad Lite runs via http:// . This is unsecure. But there is hope: as a server admin you can set up your Etherpad Lite to use the native https server which is part of Node and the Express framework.
+By default, Etherpad Lite runs via http:// . This is unsecure. But there is hope: as a server admin you can set up your Etherpad Lite to use the native https server which is part of Node and the Express framework in a fully secured way. You do not need Apache or Nginx.
 
 The following steps are required (description for a Linux system). 
 
