@@ -1,7 +1,7 @@
 ### under construction. use with care
 
 
-By default, Etherpad Lite runs via http:// which is **unsecure** in many respects, for example regarding admin or user passwords, and also regarding confidential pad contents.
+By default, Etherpad Lite runs via http:// which is **unsecure** in many respects, for example regarding the transmission of admin or user passwords in plain text, and also regarding confidential pad contents. When using http.
 
 But there is hope.
 
