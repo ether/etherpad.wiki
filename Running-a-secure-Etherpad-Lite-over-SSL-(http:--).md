@@ -50,6 +50,11 @@ own-ca.crt
 ```
 * restart your EPL server
 
+### general potential risk: "man in the middle" (MITM) attack
+The most important thing is to tell users what a "fingerprint of the server key" is and how they can check whether the received fingerprint in the current browser connection matches the correct server fingerprint. (Details will be added later, I just wanted to mention it.)
+
+
+
 ### references
 * [Creating Certificate Authorities and self-signed SSL certificates](http://web.archive.org/web/20110704035103/http://www.tc.umn.edu/~brams006/selfsign.html) if you want to know everything about CA and self-signed SSL certificates.
 * https://www.cacert.org If want to have free certificates issued to you, join the CAcert Community.
