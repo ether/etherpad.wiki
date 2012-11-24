@@ -1,13 +1,32 @@
-(under construction)
+### under construction. use with care
+
 
 By default, Etherpad Lite runs via http:// . This is unsecure. But there is hope: as a server admin you can set up your Etherpad Lite to use the native https server which is part of Node and the Express framework.
 
-The following steps are required.
+The following steps are required (description for a Linux system). 
 
-Basically:
+* uncomment the SSL section in the settings.json.template of your EPL installation
+* generate a file epl-server.key which does not require a password
+```
+openssl genrsa -des3 -out epl-server.key 4096
+openssl req -new -key epl-server.key -out epl-server.csr
+openssl x509 -req -days 9000 -in epl-server.csr -signkey epl-server.key -out epl-server.crt
+openssl rsa -in epl-server.key -out epl-server.key.insecure
+mv epl-server.key server.key.secure
+mv epl-server.key.insecure epl-server.key
+```
+* generate a second key as your own "Certificate Authority" (CA) with which you can self-sign the epl-server.key 
+```
+# generate a second (temporary) key as the key of your own CA
+openssl genrsa -des3 -out own-ca.key 4096
+openssl req -new -x509 -days 9000 -key own-ca.key -out own-ca.crt
+# sign your epl-server.key with the certificate of your own CA resulting in a self-signed epl-server.key
+openssl x509 -req -days 9000 -in epl-server.csr -CA own-ca.crt -CAkey own-ca.key -set_serial 001 -out epl-server.crt
+```
 
-* uncomment the SSL section in the settings.json.template
-* generate a file epl-server.key
-* self-sign the epl-server.key or let it signed by a Certificate Authority (CA), these steps will be explained below (resulting in a file epl-server.crt)
+
 * deploy the two files (epl-server.key and epl-sever.crt) on your server, so that only the etherpad user can access them
+* these files are no longer needed unless you want create further keys as "own CA": epl-server.key.secure, epl-server.csr, own-ca.key, own-ca.crt
 * restart your server
+
+Visit the page [Creating Certificate Authorities and self-signed SSL certificates](http://web.archive.org/web/20110704035103/http://www.tc.umn.edu/~brams006/selfsign.html) if you want to know everything about CA and self-signed SSL certificates.
