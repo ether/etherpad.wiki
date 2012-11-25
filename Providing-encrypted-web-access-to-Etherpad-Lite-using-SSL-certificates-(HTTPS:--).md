@@ -44,7 +44,14 @@ openssl x509 -req -days 9000 -in epl-server.csr -CA own-ca.crt -CAkey own-ca.key
 ```
 
 
-* deploy the two files (epl-server.key and epl-sever.crt) on your server, so that only the etherpad user can access them
+* deploy the two files (epl-server.key and epl-sever.crt) on your server, so that only the etherpad (process, task, program) user can access this sensitive data
+```
+chmod 400 epl-server.key
+chown etherpad epl-server.key
+chmod 400 epl-server.crt
+chown etherpad epl-server.crt
+```
+
 * these files are no longer needed unless you want create further keys as "own CA":
 ```
 epl-server.key.secure
