@@ -59,7 +59,7 @@ chmod 400 epl-server.crt
 chown etherpad epl-server.crt
 ```
 
-* These files are not needed for running the SSL server. They are therefore no longer needed unless you want to create further keys based upon the originally generated keys:
+* The following files have been created during the above steps but are not needed for running the SSL server. You can move these files to a safe place or simply delete them - unless you later want to create further keys based upon the originally generated server keys, and unless you later want to generate newly signed versions. Then you should safe these files somewhere else.
 ```
 # These files are not needed when running the Etherpad using SSL and can be saved elsewhere or deleted
 rm epl-server.key.secure
