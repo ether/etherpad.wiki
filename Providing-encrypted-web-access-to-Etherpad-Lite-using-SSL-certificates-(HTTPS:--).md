@@ -52,7 +52,7 @@ chmod 400 epl-server.crt
 chown etherpad epl-server.crt
 ```
 
-* these files are no longer needed unless you want create further keys as "own CA":
+* these files are no longer needed unless you want to create further keys as "own CA":
 ```
 epl-server.key.secure
 epl-server.csr
@@ -63,8 +63,6 @@ own-ca.crt
 
 ### general SSL risk: "man in the middle" (MITM) attack
 An important thing is to tell users what a "fingerprint of the server key" is and how they can check whether the received fingerprint in the current browser connection matches the correct server fingerprint. (Details will be added later, I just wanted to mention it.)
-
-
 
 ### references
 * [Creating Certificate Authorities and self-signed SSL certificates](http://web.archive.org/web/20110704035103/http://www.tc.umn.edu/~brams006/selfsign.html) if you want to know everything about CA and self-signed SSL certificates.
