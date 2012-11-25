@@ -9,6 +9,7 @@ Start your Etherpad lite with /admin (or /admin/plugins ). Browse through the li
 * [ep_imageconvert](https://github.com/redhog/ep_imageconvert)
 * [ep_sketchspace](https://github.com/redhog/ep_sketchspace)
 * [ep_headings](https://github.com/fourplusone/etherpad-plugins) (formatting, like h1, h2 etc)
+* [ep_infopanel](https://github.com/marcelklehr/ep_infopanel)
 * ep_invite_via_email
 * ep_tokbox
 * ep_twitter_links
