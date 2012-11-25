@@ -43,7 +43,7 @@ mv epl-server.key.insecure epl-server.key
 openssl genrsa -des3 -out own-ca.key 4096
 
 # When being asked for the Common Name CN, enter your our Common Name and add " (CA)" to it.
-# CN of your server key must be somehow distinct from the CN of your own-CA certificate.
+# Rationale: CN of your server key must be somehow distinct from the CN of your own-CA certificate.
 openssl req -new -x509 -days 9000 -key own-ca.key -out own-ca.crt
 
 # Sign your epl-server.key with the certificate of your own CA resulting in a self-signed epl-server.key
