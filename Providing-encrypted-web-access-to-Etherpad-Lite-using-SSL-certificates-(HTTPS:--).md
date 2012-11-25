@@ -52,7 +52,7 @@ openssl x509 -req -days 9000 -in epl-server.csr -CA own-ca.crt -CAkey own-ca.key
 
 * deploy the two files (epl-server.key and epl-sever.crt) on your server, so that only the etherpad (process, task, program) user can access this sensitive data
 ```
-# Set secure file permissions but the Etherpad lite process must be able to read them
+# Set secure file permissions: only the Etherpad lite process must be able to read them
 chmod 400 epl-server.key
 chown etherpad epl-server.key
 chmod 400 epl-server.crt
