@@ -19,7 +19,7 @@ The following description for **Linux** assume that you want to
 * generate **self-signed** keys
 * which are valid for **9000** days. 
 
-If you want to have your key signed by an approved Certificate Authority (CA), it's getting difficult and you usually need to pay yearly. There is at least one "Web of Trust" (WoT) community CA called "CAcert" (see reference section), which - once you became assured member - allows you to get CAcert-signed server keys which lasts for two years for free.
+If you want to have your key signed by an approved Certificate Authority (CA), it's getting difficult and you usually need to pay yearly. There is at least one "Web of Trust" (WoT) community CA called "CAcert" (see reference section), which - once you became assured member (no costs) - allows you to get CAcert-signed server keys which lasts for two years (no costs).
 
 Some intermediate files will be generated but not explained here, too keep it concise. Read the page in "References" if you are curious what they are for.
 
