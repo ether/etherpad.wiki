@@ -61,7 +61,7 @@ chown etherpad epl-server.crt
 
 * These files are not needed for running the SSL server. They are therefore no longer needed unless you want to create further keys based upon the originally generated keys:
 ```
-# These files are not needed when running the Etherpad using SSL
+# These files are not needed when running the Etherpad using SSL and can be saved elsewhere or deleted
 rm epl-server.key.secure
 rm epl-server.csr
 rm own-ca.key
