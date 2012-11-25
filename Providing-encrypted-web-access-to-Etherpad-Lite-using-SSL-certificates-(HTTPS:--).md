@@ -27,31 +27,32 @@ Some intermediate files will be generated but not explained here, too keep it co
 * uncomment the SSL section in the settings.json.template of your EPL installation
 * generate a file epl-server.key which does not require a password
 ```
-# generate the server key
+# Generate the server key
 openssl genrsa -des3 -out epl-server.key 4096
 openssl req -new -key epl-server.key -out epl-server.csr
 openssl x509 -req -days 9000 -in epl-server.csr -signkey epl-server.key -out epl-server.crt
 
-# let's make a version of the server key which does not require a password when the server starts
+# Let's make a version of the server key which does not require a password when the server starts
 openssl rsa -in epl-server.key -out epl-server.key.insecure
 mv epl-server.key server.key.secure
 mv epl-server.key.insecure epl-server.key
 ```
-* generate a second key as your own "Certificate Authority" (CA) with which you can self-sign the epl-server.key 
+* Generate a second key as your own "Certificate Authority" (CA) with which you can self-sign the epl-server.key 
 ```
-# generate a second (temporary) key as the key of your own CA
+# Generate a second (temporary) key as the key of your own CA
 openssl genrsa -des3 -out own-ca.key 4096
 
-# when being asked for the Common Name CN, enter your our Common Name and add " (CA)" to it.
-# This is required to make the CN of your server key distinct from the CN of your own-CA certificate.
+# When being asked for the Common Name CN, enter your our Common Name and add " (CA)" to it.
+# CN of your server key must be somehow distinct from the CN of your own-CA certificate.
 openssl req -new -x509 -days 9000 -key own-ca.key -out own-ca.crt
-# sign your epl-server.key with the certificate of your own CA resulting in a self-signed epl-server.key
+
+# Sign your epl-server.key with the certificate of your own CA resulting in a self-signed epl-server.key
 openssl x509 -req -days 9000 -in epl-server.csr -CA own-ca.crt -CAkey own-ca.key -set_serial 001 -out epl-server.crt
 ```
 
-
 * deploy the two files (epl-server.key and epl-sever.crt) on your server, so that only the etherpad (process, task, program) user can access this sensitive data
 ```
+# Set secure file permissions
 chmod 400 epl-server.key
 chown etherpad epl-server.key
 chmod 400 epl-server.crt
