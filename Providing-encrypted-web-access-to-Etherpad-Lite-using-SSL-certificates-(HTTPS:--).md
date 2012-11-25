@@ -1,6 +1,6 @@
-> ### use with care  
+> ### USE WITH CARE  
 ### DO NOT COPY/PASTE THESE STEPS AS IT WONT WORK WITH THE CURRENT EPL VERSION  
-### incorrectly written plugins may impose risks of mixed https/http content  
+### General warning: incorrectly written plugins may impose risks of mixed https/http content  
 when referencing an insecure (http) resource within a secure (https) page. Such references create vulnerabilities that put the privacy and integrity of an otherwise-secure page at risk, because the insecure content could be modified in transit.  If added to the DOM, insecurely-delivered content can read or alter the rest of the page even if the bulk of the page was delivered over a secure connections. (cited from https://blogs.msdn.com/b/ieinternals/archive/2009/06/22/https-mixed-content-in-ie8.aspx?Redirected=true)
 
 > ### Disclaimer
