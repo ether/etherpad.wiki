@@ -59,12 +59,13 @@ chmod 400 epl-server.crt
 chown etherpad epl-server.crt
 ```
 
-* these files are no longer needed unless you want to create further keys as "own CA":
+* These files are not needed for running the SSL server. They are therefore no longer needed unless you want to create further keys based upon the originally generated keys:
 ```
-epl-server.key.secure
-epl-server.csr
-own-ca.key
-own-ca.crt
+# These files are not needed when running the Etherpad using SSL
+rm epl-server.key.secure
+rm epl-server.csr
+rm own-ca.key
+rm own-ca.crt
 ```
 * restart your EPL server
 
