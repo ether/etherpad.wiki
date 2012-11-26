@@ -15,3 +15,4 @@ This page provides space for some feature requests, that should / could / are wa
 * Add a page listing existing pads
 * export/mediawiki (similar to existing export/dokuwiki). Appears to be easy.
 * Go directly to a specific line through the URL like in YouTube and going to a secific time
+* export/moinwiki (similar to existing export/dokuwiki). Appears to be easy.
