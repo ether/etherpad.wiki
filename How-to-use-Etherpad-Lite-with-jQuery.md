@@ -1,1 +1,1 @@
-Read here [https://github.com/pita/etherpad-lite-jquery-plugin](https://github.com/pita/etherpad-lite-jquery-plugin)
+Read here [https://github.com/ether/etherpad-lite-jquery-plugin](https://github.com/ether/etherpad-lite-jquery-plugin)
