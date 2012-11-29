@@ -1,3 +1,4 @@
+* http://board.net (in production since spring 2012, dedicated landing page + group support planned)
 * http://notes.occupy.net/
 * http://pad.dmptr.com/ (Has import enabled. uses headings, Latex export and Linkify plugins)
 * https://pad.riseup.net/ (SSL, tor exit enclave and hidden service, pads removed after 30days of inactivity)
