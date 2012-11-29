@@ -26,7 +26,6 @@ Some intermediate files will be generated but not explained here, too keep it co
 
 * uncomment the SSL section in the settings.json.template of your EPL installation
 * generate a file epl-server.key which does not require a password
-
 ```
 # Generate the server key
 openssl genrsa -des3 -out epl-server.key 4096
