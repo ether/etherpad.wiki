@@ -3,7 +3,6 @@
 * [FAQ](https://github.com/ether/etherpad-lite/wiki/FAQ)
 * [Sites that run Etherpad Lite](https://github.com/ether/etherpad-lite/wiki/Sites-that-run-Etherpad-Lite)
 * [Third party apps with EPL support](https://github.com/ether/etherpad-lite/wiki/Third-party-web-services-that-have-support-for-Etherpad-Lite)
-* [Providing encrypted web access to Etherpad Lite using SSL certificates (HTTPS: )](https://github.com/ether/etherpad-lite/wiki/Providing-encrypted-web-access-to-Etherpad-Lite-using-SSL-certificates-(HTTPS:--%29)
 
 ### Resources
 * [Docs](http://etherpad.org/doc/v1.2.0)
@@ -19,6 +18,8 @@
 * [Project to-do list](https://github.com/ether/etherpad-lite/wiki/TODO)
 * [Changeset Library documentation](https://github.com/ether/etherpad-lite/wiki/Changeset-Library)
 * [I18n draft](https://github.com/ether/etherpad-lite/wiki/I18n-draft)
+* [Providing encrypted web access to Etherpad Lite using SSL certificates (HTTPS: )](https://github.com/ether/etherpad-lite/wiki/Providing-encrypted-web-access-to-Etherpad-Lite-using-SSL-certificates-(HTTPS:--%29)
+
 
 ## How to's
 
