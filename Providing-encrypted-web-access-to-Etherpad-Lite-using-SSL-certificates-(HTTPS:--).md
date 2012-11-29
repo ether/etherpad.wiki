@@ -26,9 +26,12 @@ Some intermediate files will be generated but not explained here, too keep it co
 
 * uncomment the SSL section in the settings.json.template of your EPL installation
 * generate a file epl-server.key which does not require a password
+
 ```
 # Generate the server key
 openssl genrsa -des3 -out epl-server.key 4096
+# Remark: the default parameters for certificates (CN, O, OU ..) are retrieved from
+# /etc/ssl/openssl.conf 
 openssl req -new -key epl-server.key -out epl-server.csr
 openssl x509 -req -days 9000 -in epl-server.csr -signkey epl-server.key -out epl-server.crt
 
@@ -72,12 +75,7 @@ rm own-ca.crt
 ### general SSL risk: "man in the middle" (MITM) attack
 An important thing is to tell users what a "fingerprint of the server key" is and how they can check whether the received fingerprint in the current browser connection matches the correct server fingerprint. (Details will be added later, I just wanted to mention it.)
 
-### utility information
-The default parameters for certificates (CN, O, OU ..) are retrieved from
-```
-/etc/ssl/openssl.conf 
-```
-
+### [Checking fingerprints of public keys](https://docs.astro.columbia.edu/wiki/fingerprint)
 The (md5, sha1) fingerprint of the certificate can be printed by using
 ```
 openssl x509 -fingerprint -md5 -noout -in epl-server.crt 
@@ -93,4 +91,3 @@ ssh-keygen -lf /etc/ssh/ssh_host_rsa_key.pub
 * [Creating Certificate Authorities and self-signed SSL certificates](http://web.archive.org/web/20110704035103/http://www.tc.umn.edu/~brams006/selfsign.html) if you want to know everything about CA and self-signed SSL certificates.
 * https://www.cacert.org If want to have free certificates issued to you, join the CAcert Community.
 * https://en.wikipedia.org/wiki/Cacert "CAcert.org is a community-driven certificate authority that issues free public key certificates to the public (unlike other certificate authorities which are commercial and sell certificates). CAcert has over 200,000 verified users and has issued nearly 800,000 certificates as of January 2012."
-* [Checking fingerprints of public keys](https://docs.astro.columbia.edu/wiki/fingerprint)
