@@ -86,10 +86,11 @@ openssl x509 -fingerprint -sha1 -noout -in epl-server.crt
 
 The fingerprint of the server key of the local machine can be printed by using
 ```
-# /etc/ssh/ssh-keygen -lf ssh_host_rsa_key.pub
+ssh-keygen -lf /etc/ssh/ssh_host_rsa_key.pub
 ```
 
 ### references
 * [Creating Certificate Authorities and self-signed SSL certificates](http://web.archive.org/web/20110704035103/http://www.tc.umn.edu/~brams006/selfsign.html) if you want to know everything about CA and self-signed SSL certificates.
 * https://www.cacert.org If want to have free certificates issued to you, join the CAcert Community.
 * https://en.wikipedia.org/wiki/Cacert "CAcert.org is a community-driven certificate authority that issues free public key certificates to the public (unlike other certificate authorities which are commercial and sell certificates). CAcert has over 200,000 verified users and has issued nearly 800,000 certificates as of January 2012."
+* [Checking fingerprints of public keys](https://docs.astro.columbia.edu/wiki/fingerprint)
