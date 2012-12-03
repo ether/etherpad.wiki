@@ -47,7 +47,7 @@ Version support 1.1 - 1.1.1
 
 ## Objective-C
 
-[Source](https://github.com/alexzautke/etherpad-lite-objc)
+[Source](https://github.com/alexzautke/etherpad-lite-objc) <-- No longer available
 
 Version support 1.1.1
 
