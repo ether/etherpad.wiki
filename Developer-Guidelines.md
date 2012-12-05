@@ -1,1 +1,1 @@
-this document was moved to [`CONTRIBUTING.md`](https://github.com/Pita/etherpad-lite/blob/master/CONTRIBUTING.md).
+this document was moved to [`CONTRIBUTING.md`](../blob/master/CONTRIBUTING.md).
