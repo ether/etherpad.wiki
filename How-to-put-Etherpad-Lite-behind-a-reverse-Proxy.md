@@ -9,7 +9,7 @@ Creating Certificate Authorities and self-signed SSL certificates: http://web.ar
 
 ## node-http-proxy
 
-Simple proxy server implemented in node.js with node-http-proxy.  This proxies on port 80 and 443.  The port 80 proxy proxies to port 81 (where Apache is listening), and the port 443 proxy connects to Etherpad on port 9001.
+Simple example proxy server implemented in node.js with node-http-proxy.  This example proxies on port 80 and 443.  The port 80 proxy proxies to port 81 (where Apache is listening), and the port 443 proxy connects to Etherpad on port 9001.
 
 ```javascript
 var fs = require('fs'),                                                                                                                                                              
