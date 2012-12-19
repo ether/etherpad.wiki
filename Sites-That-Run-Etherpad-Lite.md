@@ -5,7 +5,7 @@
 * http://nextlevelpad.telecomix.org/
 * http://pad.factor.cc/ or https://factor.cc/pad/ (SSL)
 * http://beta.primarypad.com/
-* http://typewith.me/ or http://willyou.typewith.me/ or http://*.typewith.me/
+* http://pad.openerp.com
 * https://pad.tem.li/ (SSL)
 * http://pad.fnordig.de/ or https://pad.fnordig.de/ (SSL)
 * https://notes.typo3.org/ (SSL)
