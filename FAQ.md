@@ -11,7 +11,7 @@ There aren't always a lot of people around, but ask your question and be patient
 No, it isn't. We don't want to copy every feature of Etherpad. We try to copy the good parts and replace/remove the bad parts. We will never include a feature just because it's in Etherpad.
 
 ### I want to include Etherpad Lite into my web application, can I do that?
-Yes. That's one of the main goals of Etherpad Lite. We're working on an [API](https://github.com/Pita/etherpad-lite/wiki/HTTP-API) that allows you to manage pads. The API will allow you to map your users and their permissions to Etherpad, so you don't need to manage two user systems.
+Yes. That's one of the main goals of Etherpad Lite. We're working on an [API](https://github.com/ether/etherpad-lite/wiki/HTTP-API) that allows you to manage pads. The API will allow you to map your users and their permissions to Etherpad, so you don't need to manage two user systems.
 
 ### Is it stable?
 It can be regarded as stable.
@@ -29,7 +29,7 @@ That's up to the community to decide. We believe Etherpad Lite solves a lot of t
 Both var/dirty.db and MySQL grow quickly. Production instances should use MySQL or some mature database storage mechanism. Dirty.db is not really designed for production and is just included so you can easily get started with Etherpad Lite. Etherpad Lite has no automated database pruning (removal of older revisions) mechanism.
 
 ### How can I view all existing pads and delete certain pads from my set of pads?
-You should use the [API](https://github.com/Pita/etherpad-lite/wiki/HTTP-API) to delete certain pads from your set of pads.
+You should use the [API](https://github.com/ether/etherpad-lite/wiki/HTTP-API) to delete certain pads from your set of pads.
 
 ### Is there an administration web page where I can send API commands to manage my Etherpad Lite online?
 A simple jQuery- and EP-API-powered example framework in the git repository which can fire API calls would be a nice-to-have and a solution for pad deletion and pad password protection. Filed as improvement bug [192](https://github.com/Pita/etherpad-lite/issues/192).
