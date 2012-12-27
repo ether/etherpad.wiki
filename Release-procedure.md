@@ -20,3 +20,4 @@
   2. Update the documentation link (version number in url and text) on the website 
 12. Push [ether.github.com](https://github.com/ether/ether.github.com) to github
 13. Put up some notices on relevant sites, announcing the new release as well as possibly critical changes it introduces.
+14. Pull master branch over develop
