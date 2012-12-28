@@ -1,5 +1,4 @@
 > ### USE WITH CARE  
-### DO NOT COPY/PASTE THESE STEPS AS IT WONT WORK WITH THE CURRENT EPL MASTER BRANCH VERSION  
 ### General warning: incorrectly written plugins may impose risks of mixed https/http content  
 when referencing an insecure (http) resource within a secure (https) page. Such references create vulnerabilities that put the privacy and integrity of an otherwise-secure page at risk, because the insecure content could be modified in transit.  If added to the DOM, insecurely-delivered content can read or alter the rest of the page even if the bulk of the page was delivered over a secure connections. ([source](https://blogs.msdn.com/b/ieinternals/archive/2009/06/22/https-mixed-content-in-ie8.aspx?Redirected=true))
 
@@ -13,7 +12,7 @@ By default, Etherpad Lite runs via http:// which is **unsecure** in many respect
 
 But there is hope.
 
-As a server admin using this [patch](https://github.com/ether/etherpad-lite/pull/1202/commits) or when using the develop branch (which includes the patch since 22.11.2012 [eed6b75](https://github.com/ether/etherpad-lite/commit/eed6b752d4acd68b902030e216f38e744a3b8fd2)) you can now set up your Etherpad Lite to use the **native https** server part of **Node** and **Express** framework in a fully secure way. There is no need for using an additional Apache or Nginx server or proxy.
+As a server admin using master branch (since release 1.2.2 2012-12-27) you can now set up your Etherpad Lite to use the **native https** server part of **Node** and **Express** framework in a fully secure way. There is no need for using an additional Apache or Nginx server or proxy.
 
 The following description for **Linux** assume that you want to 
 * generate **self-signed** keys
