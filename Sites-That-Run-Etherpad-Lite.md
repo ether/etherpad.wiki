@@ -28,3 +28,4 @@
 * http://bn.parinux.org (http://bloc-notes.parinux.org)
 * https://pad.plux.se (SSL)
 * https://etherpad.fr (SSL)
+* http://lite.framapad.org
