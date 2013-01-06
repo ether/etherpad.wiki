@@ -107,7 +107,7 @@ Apache users should carefully check their version, and generally check their con
 	    RewriteEngine On
 	    RewriteRule /p/*$ https://etherpad.example.org/ [NC,L]
 	    RewriteCond %{REQUEST_URI} !^/locales/
-	    RewriteCond %{REQUEST_URI} !^/locales.ini
+	    RewriteCond %{REQUEST_URI} !^/locales.json
 	    RewriteCond %{REQUEST_URI} !^/admin
 	    RewriteCond %{REQUEST_URI} !^/p/
 	    RewriteCond %{REQUEST_URI} !^/static/
