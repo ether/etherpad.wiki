@@ -1,4 +1,4 @@
-1. Consider, which changes (aka commits) you want to release into master.
+1. Consider, which changes (aka commits) you want to release into master (<https://github.com/ether/etherpad-lite/compare/master...develop> is quite useful)
 2. Determine the new version number, following [semantic versioning](http://semver.org) spec.
 3. Move the relevant commits into a new branch `release/releases-x.x.x` [using this git flow technique] (http://mclear.co.uk/2012/10/03/using-git-flow-to-release-new-version/)
 4. Ensure, all version numbers are up-to-date
