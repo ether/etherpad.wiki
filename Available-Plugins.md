@@ -1,4 +1,4 @@
-Admins are able to view available plugins at `<etherpad-lite-instance>/admin/plugins`, which also allows you to install or uninstall plugins. Might (should) add 
+Admins are able to view available plugins at `<etherpad-lite-instance>/admin/plugins`, which also allows you to install or uninstall plugins. We might (should) add some publicly available list of published plugins...
 
 ## manually Installing plugins
 
