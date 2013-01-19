@@ -30,3 +30,10 @@ sqlite3 ./pad.db 'select store.key from store' \
    | sort -rn \
    | awk '{if ($1!="2") {print $2 }}'
 ```
+
+PostgreSQL:
+
+```sql
+create or replace view v_pads as select substring(key from 'pad:(.*):revs:0') as name from store where key ~ 'pad:.*:revs:0' order by key;
+select * from v_pads;
+```
