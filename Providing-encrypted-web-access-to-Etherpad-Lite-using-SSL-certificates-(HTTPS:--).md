@@ -74,11 +74,11 @@ rm own-ca.crt
 An important thing is to tell users what a "fingerprint of the server key" is and how they can check whether the received fingerprint in the current browser connection matches the correct server fingerprint. (Details will be added later, I just wanted to mention it.)
 
 ### [Checking fingerprints of public keys](https://docs.astro.columbia.edu/wiki/fingerprint)
-The (md5, sha1) fingerprint of the certificate can be printed by using
+You can print the (sha256, sha1, md5) fingerprints of the certificate and then verify them with the values shown in your browser
 ```
-openssl x509 -fingerprint -md5 -noout -in epl-server.crt 
-openssl x509 -fingerprint -sha1 -noout -in epl-server.crt 
 openssl x509 -fingerprint -sha256 -noout -in epl-server.crt 
+openssl x509 -fingerprint -sha1 -noout -in epl-server.crt 
+openssl x509 -fingerprint -md5 -noout -in epl-server.crt 
 ```
 
 The fingerprint of the server key of the local machine can be printed by using
