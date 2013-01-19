@@ -78,6 +78,7 @@ The (md5, sha1) fingerprint of the certificate can be printed by using
 ```
 openssl x509 -fingerprint -md5 -noout -in epl-server.crt 
 openssl x509 -fingerprint -sha1 -noout -in epl-server.crt 
+openssl x509 -fingerprint -sha256 -noout -in epl-server.crt 
 ```
 
 The fingerprint of the server key of the local machine can be printed by using
