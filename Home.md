@@ -7,8 +7,8 @@
 ### Resources
 * [Docs](http://etherpad.org/doc/v1.2.0)
 * [Translating](https://github.com/ether/etherpad-lite/wiki/Translating)
-* [HTTP API](https://github.com/ether/etherpad-lite/wiki/HTTP-API) (outdated)
-* [Plugin framework (API hooks)](https://github.com/ether/etherpad-lite/wiki/Plugin-API-Hooks)(outdated; [original API draft](https://github.com/ether/etherpad-lite/wiki/Plugin-API-Draft))
+* [HTTP API](http://etherpad.org/doc/v1.2.6/#index_http_api)
+* [Plugin framework (API hooks)](http://etherpad.org/doc/v1.2.6/#index_hooks)
 * [Plugins (available)](https://github.com/ether/etherpad-lite/wiki/Available-Plugins)
 * [Plugins (wishlist)](https://github.com/ether/etherpad-lite/wiki/Plugin-Wishlist)
 
