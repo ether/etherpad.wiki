@@ -1,4 +1,4 @@
-* http://board.net (in production since spring 2012, with table and header plugin)
+* http://board.net (plugins installed: table, heading, speech input, offline, sociallink)
 * http://notes.occupy.net/
 * http://pad.dmptr.com/ (Has import enabled. uses headings, Latex export and Linkify plugins)
 * https://pad.riseup.net/ (SSL, tor exit enclave and hidden service, pads removed after 30days of inactivity)
