@@ -1,4 +1,4 @@
-Feel free to add your own config examples. We recommend using Nginx, cause it can handle multiple connections much better than Apache
+Feel free to add your own config examples.   
 
 ## node-https (without proxy)
 
