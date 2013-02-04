@@ -3,7 +3,9 @@ Admins are able to view available plugins at `<etherpad-lite-instance>/admin/plu
 ## Installing Plugins with Admin Interface
 
 1) Enable Admin interface (edit settings.json)
+
 2) Login in to admin interface (yourpad.com/admin)
+
 3) Use admin interface
 
 Video: [https://www.youtube.com/watch?v=l98muZoK-2c&list=UUdbzIfrpmzGCJ2j1LjqW9Gw&index=1](https://www.youtube.com/watch?v=l98muZoK-2c&list=UUdbzIfrpmzGCJ2j1LjqW9Gw&index=1)
