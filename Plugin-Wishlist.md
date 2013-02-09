@@ -2,7 +2,7 @@ This page provides space for some feature requests, that should / could / are wa
 
 ###Wishlist
 
-* Email and RSS notifications on pad changes for pad authors (see [#388](https://github.com/Pita/etherpad-lite/issues/388))
+* Email and RSS notifications on pad changes for pad authors (see [#388](https://github.com/ether/etherpad-lite/issues/388))
 * Spell check (see [#315](https://github.com/ether/etherpad-lite/issues/315))
 * Import/Export with Google Docs (see [#432](https://github.com/ether/etherpad-lite/issues/432))
 * partial Monospace'd sections (see [#460](https://github.com/ether/etherpad-lite/issues/460))
