@@ -154,3 +154,10 @@ On windows:
 ```
 
 Now open `http://localhost:9001/apples` in your browser.
+
+# Writing and running frontend tests for your plugin
+
+We support frontend tests for plugins.  In your plugin folder create a folder
+```/static/tests/frontend```
+Put your spec file in here, then when you visit http://yourserver.com/frontend/tests
+Example spec files are visible in %etherpad_root_folder%/frontend/tests
