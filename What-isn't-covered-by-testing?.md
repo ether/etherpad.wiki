@@ -3,7 +3,7 @@ Our testing framework is very much still in it's infancy despite a community eff
 * api
 * api clients
 * page up / page down
-* keypresses (ironically)
+* keypresses (ironically) (sendkeys doesn't actually emulate a keypress properly)
 * tab key
 * tools in bin folder
 * logging
