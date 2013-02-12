@@ -29,3 +29,4 @@
 * https://pad.plux.se (SSL)
 * https://etherpad.fr (SSL)
 * http://lite.framapad.org
+* https://pad.horaynarea.de/ (SSL)
