@@ -12,7 +12,7 @@ By default, Etherpad Lite runs via http:// which is **unsecure** in many respect
 
 But there is hope.
 
-As a server admin using master branch (since release 1.2.2 2012-12-27) you can now set up your Etherpad Lite to use the **native https** server part of **Node** and **Express** framework in a fully secure way. There is no need for using an additional Apache or Nginx server or proxy.
+As a server admin you can set up your Etherpad Lite to use the **native https** server part of **Node** and **Express** framework in a fully secure way. There is no need for using an additional Apache or Nginx server or proxy.
 
 The following description for **Linux** assume that you want to 
 * generate **self-signed** keys
