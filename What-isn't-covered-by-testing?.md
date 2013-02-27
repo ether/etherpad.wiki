@@ -13,3 +13,4 @@ Our testing framework is very much still in it's infancy despite a community eff
 * Build docs
 * editing the text and syncing to the server *
 * Dragging and dropping text
+* Reconnecting to pads on pad disconnect
