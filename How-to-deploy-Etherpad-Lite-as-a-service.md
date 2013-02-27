@@ -7,7 +7,9 @@
 3. Ensure the etherpad-lite user have full access to the log and the git folder
 4. Copy following script to /etc/init.d/ and configure the variables. You might want also configure the runSafe script in your git folder to ensure you get email notifications if there are problems with the applications
 5. Make sure the script is marked as executable: `chmod +x /etc/init.d/etherpad-lite`
-6. Enable it with `update-rc.d etherpad-lite defaults`
+6. If etherpad-lite is not installed in /usr/share/etherpad-lite create a link with `ln -s /your-path-to/etherpad-lite /usr/share/etherpad-lite`
+7. Enable it with `update-rc.d etherpad-lite defaults`
+8. start with `service etherpad-lite start`
 
 ```sh
 #!/bin/sh
