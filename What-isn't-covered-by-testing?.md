@@ -11,4 +11,5 @@ Our testing framework is very much still in it's infancy despite a community eff
 * Build on windows
 * Running Etherpad as a service on each OS
 * Build docs
-* **editing the text and syncing to the server**
+* editing the text and syncing to the server *
+* Dragging and dropping text
