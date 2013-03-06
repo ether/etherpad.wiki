@@ -1,5 +1,7 @@
 # How to migrate the database from Etherpad to Etherpad Lite
 
+## MySQL
+
 Etherpad Lite provides a script to convert the Etherpad MySQL database into a Etherpad Lite MySQL database.
 
 1. Go into your Etherpad Lite bin folder
@@ -10,3 +12,9 @@ Etherpad Lite provides a script to convert the Etherpad MySQL database into a Et
 6. Pipe the SQL into mysql `mysql -u $YOUREPLITEUSER -p$YOUREPLITEPWD -h $YOURMYSQLHOST $YOUREPLITEDATABASE < output.sql`
 
 Note:  If you get a message "Error: Cannot find module 'mysql'".  `npm install mysql` You may need to do this for a number of different packages, including ueberDB and async.
+
+## Redis
+
+This section describes how to convert the Etherpad MySQL database into a Etherpad Lite Redis database.
+
+coming soon...
