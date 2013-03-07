@@ -17,7 +17,7 @@ Pipe the SQL into mysql `mysql -u $YOUREPLITEUSER -p$YOUREPLITEPWD -h $YOURMYSQL
 
 ### All other supported DBMS
 
-1. Setup your new Etherpad Lite instance to work with your preferred database. (redis, mongodb...)
+1. Setup your new Etherpad Lite instance to work with your preferred database. ([redis](https://github.com/ether/etherpad-lite/wiki/How-to-use-Etherpad-Lite-with-Redis), mongodb...)
 2. Go into your Etherpad Lite base folder
 3. Run import script `node bin/importSqlFile.js bin/output.sql`
 
