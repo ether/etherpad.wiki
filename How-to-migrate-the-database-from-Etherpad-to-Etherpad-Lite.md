@@ -11,7 +11,7 @@ Etherpad Lite provides a script to convert the Etherpad MySQL database into a Et
 5. You now have an SQL file generated that you can import into your new Etherpad Lite database. The steps to do this depend on the database used:
 
 ### MySQL
-Prepare MySQL as described [here](https://github.com/Pita/etherpad-lite/wiki/How-to-use-Etherpad-Lite-with-MySQL).
+Prepare MySQL as described [here](https://github.com/ether/etherpad-lite/wiki/How-to-use-Etherpad-Lite-with-MySQL).
 
 Pipe the SQL into mysql `mysql -u $YOUREPLITEUSER -p$YOUREPLITEPWD -h $YOURMYSQLHOST $YOUREPLITEDATABASE < output.sql`
 
