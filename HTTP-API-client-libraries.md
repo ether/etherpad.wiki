@@ -29,6 +29,16 @@ PyEtherpadLite:
 - [Source](https://github.com/devjones/PyEtherpadLite)
 - Version support 1.0 - 1.1
 
+## Perl
+
+Etherpad::API
+
+[Source](http://dev.fiat-tux.fr/projects/etherpad-api)
+
+[CPAN](http://search.cpan.org/~ldidry/Etherpad-API-0.06/lib/Etherpad/API.pm)
+
+Version support 1.x
+
 ## PHP
 
 [Source](https://github.com/TomNomNom/etherpad-lite-client)
