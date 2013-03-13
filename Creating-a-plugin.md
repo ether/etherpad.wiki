@@ -215,9 +215,10 @@ Example setting block
 
 ```
 "ep_MY_PLUGIN_NAME" : {
-    settingOne: 6000,
-    settingTwo: { 
-      host: "127.0.0.1"
-    }
+  settingOne: 6000,
+  settingTwo: { 
+    host: "127.0.0.1"
   }
+}
 ```
+The only gotcha here is that admins need to be aware that JSON requires a , between objects so need to prefix "ep_MY_PLUGIN_NAME" with a "," resulting in ",ep_MY_PLUGIN_NAME".  We need a perma solution for this that makes it easier for plugins to manage settings and apply settings at 
