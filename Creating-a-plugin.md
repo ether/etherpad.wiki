@@ -166,3 +166,41 @@ Etherpad allows you to easily create front-end tests for plugins.
 2. Put your spec file in here (Example spec files are visible in %etherpad_root_folder%/frontend/tests/specs)
 
 3. Visit http://yourserver.com/frontend/tests your front-end tests will run.
+
+## Publishing your plugin
+To publish your plugin so it is available in /admin/plugins type:
+```
+npm adduser
+npm publish
+```
+
+## Providing settings from settings.json in your plugin
+So you want to provide an API key or something?  You have two ways to pass settings from the server to the client.
+
+Option a) Render the setting inline with the eejs block
+```
+settings = require('../../src/node/utils/Settings');
+var pluginSettings = settings.ep_MY_PLUGIN_NAME;
+var checkFrequency = pluginSettings.settingOne || 60000;
+var staleTime = pluginSettings.settingTwo || 300000;
+```
+
+Option b) Pass the setting as a client_var -- This is often cleaner.
+
+```
+settings = require('../../src/node/utils/Settings');
+
+```
+
+With both options admins have to add some JSON to the end of their settings.json.  Admins can accomplish this by modifying the file in their favourite editor or by visiting /admin/settings.  We strongly recommend you use /admin/settings as this will validate your JSON and restart Etherpad for you.
+
+Example setting block
+
+```
+"ep_MY_PLUGIN_NAME" : {
+    settingOne: 6000,
+    settingTwo: { 
+      host: "127.0.0.1"
+    }
+  }
+```
