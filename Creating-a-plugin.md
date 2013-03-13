@@ -191,14 +191,14 @@ exports.eejsBlock_editbarMenuRight = function (hook_name, args, cb) {
 
 ```
 
-Option b) Pass the setting as a client_var -- This is often cleaner.
+Option b) Pass the setting as a clientVar -- This is often cleaner.
 
 ```
 // On the server
 settings = require('../../src/node/utils/Settings');
 exports.clientVars = function(hook, context, callback)
 {
-  // return the setting to the clientVars, sending the valu
+  // return the setting to the clientVars, sending the value
   return callback({ "settingOne": settings.ep_MY_PLUGIN_NAME.settingOne });
 };
 
