@@ -183,12 +183,29 @@ settings = require('../../src/node/utils/Settings');
 var pluginSettings = settings.ep_MY_PLUGIN_NAME;
 var checkFrequency = pluginSettings.settingOne || 60000;
 var staleTime = pluginSettings.settingTwo || 300000;
+
+exports.eejsBlock_editbarMenuRight = function (hook_name, args, cb) {
+  args.content = args.content + "<script>alert('"+pluginSettings.settingOne+"');</script>";
+  return cb();
+};
+
 ```
 
 Option b) Pass the setting as a client_var -- This is often cleaner.
 
 ```
+// On the server
 settings = require('../../src/node/utils/Settings');
+exports.clientVars = function(hook, context, callback)
+{
+  // return the setting to the clientVars, sending the valu
+  return callback({ "settingOne": settings.ep_MY_PLUGIN_NAME.settingOne });
+};
+
+// On the client
+exports.postAceInit = function(hook, context){ // Once the editor has initialized
+  alert(clientVars.settingOne); // clientVars is available globally..
+}
 
 ```
 
