@@ -2,8 +2,7 @@ Our testing framework is very much still in it's infancy despite a community eff
 
 * api
 * api clients
-* page up / page down
-* keypresses (ironically) (sendkeys doesn't actually emulate a keypress properly)
+* page up / page down / arrow keys
 * tab key
 * tools in bin folder
 * logging
@@ -14,3 +13,5 @@ Our testing framework is very much still in it's infancy despite a community eff
 * editing the text and syncing to the server *
 * Dragging and dropping text
 * Reconnecting to pads on pad disconnect
+* Clear authorship clearing a different authors colors
+* Import and Export
