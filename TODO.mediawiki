@@ -51,7 +51,7 @@ The server.js should be cooperative when parsing the requests, I mean, a better 
 
 === authentication, authorisation, security, user adminstration, multi-user issues ===
 * detect "REMOTE_USER" detected in the server.js - when it is available after a user authentication (Basic or negotiated, i.e. Kerberos) (+1 spicewiesel,+1 schinken, +1 aperezdc, +1 anarcat)
-* External authentication for users (i.e. connect to ldap, oauth, OpenID etc) (+1 sdague, +1 wikinaut +1 matlopes, -1 anarcat - see above instead, imap +1 rasos)
+* External authentication for users (i.e. connect to ldap, oauth, OpenID etc) (+1 sdague, +1 wikinaut +1 matlopes, -1 anarcat - see above instead, imap +1 rasos, +1 LDAP tilllt)
 * Password protected / encrypted pads (+1 0ip, +1 jcharaoui, +1 flosse, +1 MyPixelsOnYourScreen, +1 erucolindo, +1 micah, +1 wikinaut, +1 nodiscc, +1 snaut, +1 spruce, +1 TinaJamPearl, +1 matlopes, +1 anarcat - with the above, only need proper authorization)
 * Add teampads/private pads/pro pads, like in the original Etherpad (+1 scanferla, +1 flosse, +1 martindale, +1 JanCBorchardt, +1 cube, +1 micah, +1 spruce, +1 TinaJamPearl, +1 matlopes, +1 meredrica, +1 Gared, +1 mluto, +1 rasos).
 
@@ -80,3 +80,6 @@ Have you considered implementing Redis? I don't know the exact performance needs
 Please implement the Pad management and User management of EP again, we loved it and wait for it desperately ;-) 
 I realized that you have a httpAuth option - would it be possible to add this to the windows version, too? would be very helpfull.
 TinaJamPearl
+
+Thinking about the primary field of LDAP authentication (mid to large organizations) and the scope of potential usergroup of etherpad (mid to large organisations & general public), i think LDAP as authentication would be really useful to implement ASAP. At our univserities department i am not willing to handle seperate authentication methods except for one big LDAP database, that is work enough.
+tilllt
