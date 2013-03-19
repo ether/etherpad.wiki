@@ -82,4 +82,6 @@ I realized that you have a httpAuth option - would it be possible to add this to
 TinaJamPearl
 
 Thinking about the primary field of LDAP authentication (mid to large organizations) and the scope of potential usergroup of etherpad (mid to large organisations & general public), i think LDAP as authentication would be really useful to implement ASAP. At our univserities department i am not willing to handle seperate authentication methods except for one big LDAP database, that is work enough.
+
+btw. probably you should contact the guy that shows up as first hit when searching for etherpad-lite & ldap to either close down his project or start working in something usable. Like this it's just confusing for potential users to find a non working ldap modification.
 tilllt
