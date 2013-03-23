@@ -1,5 +1,7 @@
 This page provides space for some feature requests, that should / could / are wanted to be realized as a plugin. Feel free to add your own ideas, or to mark one as currently being implemented...
 
+[Request a new plugin or feature here](http://etherpad.idea.informer.com/)
+
 ###Wishlist
 
 * Email and RSS notifications on pad changes for pad authors (see [#388](https://github.com/ether/etherpad-lite/issues/388))  see ep_email_notifications
