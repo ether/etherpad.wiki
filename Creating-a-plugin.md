@@ -202,6 +202,14 @@ exports.clientVars = function(hook, context, callback)
   return callback({ "settingOne": settings.ep_MY_PLUGIN_NAME.settingOne });
 };
 
+// Also add in your file ep.json
+..
+  "hooks": {
+    ...
+    "clientVars": "ep_MY_PLUGIN_NAME/client:clientVars"
+  },
+..
+
 // On the client
 exports.postAceInit = function(hook, context){ // Once the editor has initialized
   alert(clientVars.settingOne); // clientVars is available globally..
