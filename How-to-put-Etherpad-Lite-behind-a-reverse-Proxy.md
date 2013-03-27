@@ -151,12 +151,12 @@ Some exemples (not an exhaustive list. Check your apache logs in case of problem
 ```
 * ep_historicalsearch plugin:
 ```
-	    RewriteCond %{REQUEST_URI} !/historicalSearch
+	    RewriteCond %{REQUEST_URI} !^/historicalSearch
 ```
 * ep_fileupload plugin:
 ```
-	    RewriteCond %{REQUEST_URI} !/fileUpload/
-	    RewriteCond %{REQUEST_URI} !/up/
+	    RewriteCond %{REQUEST_URI} !^/fileUpload/
+	    RewriteCond %{REQUEST_URI} !^/up/
 ```
 
 ### Totally insecure, but simple
