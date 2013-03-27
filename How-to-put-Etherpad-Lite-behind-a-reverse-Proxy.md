@@ -139,6 +139,25 @@ Apache users should carefully check their version, and generally check their con
     </VirtualHost>
 </IfModule>
 ```
+#### Plugins
+
+In case you are using plugins, don't forget to add the RewriteCond needed for each one that use new link access.
+
+Some exemples (not an exhaustive list. Check your apache logs in case of problems with a plugin):
+* ep_list_pads plugin:
+```
+	    RewriteCond %{REQUEST_URI} !^/list/
+	    RewriteCond %{REQUEST_URI} !^/public/
+```
+* ep_historicalsearch plugin:
+```
+	    RewriteCond %{REQUEST_URI} !/historicalSearch
+```
+* ep_fileupload plugin:
+```
+	    RewriteCond %{REQUEST_URI} !/fileUpload/
+	    RewriteCond %{REQUEST_URI} !/up/
+```
 
 ### Totally insecure, but simple
 
