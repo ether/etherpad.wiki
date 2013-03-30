@@ -10,8 +10,9 @@ Our testing framework is very much still in it's infancy despite a community eff
 * Build on windows
 * Running Etherpad as a service on each OS
 * Build docs
-* editing the text and syncing to the server *
+* editing the text and syncing to the server * AKA Collaborative editing
 * Dragging and dropping text
 * Reconnecting to pads on pad disconnect
 * Clear authorship clearing a different authors colors
 * Import and Export
+* Session logic
