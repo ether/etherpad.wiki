@@ -49,6 +49,7 @@
 
 * [Creating a plugin](https://github.com/ether/etherpad-lite/wiki/Creating-a-plugin)
 * [Building a local EPL development VM with Vagrant](https://github.com/rhelmer/etherpad-vagrant#readme)
+* [Manipulating the database](https://github.com/ether/etherpad-lite/wiki/Manipulating-the-database)
 
 ### divers
 * [How to add screenshots to GitHub pages](https://github.com/Wikinaut/echo-server-running-on-node/wiki/How-to-add-screenshots-to-GitHub-pages)
