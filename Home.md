@@ -19,7 +19,7 @@
 * [Changeset Library documentation](https://github.com/ether/etherpad-lite/wiki/Changeset-Library)
 * [I18n draft](https://github.com/ether/etherpad-lite/wiki/I18n-draft)
 * [Providing encrypted web access to Etherpad Lite using SSL certificates (HTTPS: )](https://github.com/ether/etherpad-lite/wiki/Providing-encrypted-web-access-to-Etherpad-Lite-using-SSL-certificates-(HTTPS:--%29)
-
+* [Alternative EPL-Clients](https://github.com/ether/etherpad-lite/wiki/Alternative-clients)
 
 ## How to's
 
