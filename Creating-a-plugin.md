@@ -166,9 +166,9 @@ Etherpad allows you to easily create front-end tests for plugins.
 ```
 %your_plugin%/static/tests/frontend/specs
 ```
-2. Put your spec file in here (Example spec files are visible in %etherpad_root_folder%/frontend/tests/specs)
+2. Put your spec file in here (Example spec files are visible in %etherpad_root_folder%/tests/frontend/specs)
 
-3. Visit http://yourserver.com/frontend/tests your front-end tests will run.
+3. Visit http://yourserver.com/tests/frontend/ your front-end tests will run.
 
 ## Publishing your plugin
 To publish your plugin so it is available in /admin/plugins type:
