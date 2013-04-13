@@ -2,6 +2,8 @@ This was posted to the mailing list by Daniel Reeves.  The script was actually w
 
 The following script will extract the full list of public pads sorted by number of revisions:
 
+Remark: The script does not show new pads (where nothing is written on)
+
 ```js
 mysql -u USER -pPSW etherpad_lite -e 'select store.key from store' \
    | grep -Eo '^pad:[^:]+' \
@@ -12,10 +14,10 @@ mysql -u USER -pPSW etherpad_lite -e 'select store.key from store' \
    | awk '{if ($1!="2") {print $2 }}'
 ```
 
-or even simpler:
+or even simpler (here also the new pads are shown):
 
 ```sql
-select distinct substring(store.key,5,locate(':',store.key,5)-5) from store where store.key like "pad:%"
+select distinct substring(store.key,5,locate(":",store.key,5)-5) from store where store.key like "pad:%"
 ```
 
 sqlite3:
