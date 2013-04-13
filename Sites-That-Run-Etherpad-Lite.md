@@ -1,5 +1,9 @@
 * http://board.net (plugins installed: table, heading, speech input, offline, sociallink)
 * http://notes.occupy.net/
+* https://piratepad.ca (SSL)
+* http://piratenpad.de/
+* http://www.partidopirata.es (internal, testing) - Pirate Party of Spain
+* http://piratepad.be
 * http://pad.dmptr.com/ (Has import enabled. uses headings, Latex export and Linkify plugins)
 * https://pad.riseup.net/ (SSL, tor exit enclave and hidden service, pads removed after 30days of inactivity)
 * http://nextlevelpad.telecomix.org/
@@ -11,7 +15,6 @@
 * https://notes.typo3.org/ (SSL)
 * http://pad.planka.nu/
 * https://pad.lqdn.fr/ (SSL)
-* http://www.partidopirata.es (internal, testing) - Pirate Party of Spain
 * http://beta.publishwith.me or https://beta.publishwith.me (SSL)
 * http://qikpad.co.uk/
 * http://dev.ardupad.cc/
@@ -20,9 +23,7 @@
 * http://etherpad.brownbag.me/
 * http://paste.neersighted.com/
 * http://wuselpad.ironhide.de/
-* http://piratenpad.de/
 * https://tihlde.org/etherpad/ (SSL)
-* http://piratepad.be
 * http://etherpad.wmflabs.org/wiki (login, click "collaborate" rather than edit)
 * http://etherpad.wmflabs.org/pad (wikitext formatting buttons)
 * http://bn.parinux.org (http://bloc-notes.parinux.org)
