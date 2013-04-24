@@ -2,7 +2,7 @@ Our testing framework is very much still in it's infancy despite a community eff
 
 * api
 * api clients
-* page up / page down / arrow keys
+* arrow keys
 * tab key
 * tools in bin folder
 * logging
