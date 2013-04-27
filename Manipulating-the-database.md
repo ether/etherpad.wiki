@@ -42,3 +42,36 @@ To remove the caching system for requests, you can set the 'caching' option to 0
 ```
 db['dbSettings'].cache = 0;
 ```
+## Migrating dirty to mysql in perl
+Here is a small code to migrate dirty.db to mysql ...
+````
+#!/usr/bin/perl
+use strict;
+use DBI;
+
+my $dbh = DBI->connect("DBI:mysql:database=etherpad;host=localhost", "yourMysqlId", "yourMysqlPasswd",) or die;
+$dbh->prepare("TRUNCATE TABLE store")->execute();
+$dbh->prepare("SET CHARACTER SET utf8")->execute();
+
+open(F,"var/dirty.db") or die;
+
+while (<F>) {
+    if (m|\{\"key\":\"(.*)\",\"val\":(.*)\}|) {
+	my ($k,$v) = ($1,$2);
+	my $sth = $dbh->prepare("SELECT `key` FROM store WHERE `key` = ?") or die;
+	$sth->execute($k) or die;
+	my @a = $sth->fetchrow();
+	if ($a[0]) {
+	    $sth = $dbh->prepare("UPDATE store set `value` = ? WHERE `key` = ?") or die;
+	    $sth->execute($v,$k) or die;
+	} else {
+	    $sth = $dbh->prepare("INSERT INTO store (`key`,`value`) VALUES (?,?)") or die;
+	    $sth->execute($k,$v) or die;
+	}
+    } else {
+	die "Err!\n";
+    }
+}
+close F;
+
+````
