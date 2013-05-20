@@ -2,7 +2,7 @@
 
 * [FAQ](https://github.com/ether/etherpad-lite/wiki/FAQ)
 * [Sites that run Etherpad Lite](https://github.com/ether/etherpad-lite/wiki/Sites-that-run-Etherpad-Lite)
-* [Third party apps with EPL support](https://github.com/ether/etherpad-lite/wiki/Third-party-web-services-that-have-support-for-Etherpad-Lite)
+* [Third party apps with Etherpad support](https://github.com/ether/etherpad-lite/wiki/Third-party-web-services-that-have-support-for-Etherpad-Lite)
 
 ### Resources
 * [Docs](http://etherpad.org/doc/v1.2.7)
@@ -14,38 +14,38 @@
 
 ### For Developers
 * [Release Procedure](https://github.com/ether/etherpad-lite/wiki/Release-procedure)
-* [EPL Developer guidelines](https://github.com/ether/etherpad-lite/blob/master/CONTRIBUTING.md)
+* [Etherpad Developer guidelines](https://github.com/ether/etherpad-lite/blob/master/CONTRIBUTING.md)
 * [Project to-do list](https://github.com/ether/etherpad-lite/wiki/TODO)
 * [Changeset Library documentation](https://github.com/ether/etherpad-lite/wiki/Changeset-Library)
 * [Providing encrypted web access to Etherpad Lite using SSL certificates (HTTPS: )](https://github.com/ether/etherpad-lite/wiki/Providing-encrypted-web-access-to-Etherpad-Lite-using-SSL-certificates-(HTTPS:--%29)
-* [Alternative EPL-Clients](https://github.com/ether/etherpad-lite/wiki/Alternative-clients)
+* [Alternative Etherpad-Clients](https://github.com/ether/etherpad-lite/wiki/Alternative-clients)
 
 ## How to's
 
 ### Set up
 
 * [Installing Etherpad Lite](https://github.com/ether/etherpad-lite/blob/master/README.md)
-* [Deploying EPL as a service](https://github.com/ether/etherpad-lite/wiki/How-to-deploy-Etherpad-Lite-as-a-service)
-* [Deploying EPL to CloudFoundry.com](https://github.com/ether/etherpad-lite/wiki/How-to-deploy-Etherpad-Lite-on-Cloudfoundry.com)
-* [Putting EPL behind a reverse Proxy (HTTPS/SSL)](https://github.com/ether/etherpad-lite/wiki/How-to-put-Etherpad-Lite-behind-a-reverse-Proxy)
+* [DEtherpadoying Etherpad as a service](https://github.com/ether/etherpad-lite/wiki/How-to-dEtherpadoy-Etherpad-Lite-as-a-service)
+* [DEtherpadoying Etherpad to CloudFoundry.com](https://github.com/ether/etherpad-lite/wiki/How-to-dEtherpadoy-Etherpad-Lite-on-Cloudfoundry.com)
+* [Putting Etherpad behind a reverse Proxy (HTTPS/SSL)](https://github.com/ether/etherpad-lite/wiki/How-to-put-Etherpad-Lite-behind-a-reverse-Proxy)
 
 ### Advanced steps
 
-* [Migrating from old Etherpad to EPL](https://github.com/ether/etherpad-lite/wiki/How-to-migrate-the-database-from-Etherpad-to-Etherpad-Lite)
-* [Using EPL with MySQL](https://github.com/ether/etherpad-lite/wiki/How-to-use-Etherpad-Lite-with-MySQL)
-* [Customizing the EPL web interface](https://github.com/ether/etherpad-lite/wiki/How-to-customize-your-Etherpad-Lite-installation)
+* [Migrating from old Etherpad to Etherpad](https://github.com/ether/etherpad-lite/wiki/How-to-migrate-the-database-from-Etherpad-to-Etherpad-Lite)
+* [Using Etherpad with MySQL](https://github.com/ether/etherpad-lite/wiki/How-to-use-Etherpad-Lite-with-MySQL)
+* [Customizing the Etherpad web interface](https://github.com/ether/etherpad-lite/wiki/How-to-customize-your-Etherpad-Lite-installation)
 * [Enable import/export functionality with AbiWord (Ubuntu, OpenSuse or SLES)](https://github.com/ether/etherpad-lite/wiki/How-to-enable-importing-and-exporting-different-file-formats-in-Ubuntu-or-OpenSuse-or-SLES-with-AbiWord)
 * [Getting a list of all pads](https://github.com/ether/etherpad-lite/wiki/How-to-list-all-pads)
 
-### Integrating EPL in your web app
+### Integrating Etherpad in your web app
 
 * [Embedding a pad using the jQuery plugin](https://github.com/ether/etherpad-lite/wiki/How-to-use-Etherpad-Lite-with-jQuery)
 * [Using Embed Parameters](https://github.com/ether/etherpad-lite/wiki/Embed-Parameters)
-* [Integrating EPL in a third party app](https://github.com/ether/etherpad-lite/wiki/Third-party-web-services-that-have-support-for-Etherpad-Lite) (Drupal, MediaWiki, WordPress, Atlassian, PmWiki)
+* [Integrating Etherpad in a third party app](https://github.com/ether/etherpad-lite/wiki/Third-party-web-services-that-have-support-for-Etherpad-Lite) (Drupal, MediaWiki, WordPress, Atlassian, PmWiki)
 * [HTTP API client libraries](https://github.com/ether/etherpad-lite/wiki/HTTP-API-client-libraries)
 
 ### for Developers
 
 * [Creating a plugin](https://github.com/ether/etherpad-lite/wiki/Creating-a-plugin)
-* [Building a local EPL development VM with Vagrant](https://github.com/rhelmer/etherpad-vagrant#readme)
+* [Building a local Etherpad development VM with Vagrant](https://github.com/rhelmer/etherpad-vagrant#readme)
 * [Manipulating the database](https://github.com/ether/etherpad-lite/wiki/Manipulating-the-database)
