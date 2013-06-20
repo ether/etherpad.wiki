@@ -1,7 +1,7 @@
 ## apt / yum
 Linux distributions are very slow at updating their packages, but we develop very fast.   It might be that in the future if the right package maintainer comes along we will address this then.  
 
-If you have interested in this please file an issue request.
+If you have interest in this please file an issue request.
 
 ## npm
 
@@ -14,4 +14,4 @@ If you have interested in this please file an issue request.
 4) You can't develop with the installation you've got via npm cause npm doesn't ship the .git folder
 
 
-If you have interested in this please file an issue request.
+If you have interest in this please file an issue request.
