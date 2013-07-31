@@ -13,4 +13,4 @@
 ```
 3. Run etherpad lite
    
-   > Note: If you get `Error: Cannot find module 'redis'` you need to run `npm install redis` in directory `src/node_modules/ueberDB`.
+   > Note: If you get `Error: Cannot find module 'redis'` you need to run `npm install redis` or `npm install hiredis redis` in the directory `src`.
