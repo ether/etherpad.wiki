@@ -1,6 +1,6 @@
 # How to migrate the database from Etherpad to Etherpad Lite
 
-Etherpad Lite provides a script to convert the Etherpad MySQL database into a Etherpad Lite database. This will work for all DBMS supported by Etherpad Lite. Simply follow these steps:
+Etherpad Lite provides a script to convert the Etherpad MySQL database (all revisions included) into a Etherpad Lite database. This will work for all DBMS supported by Etherpad Lite. Simply follow these steps:
 
 1. Go into your Etherpad Lite `bin` folder
 2. Copy the convertSettings Template `cp convertSettings.json.template convertSettings.json`
