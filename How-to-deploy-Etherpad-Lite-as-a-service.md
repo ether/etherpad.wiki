@@ -372,3 +372,153 @@ NODE="/usr/bin/node"
 3. Edit the script, change the username the 'pad instance will run as.  Also change the value of the $HOMEDIR variable to be wherever Etherpad-Lite was installed to.
 4. **chmod 0755 /etc/rc.d/rc.etherpad-lite**
 5. Add the command **/etc/rc.d/rc.etherpad-lite start** to the /etc/rc.d/rc.local script if you prefer.
+
+## openSUSE and/or SLES (sysvinit)
+
+1. Create a user and a group called etherpad-lite (using the `yast2 users` module as example) with `/srv/etherpad-lite` as home directory
+2. Install etherpad-lite under /srv/etherpad-lite (or where ever you want - if etherpad-lite is not installed in /srv/etherpad-lite either create a link with `ln -s /your-path-to/etherpad-lite /srv/etherpad-lite` or adapt the path in the init script)
+3. Ensure the etherpad-lite user has full access to the git folder (`/srv/etherpad-lite`) and logfile (`/var/log/etherpad-lite`)
+4. Copy the following script to /etc/init.d/ and configure the variables. You might want also configure the runSafe script in your git folder to ensure you get email notifications if there are problems with the applications
+5. Make sure the script is marked as executable: `chmod +x /etc/init.d/etherpad-lite`
+6. Create a rc-Symlink if you like: `ln -s /etc/init.d/etherpad-lite /usr/sbin/rcetherpad-lite`
+7. Enable it with `chkconfig etherpad-lite on`
+8. start with `/etc/init.d/etherpad-lite start` or `rcetherpad-lite start`
+
+```
+#!/bin/bash
+#
+#     Template LSB system startup script for example service etherpad-lite
+#     Copyright (C) 1995--2005  Kurt Garloff, SUSE / Novell Inc.
+#          
+#     This library is free software; you can redistribute it and/or modify it
+#     under the terms of the GNU Lesser General Public License as published by
+#     the Free Software Foundation; either version 2.1 of the License, or (at
+#     your option) any later version.
+#                             
+#     This library is distributed in the hope that it will be useful, but
+#     WITHOUT ANY WARRANTY; without even the implied warranty of
+#     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+#     Lesser General Public License for more details.
+#      
+#     You should have received a copy of the GNU Lesser General Public
+#     License along with this library; if not, write to the Free Software
+#     Foundation, Inc., 59 Temple Place, Suite 330, Boston, MA 02111-1307,
+#     USA.
+#
+# /etc/init.d/etherpad
+# LSB compatible service control script; see http://www.linuxbase.org/spec/
+# Please send feedback to http://www.suse.de/feedback/
+# 
+# Note: This template uses functions rc_XXX defined in /etc/rc.status on
+# UnitedLinux/SUSE/Novell based Linux distributions. However, it will work
+# on other distributions as well, by using the LSB (Linux Standard Base) 
+# or RH functions or by open coding the needed functions.
+# Read http://www.tldp.org/HOWTO/HighQuality-Apps-HOWTO/ if you prefer not 
+# to use this template.
+#
+# chkconfig: 345 99 00
+# description: Start etherpad lite
+# 
+### BEGIN INIT INFO
+# Provides:          etherpad
+# Required-Start:    $syslog $remote_fs $time
+# Should-Start:      $time smtp
+# Required-Stop:     $syslog $remote_fs
+# Should-Stop:       smtp
+# Default-Start:     3 4 5
+# Default-Stop:      0 1 2 6
+# Short-Description: Starts etherpad lite
+# Description:       Start etherpad lite using startproc
+### END INIT INFO
+
+PATH="/usr/local/sbin:/usr/local/bin:/sbin:/bin:/usr/sbin:/usr/bin:/opt/node/bin"
+LOGFILE="/var/log/etherpad-lite/etherpad-lite.log"
+EPLITE_DIR="/srv/etherpad-lite"
+EPLITE_BIN="bin/safeRun.sh"
+USER="etherpad-lite"
+GROUP="etherpad-lite"
+DESC="Etherpad Lite"
+NAME="etherpad-lite"
+
+test -x "$EPLITE_DIR/$EPLITE_BIN" || { echo "$EPLITE_DIR/$EPLITE_BIN not installed";
+        if [ "$1" = "stop" ]; then exit 0;
+        else exit 5; fi; } 
+
+test -d $(dirname "$LOGFILE") || mkdir -p $(dirname "$LOGFILE")
+chown -R $USER:$GROUP $(dirname "$LOGFILE")
+
+# Shell functions sourced from /etc/rc.status
+. /etc/rc.status
+
+# Reset status of this service
+rc_reset
+
+case "$1" in
+    start)
+        echo -n "Starting $DESC "
+        ## Start daemon with startproc(8). If this fails
+        ## the return value is set appropriately by startproc.
+        /sbin/startproc -p "/var/run/$NAME.pid" -u $USER -g $GROUP -l "$LOGFILE"  "$EPLITE_DIR/$EPLITE_BIN" "$LOGFILE"
+        # Remember status and be verbose
+        rc_status -v
+        ;;
+    stop)
+        echo -n "Shutting down $DESC "
+        ## Stop daemon with killproc(8) and if this fails
+        ## killproc sets the return value according to LSB.
+        /sbin/killproc -TERM -p "/var/run/$NAME.pid" "$EPLITE_DIR/$EPLITE_BIN"
+        # Remember status and be verbose
+        rc_status -v
+        ;;
+    try-restart|condrestart)
+        ## Do a restart only if the service was active before.
+        ## Note: try-restart is now part of LSB (as of 1.9).
+        ## RH has a similar command named condrestart.
+        if test "$1" = "condrestart"; then
+                echo "${attn} Use try-restart ${done}(LSB)${attn} rather than condrestart ${warn}(RH)${norm}"
+        fi
+        $0 status
+        if test $? = 0; then
+                $0 restart
+        else
+                rc_reset        # Not running is not a failure.
+        fi
+        # Remember status and be quiet
+        rc_status
+        ;;
+    restart)
+        ## Stop the service and regardless of whether it was
+        ## running or not, start it again.
+        $0 stop
+        $0 start
+        # Remember status and be quiet
+        rc_status
+        ;;
+    force-reload)
+        ## Signal the daemon to reload its config.
+        $0 try-restart
+        rc_status
+        ;;
+    reload)
+        ## Like force-reload, but if daemon does not support
+        ## signaling, do nothing (!)
+        rc_failed 3
+        rc_status -v
+        ;;
+    status)
+        echo -n "Checking for service $DESC "
+        ## Check status with checkproc(8), if process is running
+        ## checkproc will return with exit status 0.
+        # NOTE: checkproc returns LSB compliant status values.
+        /sbin/checkproc -p "/var/run/$NAME.pid" "$EPLITE_DIR/$EPLITE_BIN"
+        # NOTE: rc_status knows that we called this init script with
+        # "status" option and adapts its messages accordingly.
+        rc_status -v
+        ;;
+    *)
+        echo "Usage: $0 {start|stop|status|try-restart|restart|force-reload}"
+        exit 1
+        ;;
+esac
+rc_exit
+```
