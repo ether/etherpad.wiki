@@ -31,6 +31,6 @@
 * https://pad.plux.se (SSL)
 * https://etherpad.fr (SSL)
 * http://lite.framapad.org
-* https://pad.horaynarea.de/ (SSL)
+* http://pad.horaynarea.de/
 * http://padeiro.hi.ato.br (abiword/import-export enabled; plugins: authornames, monospace_default, linkify, headings, signature; behind reverse-proxy with no ip logging)
 * http://etherpad-demo.pogoapp.io 
