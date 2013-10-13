@@ -2,6 +2,7 @@
 -- please don't touch this part, Pita
 
   -- any reason this section has been staying here for over a year?
+  -- yep. Because you mustn't touch it. All the etherverse is built upon this rock, so if you touch it.. Just don't touch it!
 
 == Suggestions ==
 
