@@ -33,9 +33,9 @@ PyEtherpadLite:
 
 Etherpad::API
 
-[Source](http://dev.fiat-tux.fr/projects/etherpad-api)
+[Source](https://github.com/ldidry/etherpad-api)
 
-[CPAN](http://search.cpan.org/~ldidry/Etherpad-API-0.06/lib/Etherpad/API.pm)
+[CPAN](https://metacpan.org/pod/Etherpad::API)
 
 Version support 1.x
 
