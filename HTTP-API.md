@@ -39,7 +39,7 @@ Portal creates a pad in the userGroup
 
 > Request: `http://pad.domain/api/1/createGroupPad?apikey=secret&groupID=g.s8oes9dhwrvt0zif&padName=samplePad&text=This is the first sentence in the pad`
 > 
-> Response: `{code: 0, message:"ok", data: "g.s8oes9dhwrvt0zif$samplePad"}`
+> Response: `{code: 0, message:"ok", data: { padID: "g.s8oes9dhwrvt0zif$samplePad" } }`
 
 Portal starts the session for the user on the group:
 
