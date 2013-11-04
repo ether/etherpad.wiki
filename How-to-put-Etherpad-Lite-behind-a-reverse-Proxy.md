@@ -377,6 +377,36 @@ server {
 }
 ```
 
+### Hosted at `/` with friendly URLs for pads
+
+```
+    upstream etherpad-lite {
+        server 127.0.0.1:8080;
+    }
+
+    server {
+        listen       80;
+ 
+        # Allow normal files to pass through
+        location ~ ^/(locales/|locales.json|admin/|static/|pluginfw/|javascripts/|socket.io/|ep/|minified/|api/|ro/|error/|jserror/|favicon.ico|robots.txt) {
+                proxy_buffering off;
+                proxy_pass http://etherpad-lite;
+        }
+
+        # Redirect to force /p/* URLs to the friendly version
+        location /p/ {
+                rewrite ^/p/(.*) /$1 redirect;
+        }
+
+        # Handle pad URLs here
+        location / {
+                proxy_buffering off;
+                proxy_pass http://etherpad-lite/p/;
+                proxy_redirect / /p/;
+        }
+    }
+```
+
 ## IIS 6 - This is currently part tested.
 
 You need to download and install Ionics Isapi Rewrite Filter, when installing select the site you wish to use to reverse proxy.
