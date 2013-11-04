@@ -401,7 +401,7 @@ server {
         # Match the home page
         location ~ ^/$ {
                 proxy_buffering off;
-                proxy_pass http://auth-proxy;
+                proxy_pass http://etherpad-lite;
         }
 
         # Handle pad URLs here
