@@ -379,7 +379,7 @@ server {
 
 ### Hosted at `/` with friendly URLs for pads
 
-```
+```nginx
     upstream etherpad-lite {
         server 127.0.0.1:8080;
     }
@@ -396,6 +396,12 @@ server {
         # Redirect to force /p/* URLs to the friendly version
         location /p/ {
                 rewrite ^/p/(.*) /$1 redirect;
+        }
+
+        # Match the home page
+        location ~ ^/$ {
+                proxy_buffering off;
+                proxy_pass http://auth-proxy;
         }
 
         # Handle pad URLs here
