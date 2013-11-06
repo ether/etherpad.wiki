@@ -25,8 +25,7 @@
 * http://paste.neersighted.com/
 * http://wuselpad.ironhide.de/
 * https://tihlde.org/etherpad/ (SSL)
-* http://etherpad.wmflabs.org/wiki (login, click "collaborate" rather than edit)
-* http://etherpad.wmflabs.org/pad (wikitext formatting buttons)
+* http://etherpad.wikimedia.org (also supports SSL)
 * http://bn.parinux.org (http://bloc-notes.parinux.org)
 * https://pad.plux.se (SSL)
 * https://etherpad.fr (SSL)
