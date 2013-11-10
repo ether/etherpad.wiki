@@ -174,8 +174,6 @@ end script
 
 ## CentOS 6 (SysV Init)
 
-### WARNING THIS SCRIPT WILL STOP ALL NODE INSTANCES ON YOUR MACHINE, SEE https://github.com/ether/etherpad-lite/issues/1989
-
 1. Create a user called etherpad-lite
 2. Install etherpad-lite under /srv/etherpad-lite (or where ever you want)
 3. Ensure the etherpad-lite user have full access to the git folder
@@ -185,98 +183,135 @@ end script
 7. After a update the script "bin/run.sh" must be run once manual as root.
 
 ```
-#!/bin/sh
-#
-# etherpad-lite - this script starts and stops the etherpad light daemon
-#
-# chkconfig: - 64 36
+#!/bin/bash
+# chkconfig: 2345 90 90
+# description: program_name
+### BEGIN INIT INFO# Provides: program_name
+# Required-Start: network
+# Required-Stop: network
 # Default-Start: 2 3 4 5
-# Default-Stop: 0 1 2 3 4 6
-# Required-Start:
-# description: etherpad lite is a collaboration editor
-# processname: node
-# config: /srv/etherpad-lite/settings.json
-# pidfile: none
-# lockfile: /var/lock/subsys/etherpad-light
+# Default-Stop: 0 1 6# Description: Start the program
+### END INIT INFO
 
-# Source function library.
-. /etc/rc.d/init.d/functions
+### EDIT BELOW
+START_CMD="/home/etherpad-lite-dev/bin/run.sh > /var/log/etherpad.log 2>&1 &"
+NAME="etherpad"
+PGREP_STRING="/home/etherpad-lite-dev/bin/run.sh"
+PID_FILE="/var/run/etherpad/etherpad-dev.pid"
+USER="etherpad-lite"
+### END EDIT SECTION
 
-# Source networking configuration.
-. /etc/sysconfig/network
+CUR_USER=`whoami`
 
-# Check that networking is up.
-[ "$NETWORKING" = "no" ] && exit 0
-
-progname="Etherpad Lite"
-path="/srv/etherpad-lite"
-prog="/usr/local/bin/node"
-parameter="node_modules/ep_etherpad-lite/node/server.js"
-log="$path/log/error.log"
-conf="$path/settings.json"
-user="etherpad-lite"
-lockfile="/var/lock/subsys/etherpad-light"
-
-logpath=$(dirname $log)
-
-start() {
-        [ -x $prog ] || exit 5
-        [ -f $conf ] || exit 6
-        [ -d $logpath ] || mkdir $logpath
-        [ -f $log ] || touch $log
-        chown $user $logpath
-        chown $user $log
-
-        echo -n $"Starting $progname: "
-        daemon --user=$user "cd $path; $prog $parameter >>$log &"
-        retval=$?
-        echo
-        [ $retval -eq 0 ] && touch $lockfile
-        return $retval
+killproc() {
+  pkill -u $USER -f $PGREP_STRING
 }
 
-stop() {
-        echo -n $"Stopping $progname: "
-        killproc $prog
-        retval=$?
-        echo
-        [ $retval -eq 0 ] && rm -f $lockfile
-        return $retval
+start_daemon() {
+  eval "$*"
 }
 
-restart() {
-        stop
-        start
+log_success_msg() {
+  echo "$*"
+  logger "$_"
 }
 
-rh_status() {
-        status $prog
+log_failure_msg() {
+  echo "$*"
+  logger "$_"
 }
 
-rh_status_q() {
-        rh_status >/dev/null 2>&1
+check_proc() {
+  pgrep -u $USER -f $PGREP_STRING >/dev/null
+}
+
+start_script() {
+  if [ "${CUR_USER}" != "root" ] ; then
+    log_failure_msg "$NAME can only be started as 'root'."
+    exit -1
+  fi
+
+  check_proc
+  if [ $? -eq 0 ]; then
+    log_success_msg "$NAME is already running."
+    exit 0
+  fi
+
+  [ -d /var/run/$NAME ] || (mkdir /var/run/$NAME )
+
+   # make go now
+    start_daemon /bin/su $USER -c $START_CMD
+
+  # Sleep for a while to see if anything cries
+  sleep 5
+  check_proc
+
+  if [ $? -eq 0 ]; then
+    log_success_msg "Started $NAME."
+  else
+    log_failure_msg "Error starting $NAME."
+    exit -1
+  fi
+}
+
+stop_script() {
+  if [ "${CUR_USER}" != "root" ] ; then
+    log_failure_msg "You do not have permission to stop $NAME."
+    exit -1
+  fi
+
+  check_proc
+  if [ $? -eq 0 ]; then
+    killproc -p $PID_FILE >/dev/null
+
+    # Make sure it's dead before we return
+    until [ $? -ne 0 ]; do
+      sleep 1
+      check_proc
+    done
+
+    check_proc
+    if [ $? -eq 0 ]; then
+      log_failure_msg "Error stopping $NAME."
+      exit -1
+    else
+      log_success_msg "Stopped $NAME."
+    fi
+  else
+    log_failure_msg "$NAME is not running or you don't have permission to stop it"
+  fi
+}
+
+check_status() {
+  check_proc
+  if [ $? -eq 0 ]; then
+    log_success_msg "$NAME is running."
+  else
+    log_failure_msg "$NAME is stopped."
+    exit -1
+  fi
 }
 
 case "$1" in
-        start)
-                rh_status_q && exit 0
-                $1
-        ;;
-        stop)
-                rh_status_q || exit 0
-                $1
-        ;;
-        restart)
-                $1
-        ;;
-        status)
-                rh_status
-        ;;
-        *)
-                echo $"Usage: $0 {start|stop|status|restart}"
-                exit 2
+  start)
+    start_script
+    ;;
+  stop)
+    stop_script
+    ;;
+  restart)
+    stop_script
+    start_script
+    ;;
+  status)
+    check_status
+    ;;
+  *)
+    echo "Usage: $0 {start|stop|restart|status}"
+    exit 1
 esac
 
+exit 0
 ```
 ## Arch Linux
 Ok, this script can be made better, but it's a cleaner way than the old way that was mentioned in the wiki.
