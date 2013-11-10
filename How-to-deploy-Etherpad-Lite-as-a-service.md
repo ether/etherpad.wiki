@@ -193,18 +193,24 @@ end script
 # Default-Stop: 0 1 6# Description: Start the program
 ### END INIT INFO
 
-### EDIT BELOW
 START_CMD="/home/etherpad-lite-dev/bin/run.sh > /var/log/etherpad.log 2>&1 &"
 NAME="etherpad"
 PGREP_STRING="/home/etherpad-lite-dev/bin/run.sh"
+PGREP_NODE_STRING="node /home/etherpad-lite-dev/node_modules/ep_etherpad-lite/node/server.js"
 PID_FILE="/var/run/etherpad/etherpad-dev.pid"
 USER="etherpad-lite"
-### END EDIT SECTION
+
+### No further muckin' about needed!
 
 CUR_USER=`whoami`
 
 killproc() {
   pkill -u $USER -f $PGREP_STRING
+  pkill -u $USER -f $PGREP_NODE_STRING
+}
+
+killproc_node(){
+  pkill -u $USER -f "$PGREP_NODE_STRING"
 }
 
 start_daemon() {
@@ -223,6 +229,10 @@ log_failure_msg() {
 
 check_proc() {
   pgrep -u $USER -f $PGREP_STRING >/dev/null
+}
+
+check_proc_node(){
+  pgrep -u $USER -f $PGREP_NODE_STRING >/dev/null
 }
 
 start_script() {
@@ -280,6 +290,28 @@ stop_script() {
   else
     log_failure_msg "$NAME is not running or you don't have permission to stop it"
   fi
+
+  check_proc_node
+  if [ $? -eq 0 ]; then
+    killproc_node -p $PID_FILE >/dev/null
+
+    # Make sure it's dead before we return
+    # until [ $? -ne 0 ]; do
+    #  sleep 1
+    #  check_proc_node
+    # done
+
+    #check_proc_node
+    #if [ $? -eq 0 ]; then
+    #  log_failure_msg "Error stopping $NAME."
+    #  exit -1
+    #else
+    #  log_success_msg "Stopped $NAME."
+    #fi
+  else
+    log_failure_msg "$NAME is not running or you don't have permission to stop it"
+  fi
+
 }
 
 check_status() {
