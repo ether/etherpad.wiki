@@ -174,6 +174,8 @@ end script
 
 ## CentOS 6 (SysV Init)
 
+### WARNING THIS SCRIPT WILL STOP ALL NODE INSTANCES ON YOUR MACHINE, SEE https://github.com/ether/etherpad-lite/issues/1989
+
 1. Create a user called etherpad-lite
 2. Install etherpad-lite under /srv/etherpad-lite (or where ever you want)
 3. Ensure the etherpad-lite user have full access to the git folder
