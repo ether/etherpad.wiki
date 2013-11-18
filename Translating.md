@@ -1,5 +1,3 @@
-# don't remove this!
-
 # How to translate Etherpad lite into a given language?
 We rely on http://translatewiki.net to handle translation for us, so
 
