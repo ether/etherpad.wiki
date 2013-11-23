@@ -10,6 +10,8 @@ Admins are able to view available plugins at `<etherpad-lite-instance>/admin/plu
 
 Video: [https://www.youtube.com/watch?v=l98muZoK-2c&list=UUdbzIfrpmzGCJ2j1LjqW9Gw&index=1](https://www.youtube.com/watch?v=l98muZoK-2c&list=UUdbzIfrpmzGCJ2j1LjqW9Gw&index=1)
 
+Note if you are running on a VM with limited RAM you maybe unable to use the admin interface to list plugins, the is [a likely obsolete list](Plugin,-a-list) available and you can install them manually as shown below.
+
 ## manually Installing plugins
 
     cd etherpad-lite
