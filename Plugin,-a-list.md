@@ -117,3 +117,5 @@ The following list was made on Nov 23, 2013, so it is likely out of date.  See a
 * __ep_twitter_links__ Adds twitter links to Etherpad lite. To create twitter links use @example style formatting
 * __ep_visual_slider__ A visual slider for your pad
 * __[ep_wrap](git://github.com/johnmclear/ep_wrap.git)__ Option to disable line wrapping
+
+Code used to make this is [here](https://gist.github.com/bhyde/7616778).
