@@ -44,7 +44,10 @@ var ssl_proxy = httpProxy.createServer({
 ## Apache
 
 General Apache security advice [added 2011-11-26]:<br/>
-Apache users should carefully check their version, and generally check their conf files for a potential security issue as described in http://www.h-online.com/open/news/item/Apache-patch-patches-poorly-1385107.html which could allow access to internal systems if the reverse proxy rules are configured incorrectly. The following configuration appears to be correct and safe, as the proxy statements ends with a closing "/".
+Apache users should carefully check their version, and generally check their conf files for a potential security issue as described in http://www.h-online.com/open/news/item/Apache-patch-patches-poorly-1385107.html which could allow access to internal systems if the reverse proxy rules are configured incorrectly. The following configuration appears to be correct and safe, as the proxy statements ends with 
+a closing "/".
+
+To implement these configs place them in your Apache etc folder, usually /etc/apache2/sites-enabled/ -- If this new to you then you should read up on Apache virtual hosts and configuration.
 
 ### Very basic rewrite
 ```Apache
