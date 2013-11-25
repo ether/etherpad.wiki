@@ -46,6 +46,27 @@ var ssl_proxy = httpProxy.createServer({
 General Apache security advice [added 2011-11-26]:<br/>
 Apache users should carefully check their version, and generally check their conf files for a potential security issue as described in http://www.h-online.com/open/news/item/Apache-patch-patches-poorly-1385107.html which could allow access to internal systems if the reverse proxy rules are configured incorrectly. The following configuration appears to be correct and safe, as the proxy statements ends with a closing "/".
 
+### Very basic rewrite
+```Apache
+<VirtualHost *:80>
+  LoadModule  proxy_module         /usr/lib/apache2/modules/mod_proxy.so
+  LoadModule  proxy_http_module    /usr/lib/apache2/modules/mod_proxy_http.so
+  LoadModule  headers_module       /usr/lib/apache2/modules/mod_headers.so
+  LoadModule  deflate_module       /usr/lib/apache2/modules/mod_deflate.so
+  ProxyVia On
+  ProxyRequests Off
+  ProxyPass / http://localhost:9001/
+  ProxyPassReverse / http://localhost:9001/
+  ProxyPreserveHost on
+  <Proxy *>
+    Options FollowSymLinks MultiViews
+    AllowOverride All
+    Order allow,deny
+    allow from all
+  </Proxy>
+</VirtualHost>
+```
+
 ### With SSL enabled
 ```Apache
 <IfModule mod_ssl.c>
