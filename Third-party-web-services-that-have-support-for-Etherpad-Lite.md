@@ -9,3 +9,4 @@
 * [Elgg plugin](https://github.com/efault/elggpad-lite)
 * [OpenERP 7](http://v6apps.openerp.com/addon/770)
 * [ILIAS LMS plugin](https://github.com/jrocho/ILIAS-Etherpad-Lite-Plugin)
+* [Plone](https://github.com/toutpt/collective.etherpad)
