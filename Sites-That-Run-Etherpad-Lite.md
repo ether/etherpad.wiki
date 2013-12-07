@@ -1,3 +1,4 @@
+* http://beta.etherpad.org (pads are destroyed after 30 days, used as a testing environment for new features and plugins)
 * http://notas.dados.gov.br
 * http://board.net (plugins installed: speech input (works with Chromium browser), offline, e-mail notification, linkify (link boards), checkboxes for tasklists, video and audio chat (meet on a board, enter name, click on icon. Demo and FAQ: http://board.net/p/community)
 * http://notes.occupy.net/
