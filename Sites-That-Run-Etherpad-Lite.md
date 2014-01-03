@@ -35,3 +35,4 @@
 * http://etherpad-demo.pogoapp.io 
 * http://docs.magkaznu.com
 * http://bx3vpejrfhvgys67.onion (Tor hidden service)
+* http://www.openetherpad.org/
