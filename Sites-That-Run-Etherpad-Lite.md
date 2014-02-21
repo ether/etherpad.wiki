@@ -36,4 +36,4 @@
 * http://docs.magkaznu.com
 * http://bx3vpejrfhvgys67.onion (Tor hidden service)
 * http://www.openetherpad.org/
-* https://pad.secure-pass.net/ (SecurePass account needed, open free on www.secure-pass.net/open)
+* https://pad.secure-pass.net/ (secure pad, SecurePass account needed, open free on www.secure-pass.net/open)
