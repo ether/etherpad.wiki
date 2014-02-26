@@ -26,7 +26,7 @@ The `abiword` executable should now be installed to `/usr/bin/abiword` but you c
 ## FreeBSD
 
  <pre># pkg install abiword</pre>
- Please note that Abiword will be installed as /usr/local/bin/abiword (not /usr/bin/abiword)
+ Please note that Abiword will be installed as `/usr/local/bin/abiword` (not `/usr/bin/abiword`)
 
 ## Test Abiword installation
 
