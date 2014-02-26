@@ -11,13 +11,13 @@
 * [Plugin framework (API hooks)](http://etherpad.org/doc/v1.3.0/#index_hooks)
 * [Plugins (available)](https://github.com/ether/etherpad-lite/wiki/Available-Plugins)
 * [Plugins (wishlist)](https://github.com/ether/etherpad-lite/wiki/Plugin-Wishlist)
+* [Stefan's nightly windows builds](http://www.stefans-entwicklerecke.de/downloads/)
 
 ### For Developers
 * [Release Procedure](https://github.com/ether/etherpad-lite/wiki/Release-procedure)
 * [Etherpad Developer guidelines](https://github.com/ether/etherpad-lite/blob/master/CONTRIBUTING.md)
 * [Project to-do list](https://github.com/ether/etherpad-lite/wiki/TODO)
 * [Changeset Library documentation](https://github.com/ether/etherpad-lite/wiki/Changeset-Library)
-* [Providing encrypted web access to Etherpad Lite using SSL certificates (HTTPS: )](https://github.com/ether/etherpad-lite/wiki/Providing-encrypted-web-access-to-Etherpad-Lite-using-SSL-certificates-(HTTPS:--%29)
 * [Alternative Etherpad-Clients](https://github.com/ether/etherpad-lite/wiki/Alternative-clients)
 
 ## How to's
@@ -37,6 +37,7 @@
 * [Customizing the Etherpad web interface](https://github.com/ether/etherpad-lite/wiki/How-to-customize-your-Etherpad-Lite-installation)
 * [Enable import/export functionality with AbiWord (Ubuntu, OpenSuse or SLES)](https://github.com/ether/etherpad-lite/wiki/How-to-enable-importing-and-exporting-different-file-formats-in-Ubuntu-or-OpenSuse-or-SLES-with-AbiWord)
 * [Getting a list of all pads](https://github.com/ether/etherpad-lite/wiki/How-to-list-all-pads)
+* [Providing encrypted web access to Etherpad Lite using SSL certificates](https://github.com/ether/etherpad-lite/wiki/Providing-encrypted-web-access-to-Etherpad-Lite-using-SSL-certificates-(HTTPS:--%29)
 
 ### Integrating Etherpad in your web app
 
