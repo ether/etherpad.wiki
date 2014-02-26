@@ -1,6 +1,6 @@
 Etherpad Lite depends on [AbiWord][1] to import and export different file formats such as PDF, ODF and MS Word.
 
-## Ubuntu
+## Ubuntu/Debian
 
 The installation can be done through the command line. Copy and paste then execute the following, line by line:
 
@@ -13,7 +13,7 @@ The `abiword` executable should now be installed to `/usr/bin/abiword` but you c
 
 * Install abiword by using YaST
 
-## Download and compile abiword on SLE-11 (Suse-Linux Enterprise Edition)
+### Download and compile abiword on SLE-11 (Suse-Linux Enterprise Edition)
 
 * download the latest abiword release and untar to its subdirectory (on my system, there was a problem which I could overcome by disabling gnome-vfs):
 
@@ -23,7 +23,12 @@ The `abiword` executable should now be installed to `/usr/bin/abiword` but you c
  make install
 </pre>
 
-* test the installation
+## FreeBSD
+
+ <pre># pkg install abiword</pre>
+ Please note that Abiword will be installed as /usr/local/bin/abiword (not /usr/bin/abiword)
+
+## Test Abiword installation
 
 <pre>
  # which abiword
