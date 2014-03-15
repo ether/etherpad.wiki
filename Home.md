@@ -37,7 +37,7 @@
 * [Customizing the Etherpad web interface](https://github.com/ether/etherpad-lite/wiki/How-to-customize-your-Etherpad-Lite-installation)
 * [Enable import/export functionality with AbiWord (Ubuntu, OpenSuse or SLES)](https://github.com/ether/etherpad-lite/wiki/How-to-enable-importing-and-exporting-different-file-formats-in-Ubuntu-or-OpenSuse-or-SLES-with-AbiWord)
 * [Getting a list of all pads](https://github.com/ether/etherpad-lite/wiki/How-to-list-all-pads)
-* [Providing encrypted web access to Etherpad Lite using SSL certificates](https://github.com/ether/etherpad-lite/wiki/Providing-encrypted-web-access-to-Etherpad-Lite-using-SSL-certificates-(HTTPS:--%29)
+* [Providing encrypted web access to Etherpad Lite using SSL certificates](https://github.com/ether/etherpad-lite/wiki/Providing-encrypted-web-access-to-Etherpad-Lite-using-SSL-certificates)
 
 ### Integrating Etherpad in your web app
 
