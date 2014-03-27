@@ -35,6 +35,5 @@
 * http://etherpad-demo.pogoapp.io 
 * http://docs.magkaznu.com
 * http://bx3vpejrfhvgys67.onion (Tor hidden service)
-* http://www.openetherpad.org/
 * https://pad.secure-pass.net/ (secure pad, SecurePass account needed, open free on www.secure-pass.net/open)
 * http://www.multipluma.com/ (engineering pads on spanish)
