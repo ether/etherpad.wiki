@@ -1,6 +1,6 @@
 Important Note: Before you get started you might want to use [development settings](https://github.com/ether/etherpad-lite/wiki/Example-Development-Settings.JSON) else your changes wont appear!
 
-# I'm lazy, I don't want to read.  Show me a video instead.
+> I'm lazy, I don't want to read.  Show me a video instead.
 [A video for how to setup etherpad as a dev environment and to create a plugin.] (https://www.youtube.com/watch?v=-pCNSqZF1dw)
 
 # What is a plugin?
