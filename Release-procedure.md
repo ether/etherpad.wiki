@@ -11,7 +11,7 @@
 9. Create a new windows build
   1. Run `bin/buildForWindows.sh`
   2. Name the resulting zip file: `etherpad-lite-win-x.x.x-<git-sha>.zip`
-  3. Ask John McLear to upload the file to beta.etherpad.org (https://github.com/ether/etherpad-lite/downloads) *Temporary until we can find a better solution
+  3. Add the file here for the etherpad.org website: [ether.github.com/downloads](https://github.com/ether/ether.github.com/tree/master/downloads)
 10. Update the docs
   1. Build the docs with `make docs`
   2. Put the contents of `out/doc/` into a new directory `doc/vX.X.X/` inside [ether.github.com](https://github.com/ether/ether.github.com)
@@ -19,8 +19,9 @@
   1. Update the version numbers on all download buttons
   2. Update the documentation link (version number in url and text) on the website 
 12. Push [ether.github.com](https://github.com/ether/ether.github.com) to github
-13. Put up some notices on relevant sites, announcing the new release as well as possibly critical changes it introduces.
-14. Pull master branch over develop
-15. Update the beta.etherpad.org instance using git pull
+13. Update links in this wiki also
+14. Put up some notices on relevant sites, announcing the new release as well as possibly critical changes it introduces.
+15. Pull master branch over develop
+16. Update the beta.etherpad.org instance using git pull
 
-Note that steps 9.3 and 14 are for Etherpad Site Admins
+Note that step 15 is for Etherpad Site Admins
