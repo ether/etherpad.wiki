@@ -5,10 +5,10 @@
 * [Third party apps with Etherpad support](https://github.com/ether/etherpad-lite/wiki/Third-party-web-services-that-have-support-for-Etherpad-Lite)
 
 ### Resources
-* [Docs](http://etherpad.org/doc/v1.3.0)
+* [Docs](http://etherpad.org/doc/v1.4.0)
 * [Translating](https://github.com/ether/etherpad-lite/wiki/Translating)
-* [HTTP API](http://etherpad.org/doc/v1.3.0/#index_http_api)
-* [Plugin framework (API hooks)](http://etherpad.org/doc/v1.3.0/#index_hooks)
+* [HTTP API](http://etherpad.org/doc/v1.4.0/#index_http_api)
+* [Plugin framework (API hooks)](http://etherpad.org/doc/v1.4.0/#index_hooks)
 * [Plugins (available)](https://github.com/ether/etherpad-lite/wiki/Available-Plugins)
 * [Plugins (wishlist)](https://github.com/ether/etherpad-lite/wiki/Plugin-Wishlist)
 * [Stefan's nightly windows builds](http://www.stefans-entwicklerecke.de/downloads/)
