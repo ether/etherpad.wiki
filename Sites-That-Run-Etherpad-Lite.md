@@ -12,12 +12,12 @@
 * https://etherpad.wikimedia.org
 * https://etherpad.fr
 * https://pad.secure-pass.net/ (secure pad, SecurePass account needed, open free on www.secure-pass.net/open)
+* https://piratenpad.de
 
 ## Not SSL Enabled
 * http://notas.dados.gov.br
 * http://board.net (plugins installed: speech input (works with Chromium browser), offline, e-mail notification, linkify (link boards), checkboxes for tasklists, video and audio chat (meet on a board, enter name, click on icon. Demo and FAQ: http://board.net/p/community)
 * http://notes.occupy.net/
-* http://piratenpad.de
 * http://piratepad.be
 * http://beta.primarypad.com/
 * http://pad.openerp.com
