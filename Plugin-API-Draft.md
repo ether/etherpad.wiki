@@ -1,4 +1,4 @@
-**WARNING: This page is NO LONGER APPLICABLE, please check https://github.com/Pita/etherpad-lite/wiki/Plugin-API-Hooks for more helpful information....**
+**WARNING: This page is NO LONGER APPLICABLE, please check https://github.com/ether/etherpad-lite/wiki/Plugin-API-Hooks for more helpful information....**
 
 This is extremely early work - one might even say speculation - on a proposed plugin API. Please add, delete, +1, or -1.
 
