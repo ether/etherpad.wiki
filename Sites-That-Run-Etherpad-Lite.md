@@ -13,6 +13,7 @@
 * https://etherpad.fr
 * https://pad.secure-pass.net/ (secure pad, SecurePass account needed, open free on www.secure-pass.net/open)
 * https://piratenpad.de
+* https://hub.pogoapp.com/demo/etherpad - fork your own, or use demo here: https://etherpad-demo.pogoapp.io/
 
 ## Not SSL Enabled
 * http://notas.dados.gov.br
