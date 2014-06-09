@@ -593,3 +593,20 @@ case "$1" in
 esac
 rc_exit
 ```
+## Fedora 15 or later (systemd)
+
+Create codepad.service in /usr/lib/systemd/system
+
+```
+[Unit]
+Description=Run Etherpad-lite, the collaborative editor.
+After=syslog.target network.target
+
+[Service]
+Type=simple
+ExecStart=/home/etherpad-user/etherpad-lite/bin/run.sh 2>$1 < /dev/null &
+
+[Install]
+WantedBy=multi-user.target
+
+```
