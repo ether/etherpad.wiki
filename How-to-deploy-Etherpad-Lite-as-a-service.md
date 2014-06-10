@@ -1,3 +1,7 @@
+ATTTENTION! BROKEN TEXT. For some reason, the words etherpad, and service got wiped out from this text. Please use a previous revision.
+
+https://github.com/ether/etherpad-lite/wiki/How-to-deploy-Etherpad-Lite-as-a-service/37c828099f2ffd6911ce323a747da6511aebf654
+
 #How to deploy  Lite as a 
 
 ##Ubuntu 10.04, Debian 6 (sysvinit)
