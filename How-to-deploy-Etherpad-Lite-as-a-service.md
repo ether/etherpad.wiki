@@ -1,37 +1,37 @@
-#How to deploy Etherpad Lite as a service
+#How to deploy  Lite as a 
 
 ##Ubuntu 10.04, Debian 6 (sysvinit)
 
-1. Create a user called etherpad-lite
-2. Create a log folder for the service /var/log/etherpad-lite
-3. Ensure the etherpad-lite user have full access to the log and the git folder
+1. Create a user called -lite
+2. Create a log folder for the  /var/log/-lite
+3. Ensure the -lite user have full access to the log and the git folder
 4. Copy following script to /etc/init.d/ and configure the variables. You might want also configure the runSafe script in your git folder to ensure you get email notifications if there are problems with the applications
-5. Make sure the script is marked as executable: `chmod +x /etc/init.d/etherpad-lite`
-6. If etherpad-lite is not installed in /usr/share/etherpad-lite create a link with `ln -s /your-path-to/etherpad-lite /usr/share/etherpad-lite`
-7. Enable it with `update-rc.d etherpad-lite defaults`
-8. start with `service etherpad-lite start`
+5. Make sure the script is marked as executable: `chmod +x /etc/init.d/-lite`
+6. If -lite is not installed in /usr/share/-lite create a link with `ln -s /your-path-to/-lite /usr/share/-lite`
+7. Enable it with `update-rc.d -lite defaults`
+8. start with ` -lite start`
 
 ```sh
 #!/bin/sh
 
 ### BEGIN INIT INFO
-# Provides:          etherpad-lite
+# Provides:          -lite
 # Required-Start:    $local_fs $remote_fs $network $syslog
 # Required-Stop:     $local_fs $remote_fs $network $syslog
 # Default-Start:     2 3 4 5
 # Default-Stop:      0 1 6
-# Short-Description: starts etherpad lite
-# Description:       starts etherpad lite using start-stop-daemon
+# Short-Description: starts  lite
+# Description:       starts  lite using start-stop-daemon
 ### END INIT INFO
 
 PATH="/usr/local/sbin:/usr/local/bin:/sbin:/bin:/usr/sbin:/usr/bin:/opt/node/bin"
-LOGFILE="/var/log/etherpad-lite/etherpad-lite.log"
-EPLITE_DIR="/usr/share/etherpad-lite"
+LOGFILE="/var/log/-lite/-lite.log"
+EPLITE_DIR="/usr/share/-lite"
 EPLITE_BIN="bin/safeRun.sh"
-USER="etherpad-lite"
-GROUP="etherpad-lite"
-DESC="Etherpad Lite"
-NAME="etherpad-lite"
+USER="-lite"
+GROUP="-lite"
+DESC=" Lite"
+NAME="-lite"
 
 set -e
 
@@ -67,7 +67,7 @@ stop() {
 }
 
 status() {
-  status_of_proc -p /var/run/$NAME.pid "" "etherpad-lite" && exit 0 || exit $?
+  status_of_proc -p /var/run/$NAME.pid "" "-lite" && exit 0 || exit $?
 }
 
 case "$1" in
@@ -94,22 +94,22 @@ exit 0
 ```
 
 ##Ubuntu 10.04 (upstart)
-1. Create a user called etherpad-lite
-2. Create a log folder for the service /var/log/etherpad-lite
-3. Ensure the etherpad-lite user have full access to the log and the git folder
-4. Save the following script to /etc/init/etherpad-lite.conf
+1. Create a user called -lite
+2. Create a log folder for the  /var/log/-lite
+3. Ensure the -lite user have full access to the log and the git folder
+4. Save the following script to /etc/init/-lite.conf
 5.  Set EPHOME and EPUSER to the proper values
-6. Run sudo start etherpad-lite
+6. Run sudo start -lite
 
 ```
-description "etherpad-lite"
+description "-lite"
 
 start on started networking
 stop on runlevel [!2345]
 
-env EPHOME=/usr/local/etherpad-lite
-env EPLOGS=/var/log/etherpad-lite
-env EPUSER=etherpad-lite
+env EPHOME=/usr/local/-lite
+env EPLOGS=/var/log/-lite
+env EPUSER=-lite
 
 respawn
 
@@ -124,7 +124,7 @@ end script
 
 script
   cd $EPHOME/
-  exec su -s /bin/sh -c 'exec "$0" "$@"' $EPUSER -- node node_modules/ep_etherpad-lite/node/server.js \
+  exec su -s /bin/sh -c 'exec "$0" "$@"' $EPUSER -- node node_modules/ep_-lite/node/server.js \
                         >> $EPLOGS/access.log \
                         2>> $EPLOGS/error.log
 end script
@@ -132,11 +132,11 @@ end script
 
 ##Mac OS-X (launchd)
 
-1. Create a user and a group called etherpad
-2. Create a log folder for the service /var/log/etherpad-lite
-3. Ensure the etherpad user has full access to the log and the git folder
-4. Copy following property list file as org.etherpad.etherpad-lite.plist to /Library/LaunchDaemons/. You might want to edit the paths and also configure the runSafe script in your git folder to ensure you get email notifications if there are problems with the applications
-5. Load into launchd: `sudo launchctl load /Library/LaunchDaemons/org.etherpad.etherpad-lite.plist`
+1. Create a user and a group called 
+2. Create a log folder for the  /var/log/-lite
+3. Ensure the  user has full access to the log and the git folder
+4. Copy following property list file as org..-lite.plist to /Library/LaunchDaemons/. You might want to edit the paths and also configure the runSafe script in your git folder to ensure you get email notifications if there are problems with the applications
+5. Load into launchd: `sudo launchctl load /Library/LaunchDaemons/org..-lite.plist`
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
@@ -146,40 +146,40 @@ end script
 	<key>KeepAlive</key>
 	<true/>
 	<key>Label</key>
-	<string>org.etherpad.etherpad-lite</string>
+	<string>org..-lite</string>
 	<key>ProgramArguments</key>
 	<array>
-		<string>/usr/local/etherpad-lite/bin/safeRun.sh</string>
-		<string>/var/log/etherpad-lite/etherpad.log</string>
+		<string>/usr/local/-lite/bin/safeRun.sh</string>
+		<string>/var/log/-lite/.log</string>
 	</array>
 	<key>RunAtLoad</key>
 	<true/>
 	<key>StandardOutPath</key>
-	<string>/var/log/etherpad-lite/etherpad.log</string>
+	<string>/var/log/-lite/.log</string>
 	<key>StandardErrorPath</key>
-	<string>/var/log/etherpad-lite/etherpad-error.log</string>
+	<string>/var/log/-lite/-error.log</string>
 	<key>UserName</key>
-	<string>etherpad</string>
+	<string></string>
 	<key>GroupName</key>
-	<string>etherpad</string>
+	<string></string>
 </dict>
 </plist>
 ```
 
 ##Windows (nssm)
 
-1. Download and extract [nssm](https://iain.cx/src/nssm/), the non-sucking service manager. This application allows you to host an executable as a Windows service.  Put the nssm binary into a folder that is set in your PATH IE \windows\system32
-2. Install the service: `nssm.exe install etherpad C:\etherpad-location\start.bat`. Nssm creates the service under the Local System account, so you might want to consider changing this afterwards.  You will need to be running command prompt as the administrator to do this.
-3. Launch it: Run `net start etherpad`.
+1. Download and extract [nssm](https://iain.cx/src/nssm/), the non-sucking  manager. This application allows you to host an executable as a Windows .  Put the nssm binary into a folder that is set in your PATH IE \windows\system32
+2. Install the : `nssm.exe install  C:\-location\start.bat`. Nssm creates the  under the Local System account, so you might want to consider changing this afterwards.  You will need to be running command prompt as the administrator to do this.
+3. Launch it: Run `net start `.
 
 ## CentOS 6 (SysV Init)
 
-1. Create a user called etherpad-lite
-2. Install etherpad-lite under /srv/etherpad-lite (or where ever you want)
-3. Ensure the etherpad-lite user have full access to the git folder
+1. Create a user called -lite
+2. Install -lite under /srv/-lite (or where ever you want)
+3. Ensure the -lite user have full access to the git folder
 4. Copy following script to /etc/init.d/ and configure the variables. 
-5. Make sure the script is marked as executable: `chmod +x /etc/init.d/etherpad-lite`
-6. Enable it with `chkconfig etherpad-lite on`
+5. Make sure the script is marked as executable: `chmod +x /etc/init.d/-lite`
+6. Enable it with `chkconfig -lite on`
 7. After a update the script "bin/run.sh" must be run once manual as root.
 
 ```
@@ -193,12 +193,12 @@ end script
 # Default-Stop: 0 1 6# Description: Start the program
 ### END INIT INFO
 
-START_CMD="/home/etherpad-lite-dev/bin/run.sh > /var/log/etherpad.log 2>&1 &"
-NAME="etherpad"
-PGREP_STRING="/home/etherpad-lite-dev/bin/run.sh"
-PGREP_NODE_STRING="node /home/etherpad-lite-dev/node_modules/ep_etherpad-lite/node/server.js"
-PID_FILE="/var/run/etherpad/etherpad-dev.pid"
-USER="etherpad-lite"
+START_CMD="/home/-lite-dev/bin/run.sh > /var/log/.log 2>&1 &"
+NAME=""
+PGREP_STRING="/home/-lite-dev/bin/run.sh"
+PGREP_NODE_STRING="node /home/-lite-dev/node_modules/ep_-lite/node/server.js"
+PID_FILE="/var/run//-dev.pid"
+USER="-lite"
 
 ### No further muckin' about needed!
 
@@ -349,12 +349,12 @@ exit 0
 Ok, this script can be made better, but it's a cleaner way than the old way that was mentioned in the wiki.
 Feel free to provide better suggestions / improve this script.
 
-1. Create a user for etherpad and set up a "homefolder" from git.
-2. Paste the script below in to /etc/rc.d/etherpad-lite
+1. Create a user for  and set up a "homefolder" from git.
+2. Paste the script below in to /etc/rc.d/-lite
 3. Edit the variables HOME and USER in the script to match your configuration.
 4. chmod +x /etc/rc.d/ethterpad-lite 
-5. That's it! You should have a basic functioning script to start and stop Etherpad-Lite with. The commands are rc.d start etherpad-lite, rc.d stop etherpad-lite, and rc.d restart etherpad-lite.
-6. If you want Etherpad-Lite to start automatically at boot, place the string etherpad-lite in the DAEMONS section in /etc/rc.conf, like this: DAEMONS=(syslog-ng network netfs ntpd sshd crond httpd mysqld nginx etherpad-lite)
+5. That's it! You should have a basic functioning script to start and stop -Lite with. The commands are rc.d start -lite, rc.d stop -lite, and rc.d restart -lite.
+6. If you want -Lite to start automatically at boot, place the string -lite in the DAEMONS section in /etc/rc.conf, like this: DAEMONS=(syslog-ng network netfs ntpd sshd crond httpd mysqld nginx -lite)
 
 ```
 #!/bin/sh
@@ -362,14 +362,14 @@ Feel free to provide better suggestions / improve this script.
 . /etc/rc.conf
 . /etc/rc.d/functions
 
-USER="etherpad-lite"
-HOMEDIR="/opt/etherpad-lite"
-PID=/run/etherpad-lite.pid
-LOG=/var/log/etherpad-lite.log
+USER="-lite"
+HOMEDIR="/opt/-lite"
+PID=/run/-lite.pid
+LOG=/var/log/-lite.log
 
 case "$1" in
         'start')
-                # Start Etherpad.
+                # Start .
                 cd $HOMEDIR
                 exec nohup sudo -u $USER bin/run.sh > $LOG 2>$1 < /dev/null &
 
@@ -380,7 +380,7 @@ case "$1" in
                 ps ax | grep [s]erver.js | awk '{print $1}' > $PID
                 ;;
         'stop')
-                # Terminate Etherpad-Lite.
+                # Terminate -Lite.
                 kill `cat $PID`
                 rm -f $PID
 
@@ -396,7 +396,7 @@ case "$1" in
 
 ## Gentoo
 
-1. Create a user 'etherpad-lite'
+1. Create a user '-lite'
 2. Copy this initscript into directory /etc/init.d
 ```
 #!/sbin/runscript
@@ -421,44 +421,44 @@ stop() {
         eend $?
 }
 ```
-3. **chmod 0755 /etc/init.d/etherpad-lite**
+3. **chmod 0755 /etc/init.d/-lite**
 
 4. Copy this File into Directory /etc/conf.d/ (Change as necessary)
 ```
-ETHERPATH="/local/etherpad-lite/"
-ARGS="node_modules/ep_etherpad-lite/node/server.js"
+ETHERPATH="/local/-lite/"
+ARGS="node_modules/ep_-lite/node/server.js"
 ETHERLOG="${ETHERPATH}/log/error.log"
-USER="etherpad-lite"
-PIDFILE="/var/run/etherpad-lite.pid"
+USER="-lite"
+PIDFILE="/var/run/-lite.pid"
 NODE="/usr/bin/node"
 ```
 
-5. **rc-update add etherpad-lite default**
-6. **rc-service etherpad-lite start**
+5. **rc-update add -lite default**
+6. **rc- -lite start**
 
 ## Slackware Linux/Porteus Linux/Byzantium Linux/You like to do things manually.
 
-1. Create a user 'etherpad-lite'
-2. Copy this initscript into the directory /etc/rc.d: https://github.com/Byzantium/Byzantium/blob/master/porteus/etherpad-lite/rc.etherpad-lite
-3. Edit the script, change the username the 'pad instance will run as.  Also change the value of the $HOMEDIR variable to be wherever Etherpad-Lite was installed to.
-4. **chmod 0755 /etc/rc.d/rc.etherpad-lite**
-5. Add the command **/etc/rc.d/rc.etherpad-lite start** to the /etc/rc.d/rc.local script if you prefer.
+1. Create a user '-lite'
+2. Copy this initscript into the directory /etc/rc.d: https://github.com/Byzantium/Byzantium/blob/master/porteus/-lite/rc.-lite
+3. Edit the script, change the username the 'pad instance will run as.  Also change the value of the $HOMEDIR variable to be wherever -Lite was installed to.
+4. **chmod 0755 /etc/rc.d/rc.-lite**
+5. Add the command **/etc/rc.d/rc.-lite start** to the /etc/rc.d/rc.local script if you prefer.
 
 ## openSUSE and/or SLES (sysvinit)
 
-1. Create a user and a group called etherpad-lite (using the `yast2 users` module as example) with `/srv/etherpad-lite` as home directory
-2. Install etherpad-lite under /srv/etherpad-lite (or where ever you want - if etherpad-lite is not installed in /srv/etherpad-lite either create a link with `ln -s /your-path-to/etherpad-lite /srv/etherpad-lite` or adapt the path in the init script)
-3. Ensure the etherpad-lite user has full access to the git folder (`/srv/etherpad-lite`) and logfile (`/var/log/etherpad-lite`)
+1. Create a user and a group called -lite (using the `yast2 users` module as example) with `/srv/-lite` as home directory
+2. Install -lite under /srv/-lite (or where ever you want - if -lite is not installed in /srv/-lite either create a link with `ln -s /your-path-to/-lite /srv/-lite` or adapt the path in the init script)
+3. Ensure the -lite user has full access to the git folder (`/srv/-lite`) and logfile (`/var/log/-lite`)
 4. Copy the following script to /etc/init.d/ and configure the variables. You might want also configure the runSafe script in your git folder to ensure you get email notifications if there are problems with the applications
-5. Make sure the script is marked as executable: `chmod +x /etc/init.d/etherpad-lite`
-6. Create a rc-Symlink if you like: `ln -s /etc/init.d/etherpad-lite /usr/sbin/rcetherpad-lite`
-7. Enable it with `chkconfig etherpad-lite on`
-8. start with `/etc/init.d/etherpad-lite start` or `rcetherpad-lite start`
+5. Make sure the script is marked as executable: `chmod +x /etc/init.d/-lite`
+6. Create a rc-Symlink if you like: `ln -s /etc/init.d/-lite /usr/sbin/rc-lite`
+7. Enable it with `chkconfig -lite on`
+8. start with `/etc/init.d/-lite start` or `rc-lite start`
 
 ```
 #!/bin/bash
 #
-#     Template LSB system startup script for example service etherpad-lite
+#     Template LSB system startup script for example  -lite
 #     Copyright (C) 1995--2005  Kurt Garloff, SUSE / Novell Inc.
 #          
 #     This library is free software; you can redistribute it and/or modify it
@@ -476,8 +476,8 @@ NODE="/usr/bin/node"
 #     Foundation, Inc., 59 Temple Place, Suite 330, Boston, MA 02111-1307,
 #     USA.
 #
-# /etc/init.d/etherpad
-# LSB compatible service control script; see http://www.linuxbase.org/spec/
+# /etc/init.d/
+# LSB compatible  control script; see http://www.linuxbase.org/spec/
 # Please send feedback to http://www.suse.de/feedback/
 # 
 # Note: This template uses functions rc_XXX defined in /etc/rc.status on
@@ -488,28 +488,28 @@ NODE="/usr/bin/node"
 # to use this template.
 #
 # chkconfig: 345 99 00
-# description: Start etherpad lite
+# description: Start  lite
 # 
 ### BEGIN INIT INFO
-# Provides:          etherpad
+# Provides:          
 # Required-Start:    $syslog $remote_fs $time
 # Should-Start:      $time smtp
 # Required-Stop:     $syslog $remote_fs
 # Should-Stop:       smtp
 # Default-Start:     3 4 5
 # Default-Stop:      0 1 2 6
-# Short-Description: Starts etherpad lite
-# Description:       Start etherpad lite using startproc
+# Short-Description: Starts  lite
+# Description:       Start  lite using startproc
 ### END INIT INFO
 
 PATH="/usr/local/sbin:/usr/local/bin:/sbin:/bin:/usr/sbin:/usr/bin:/opt/node/bin"
-LOGFILE="/var/log/etherpad-lite/etherpad-lite.log"
-EPLITE_DIR="/srv/etherpad-lite"
+LOGFILE="/var/log/-lite/-lite.log"
+EPLITE_DIR="/srv/-lite"
 EPLITE_BIN="bin/safeRun.sh"
-USER="etherpad-lite"
-GROUP="etherpad-lite"
-DESC="Etherpad Lite"
-NAME="etherpad-lite"
+USER="-lite"
+GROUP="-lite"
+DESC=" Lite"
+NAME="-lite"
 
 test -x "$EPLITE_DIR/$EPLITE_BIN" || { echo "$EPLITE_DIR/$EPLITE_BIN not installed";
         if [ "$1" = "stop" ]; then exit 0;
@@ -521,7 +521,7 @@ chown -R $USER:$GROUP $(dirname "$LOGFILE")
 # Shell functions sourced from /etc/rc.status
 . /etc/rc.status
 
-# Reset status of this service
+# Reset status of this 
 rc_reset
 
 case "$1" in
@@ -542,7 +542,7 @@ case "$1" in
         rc_status -v
         ;;
     try-restart|condrestart)
-        ## Do a restart only if the service was active before.
+        ## Do a restart only if the  was active before.
         ## Note: try-restart is now part of LSB (as of 1.9).
         ## RH has a similar command named condrestart.
         if test "$1" = "condrestart"; then
@@ -558,7 +558,7 @@ case "$1" in
         rc_status
         ;;
     restart)
-        ## Stop the service and regardless of whether it was
+        ## Stop the  and regardless of whether it was
         ## running or not, start it again.
         $0 stop
         $0 start
@@ -577,7 +577,7 @@ case "$1" in
         rc_status -v
         ;;
     status)
-        echo -n "Checking for service $DESC "
+        echo -n "Checking for  $DESC "
         ## Check status with checkproc(8), if process is running
         ## checkproc will return with exit status 0.
         # NOTE: checkproc returns LSB compliant status values.
@@ -595,16 +595,16 @@ rc_exit
 ```
 ## Fedora 15 or later (systemd)
 
-Create codepad.service in /usr/lib/systemd/system
+Create codepad. in /usr/lib/systemd/system
 
 ```
 [Unit]
-Description=Run Etherpad-lite, the collaborative editor.
+Description=Run -lite, the collaborative editor.
 After=syslog.target network.target
 
-[Service]
+[]
 Type=simple
-ExecStart=/home/etherpad-user/etherpad-lite/bin/run.sh 2>$1 < /dev/null &
+ExecStart=/home/-user/-lite/bin/run.sh
 
 [Install]
 WantedBy=multi-user.target
