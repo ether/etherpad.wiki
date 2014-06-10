@@ -1,5 +1,6 @@
 ## SSL Enabled
 * https://beta.etherpad.org (pads are destroyed after 30 days, used as a testing environment for new features and plugins
+* https://notebook.re
 * https://piratepad.ca
 * https://pad.riseup.net/ (Tor exit enclave and hidden service, pads removed after 30 days of inactivity)
 * https://factor.cc/pad/
