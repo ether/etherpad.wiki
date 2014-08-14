@@ -18,6 +18,7 @@
 * https://hub.pogoapp.com/demo/etherpad - fork your own, or use demo here: https://etherpad-demo.pogoapp.io/
 * https://mrkc.me/pad/
 * https://bitpad.co.nz/ (Tor hidden service, pads removed after 30 days of inactivity)
+* https://etherpad.mozilla.org/
 
 ## Not SSL Enabled
 * http://notas.dados.gov.br
