@@ -26,7 +26,7 @@
 
 * [Installing Etherpad Lite](https://github.com/ether/etherpad-lite/blob/master/README.md)
 * [Deploying Etherpad as a service](https://github.com/ether/etherpad-lite/wiki/How-to-deploy-Etherpad-Lite-as-a-service)
-* [Deploying Etherpad to CloudFoundry.com](https://github.com/ether/etherpad-lite/wiki/How-to-deploy-Etherpad-Lite-on-Cloudfoundry.com)
+* [Deploying Etherpad to CloudFoundry.com](https://github.com/ether/etherpad-lite/wiki/How-to-deploy-Etherpad-Lite-on-Cloudfoundry)
 * [Putting Etherpad behind a reverse Proxy (HTTPS/SSL)](https://github.com/ether/etherpad-lite/wiki/How-to-put-Etherpad-Lite-behind-a-reverse-Proxy)
 * [How to setup Etherpad on Ubuntu 12.04 using Ansible](https://github.com/ether/etherpad-lite/wiki/How-to-setup-Etherpad-on-Ubuntu-12.04-using-Ansible)
 
