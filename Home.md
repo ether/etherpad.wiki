@@ -11,7 +11,7 @@
 * [Plugin framework (API hooks)](http://etherpad.org/doc/v1.4.1/#index_hooks)
 * [Plugins (available)](https://github.com/ether/etherpad-lite/wiki/Available-Plugins)
 * [Plugins (wishlist)](https://github.com/ether/etherpad-lite/wiki/Plugin-Wishlist)
-* [Stefan's nightly windows builds](http://www.stefans-entwicklerecke.de/downloads/)
+* [Stefan's nightly builds (Windows + .deb)](http://www.stefans-entwicklerecke.de/downloads/)
 
 ### For Developers
 * [Release Procedure](https://github.com/ether/etherpad-lite/wiki/Release-procedure)
