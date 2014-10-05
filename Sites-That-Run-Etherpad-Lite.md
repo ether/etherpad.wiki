@@ -19,6 +19,7 @@
 * https://mrkc.me/pad/
 * https://bitpad.co.nz/ (Tor hidden service, pads removed after 30 days of inactivity)
 * https://etherpad.mozilla.org/
+* https://text.allmende.io/
 
 ## Not SSL Enabled
 * http://notas.dados.gov.br
