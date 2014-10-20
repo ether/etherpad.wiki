@@ -23,7 +23,7 @@ If you want to have your key signed by an approved Certificate Authority (CA), i
 Some intermediate files will be generated but not explained here, too keep it concise. Read the page in "References" if you are curious what they are for.
 
 
-* uncomment the SSL section in the settings.json.template of your EPL installation
+* uncomment the SSL section in the settings.json of your EPL installation
 * generate a file epl-server.key which does not require a password
 ```
 # Generate the server key
