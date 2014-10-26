@@ -16,8 +16,6 @@
 * https://pad.secure-pass.net/ (secure pad, SecurePass account needed, open free on www.secure-pass.net/open)
 * https://piratenpad.de
 * https://hub.pogoapp.com/demo/etherpad - fork your own, or use demo here: https://etherpad-demo.pogoapp.io/
-* https://mrkc.me/pad/
-* https://bitpad.co.nz/ (Tor hidden service, pads removed after 30 days of inactivity)
 * https://etherpad.mozilla.org/
 * https://text.allmende.io/
 
@@ -38,3 +36,7 @@
 * http://bx3vpejrfhvgys67.onion (Tor hidden service)
 * http://www.multipluma.com/ (engineering pads on spanish)
 * http://pad.hdc.pw/ (Email-Notification,SSL coming next, running in Austria) 
+
+## Inactive (404 etc)
+* https://mrkc.me/pad/
+* https://bitpad.co.nz/ (Tor hidden service, pads removed after 30 days of inactivity)
