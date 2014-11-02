@@ -179,6 +179,9 @@ Do the same for the plugins that have a test file in their %your_plugin%/static/
 That way, the time you do the tests on your front-end test, you will only have your that runs.<br>
 Once your test is good, don't forget to put back all the files.
 
+## Using the correct paths
+Never use ``../`` in your require paths, this will break your plugins functionality in windows..  Instead you should use ``require('ep_etherpad-lite/node/utils/Settings');`` as an example..
+
 ## Publishing your plugin
 To publish your plugin so it is available in /admin/plugins type:
 ```
@@ -191,7 +194,7 @@ So you want to provide an API key or something?  You have two ways to pass setti
 
 Option a) Render the setting inline with the eejs block
 ```
-settings = require('../../src/node/utils/Settings');
+var settings = require('ep_etherpad-lite/node/utils/Settings');
 var pluginSettings = settings.ep_MY_PLUGIN_NAME;
 var checkFrequency = pluginSettings.settingOne || 60000;
 var staleTime = pluginSettings.settingTwo || 300000;
@@ -207,7 +210,7 @@ Option b) Pass the setting as a clientVar -- This is often cleaner.
 
 ```
 // On the server
-settings = require('../../src/node/utils/Settings');
+var settings = require('ep_etherpad-lite/node/utils/Settings');
 exports.clientVars = function(hook, context, callback)
 {
   // return the setting to the clientVars, sending the value
