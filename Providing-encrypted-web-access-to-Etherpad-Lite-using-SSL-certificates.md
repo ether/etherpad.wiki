@@ -35,7 +35,7 @@ openssl x509 -req -days 9000 -in epl-server.csr -signkey epl-server.key -out epl
 
 # Let's make a version of the server key which does not require a password when the server starts
 openssl rsa -in epl-server.key -out epl-server.key.insecure
-mv epl-server.key server.key.secure
+mv epl-server.key epl-server.key.secure
 mv epl-server.key.insecure epl-server.key
 ```
 * Generate a second key as your own "Certificate Authority" (CA) with which you can self-sign the epl-server.key 
