@@ -1,6 +1,6 @@
 The following is a list of known plugins available for etherpad-lite. See also the [[Available-Plugins]] page to see how to install the plugins.
 
-We keep a record of all of these plugins in a [JSON blob](http://etherpad.org/plugins.json) which is periodically updated and is used in the plugin UI.  Don't forget you can also see the available Etherpad plugins by visiting /admin/plugins on your Etherpad instance.
+We keep a record of all of these plugins in a [JSON blob](http://etherpad.org/plugins.json) which is periodically updated and is used in the plugin UI.  Don't forget you can also see the available Etherpad plugins by visiting ``/admin/plugins`` on your Etherpad instance.
 
 * __[ep_aa_file_menu_toolbar](https://www.npmjs.org/package/ep_aa_file_menu_toolbar)__ File / Menu style toolbar
 * __[ep_add_buttons](https://www.npmjs.org/package/ep_add_buttons)__ Add two buttons to Etherpad and make them do something, oh and save the pads content to a file on the server..
