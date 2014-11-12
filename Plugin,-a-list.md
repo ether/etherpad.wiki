@@ -10,7 +10,7 @@ The following is a list of known plugins available for etherpad-lite. See also t
 * __[ep_authorship_export](https://www.npmjs.org/package/ep_authorship_export)__ Export the authors
 * __[ep_autoscrolldown](https://www.npmjs.org/package/ep_autoscrolldown)__ Add a checkbox to auto-scroll down the pad when content is modified in Etherpad-Lite.This module is part of an academic project for courses accessibility from Paris 8 University.
 * __[ep_bidi](https://www.npmjs.org/package/ep_bidi)__ Adds support of bi-directional text to etherpad lite letting the user choose between rtl and ltr.
-* __[ep_br_to_p](https://www.npmjs.org/package/ep_br_to_p)__ Convert Etherpad’s output to use <p> tags instead of only <br/>
+* __[ep_br_to_p](https://www.npmjs.org/package/ep_br_to_p)__ Convert Etherpad’s output to use &lt;p&gt; tags instead of only &lt;br/&gt;
 * __[ep_button_link](https://www.npmjs.org/package/ep_button_link)__ Adds a button to the toolbar that links out to a new window
 * __[ep_chat_always_on_screen_and_tokbox_link](https://www.npmjs.org/package/ep_chat_always_on_screen_and_tokbox_link)__ Chat on screen and link to tokbox based on URL param
 * __[ep_clear_authorship_no_prompt](https://www.npmjs.org/package/ep_clear_authorship_no_prompt)__ Supresses the clear authorship prompt
