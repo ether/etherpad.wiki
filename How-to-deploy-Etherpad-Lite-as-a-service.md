@@ -250,7 +250,7 @@ start_script() {
   [ -d /var/run/$NAME ] || (mkdir /var/run/$NAME )
 
    # make go now
-    start_daemon /bin/su $USER -c $START_CMD
+    start_daemon /bin/su - $USER -c $START_CMD
 
   # Sleep for a while to see if anything cries
   sleep 5
