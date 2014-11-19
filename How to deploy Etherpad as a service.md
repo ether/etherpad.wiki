@@ -1,5 +1,3 @@
-#How to deploy Etherpad Lite as a service
-
 ##Ubuntu 10.04, Debian 6 (sysvinit)
 
 1. Create a user called etherpad-lite
