@@ -17,7 +17,9 @@ We keep a record of all of these plugins in a [JSON blob](http://etherpad.org/pl
 * __[ep_chat_always_on_screen_and_tokbox_link](https://www.npmjs.org/package/ep_chat_always_on_screen_and_tokbox_link)__ Chat on screen and link to tokbox based on URL param
 * __[ep_clear_authorship_no_prompt](https://www.npmjs.org/package/ep_clear_authorship_no_prompt)__ Supresses the clear authorship prompt
 * __[ep_clear_formatting](https://www.npmjs.org/package/ep_clear_formatting)__ Clear formatting on a selection, this plugin requires the file menu
-* __[ep_cloudfoundry](https://www.npmjs.org/package/ep_cloudfoundry)__ Etherpad lite plugin for cloudfoundry support                1
+* __[ep_cloudfoundry](https://www.npmjs.org/package/ep_cloudfoundry)__ Ether
+pad lite plugin for cloudfoundry support                1
+* __[ep_comments_page](https://www.npmjs.org/package/ep_comments_page) Comments on the right side of the page.
 * __[ep_codepad](https://www.npmjs.org/package/ep_codepad)__ Turn etherpad-lite into a realtime collaborative development environment
 * __[ep_collabticker](https://www.npmjs.org/package/ep_collabticker)__ convert "### " (or any other string) to "HH:MM Uhr" and export to wordpress
 * __[ep_colors](https://www.npmjs.org/package/ep_colors)__ add colors to the etherpad
