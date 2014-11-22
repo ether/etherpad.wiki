@@ -40,6 +40,7 @@
 * [Enable import/export functionality with AbiWord (Ubuntu, OpenSuse or SLES)](https://github.com/ether/etherpad-lite/wiki/How-to-enable-importing-and-exporting-different-file-formats-with-AbiWord)
 * [Getting a list of all pads](https://github.com/ether/etherpad-lite/wiki/How-to-list-all-pads)
 * [Providing encrypted web access to Etherpad using SSL certificates](https://github.com/ether/etherpad-lite/wiki/Providing-encrypted-web-access-to-Etherpad-Lite-using-SSL-certificates)
+* [Optimizing Etherpad performance including faster page loads](https://github.com/ether/etherpad-lite/wiki/Optimizing-Etherpad)
 
 ### Integrating Etherpad in your web app
 
