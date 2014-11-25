@@ -53,11 +53,11 @@ Migrate pads from DirtyDB(used in Etherpad by default) to MySQL.  Set your MySQL
 Extracts all data of a pad, removes and inserts it again.  The idea is to repair a pad if it has gone "faulty".  Example..
 ``node bin/repairPad.js test``
 
-You can also pass the settings file as ``--settings thatSettingsFile.json``
-
 # run.sh
 Manually starts Etherpad on Linux/Unix.  Example..
 ``bin/run.sh``
+
+You can also pass the settings file as ``--settings thatSettingsFile.json`` for example ``bin/run.sh --settings thatSettingsFile.json`` -- Note that the settings file location is RELATIVE however this may change as is in discussion on https://github.com/ether/etherpad-lite/issues/1698
 
 # safeRun.sh
 This is a script often used by init scripts and other startup scripts.  You can use it to email you when Etherpad fails.  It keeps Etherpad running and helps with log handling.  You would usually run this script when you want to start in production but you would usually specify this script with a startup script.  Example
