@@ -2,7 +2,7 @@ The bin folder contains a bunch of tools scripts to make Etherpad work for you.
 
 # buildDebian.sh
 Builds a dpkg debian .deb file from the source (must be run on a debby based distro).. Example..
-```bin/buildDebian.sh```
+``` bin/buildDebian.sh ```
 
 # buildForWindows.sh
 Builds a Windows .zip file of Etherpad.  Example..
