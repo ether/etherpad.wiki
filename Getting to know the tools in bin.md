@@ -53,6 +53,8 @@ Migrate pads from DirtyDB(used in Etherpad by default) to MySQL.  Set your MySQL
 Extracts all data of a pad, removes and inserts it again.  The idea is to repair a pad if it has gone "faulty".  Example..
 ``node bin/repairPad.js test``
 
+You can also pass the settings file as ``--settings thatSettingsFile.json``
+
 # run.sh
 Manually starts Etherpad on Linux/Unix.  Example..
 ``bin/run.sh``
