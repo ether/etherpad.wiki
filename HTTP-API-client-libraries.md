@@ -14,7 +14,7 @@ API Version support 1.x
 
 [Source](https://github.com/tomassedovic/etherpad-lite-client-js)
 
-[npm package](http://search.npmjs.org/#/etherpad-lite-client)
+[npm package](https://www.npmjs.org/package/etherpad-lite-client)
 
 Version support 1.0 - 1.1.1
 
