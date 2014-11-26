@@ -1,5 +1,9 @@
 The bin folder contains a bunch of tools scripts to make Etherpad work for you.
 
+# backendTests.sh
+Performs tests against Etherpads API, this needs extending to cover more backend tests..  Example..
+``bin/backendTests.sh``
+
 # buildDebian.sh
 Builds a dpkg debian .deb file from the source (must be run on a debby based distro).. Example..
 ``bin/buildDebian.sh``
