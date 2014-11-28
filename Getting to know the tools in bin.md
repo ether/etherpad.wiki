@@ -66,3 +66,6 @@ You can also pass the settings file as ``--settings thatSettingsFile.json`` for 
 # safeRun.sh
 This is a script often used by init scripts and other startup scripts.  You can use it to email you when Etherpad fails.  It keeps Etherpad running and helps with log handling.  You would usually run this script when you want to start in production but you would usually specify this script with a startup script.  Example
 ``bin/safeRun.sh /var/log/etherpad.log``
+
+# updatePlugins.sh
+This script can be used to update all your pluigins on your Etherpad instance. Example ``bin/updatePlugins.sh``
