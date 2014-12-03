@@ -4,7 +4,7 @@ edited on the 4th of November to recover missing information fro Google Cache.
 
 SSL Enabled
 
-·         https://beta.etherpad.org (pads are destroyed after 30 days, used as a testing environment for new features and plugins
+·         http://beta.etherpad.org (pads are destroyed after 30 days, used as a testing environment for new features and plugins
 
 ·         https://notebook.re
 
