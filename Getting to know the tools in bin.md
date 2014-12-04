@@ -53,6 +53,9 @@ I'm not sure this is used any more.
 Migrate pads from DirtyDB(used in Etherpad by default) to MySQL.  Set your MySQL user/pass etc in settings.json Example..
 ``node bin/migrateDirtyDBtoMySQL.js``
 
+# rebuildPad.js
+Clones one pad to a new location up to a given revision.  Useful for recovering a borked pad to a known good revision without changing the original.  Example.. ``node bin/rebuildPad.js old_pad_id 12345 new_pad_id`` 
+
 # repairPad.js
 Extracts all data of a pad, removes and inserts it again.  The idea is to repair a pad if it has gone "faulty".  Example..
 ``node bin/repairPad.js test``
