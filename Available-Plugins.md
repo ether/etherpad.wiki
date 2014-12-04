@@ -1,4 +1,4 @@
-Admins are able to view available plugins at `<etherpad-lite-instance>/admin/plugins`, which also allows you to install or uninstall plugins. We might (should) add some publicly available list of published plugins...
+Admins are able to view available plugins at `<etherpad-instance>/admin/plugins`, which also allows you to install or uninstall plugins. We might (should) add some publicly available list of published plugins...
 
 ## Installing Plugins with Admin Interface
 
@@ -8,17 +8,15 @@ Admins are able to view available plugins at `<etherpad-lite-instance>/admin/plu
 
 [Video (YouTube)](https://www.youtube.com/watch?v=l98muZoK-2c)
 
-Note if you are running on a VM with limited RAM you maybe unable to use the admin interface to list plugins, the is [a likely obsolete list](Plugin,-a-list) available and you can install them manually as shown below.
-
-## manually Installing plugins
+## Manually Installing plugins
 
     cd etherpad-lite
     npm install ep_<plugin name>
 
-Then restart `etherpad-lite`: it will detect the new plugin and use it.
+Then restart Etherpad: it will detect the new plugin and use it.
 
-## manually Uninstalling plugins
+## Manually Uninstalling plugins
 
     npm uninstall ep_<plugin name>
 
-And restart etherpad lite.
+And restart Etherpad
