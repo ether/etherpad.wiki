@@ -244,10 +244,10 @@ Example setting block
   }
 }
 ```
-The only gotcha here is that admins need to be aware that JSON requires a , between objects so need to prefix "ep_MY_PLUGIN_NAME" with a "," resulting in ",ep_MY_PLUGIN_NAME".  We need a perma solution for this that makes it easier for plugins to manage settings and apply settings..
+The only gotcha here is that admins need to be aware that JSON requires a , between objects so need to prefix "ep_MY_PLUGIN_NAME" with a "," resulting in ",ep_MY_PLUGIN_NAME".  We need a perma solution for this that makes it easier for plugins to manage settings and apply settings.
 
 # My plugin hasn't showed up in Etherpad and I published with an ep_ prefix.
 
-Due to an NPM bug we have to maintain the Etherpad plugin list..  You can see when it was list updated at this location: https://github.com/ether/ether.github.com/commits/master/plugins.json
+Due to an NPM bug we have to maintain the Etherpad plugin list..  You can see when it was last updated at this location: https://github.com/ether/ether.github.com/commits/master/plugins.json
 
-If your plugin is not there bump John - contact@etherpad.org and he will update the plugin list.  We do need intend to have a way to automate this ASAP.
+If your plugin is not there bump John - contact@etherpad.org and he will update the plugin list. We do/need intend to have a way to automate this ASAP.
