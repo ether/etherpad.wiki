@@ -64,7 +64,7 @@ Extracts all data of a pad, removes and inserts it again.  The idea is to repair
 Manually starts Etherpad on Linux/Unix.  Example..
 ``bin/run.sh``
 
-You can also pass the settings file as ``--settings thatSettingsFile.json`` for example ``bin/run.sh --settings thatSettingsFile.json`` or ``bin/run.sh --settings /home/etherpad/thatSettingsFile.json
+You can also pass the settings file as ``--settings thatSettingsFile.json`` for example ``bin/run.sh --settings thatSettingsFile.json`` or ``bin/run.sh --settings /home/etherpad/thatSettingsFile.json``
 
 # safeRun.sh
 This is a script often used by init scripts and other startup scripts.  You can use it to email you when Etherpad fails.  It keeps Etherpad running and helps with log handling.  You would usually run this script when you want to start in production but you would usually specify this script with a startup script.  Example
