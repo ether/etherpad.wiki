@@ -72,3 +72,8 @@ This is a script often used by init scripts and other startup scripts.  You can 
 
 # updatePlugins.sh
 This script can be used to update all your pluigins on your Etherpad instance. Example ``bin/updatePlugins.sh``
+
+# dirty-db-cleaner.py
+Prunes outdated entries from `dirty.db`, potentially saving large amounts of disk space. Note that it is best
+to run this script with etherpad switched off, and keep in mind that it does not automatically overwrite the existing `dirty.db` file, but creates a new file named `dirty.db.new`. You must rename/move things around for the changes to take effect. Example 
+``bin/dirty-db-cleaner.py /path/to/dirty.db``
