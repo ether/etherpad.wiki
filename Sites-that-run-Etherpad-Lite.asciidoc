@@ -2,9 +2,10 @@ Sites That Run Etherpad Lite
 
 edited on the 4th of November to recover missing information fro Google Cache.
 
-SSL Enabled
-
+Development environments (used for testing new versions / plugins etc)
 ·         http://beta.etherpad.org (pads are destroyed after 30 days, used as a testing environment for new features and plugins
+
+SSL Enabled
 
 ·         https://notebook.re
 
