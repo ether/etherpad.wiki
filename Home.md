@@ -52,6 +52,7 @@
 
 ### for Developers
 
+* [Introduction to the source](https://github.com/ether/etherpad-lite/wiki/Introduction-to-the-source)
 * [Creating a plugin](https://github.com/ether/etherpad-lite/wiki/Creating-a-plugin)
 * [Building a local Etherpad development VM with Vagrant](https://github.com/rhelmer/etherpad-vagrant#readme)
 * [Manipulating the database](https://github.com/ether/etherpad-lite/wiki/Manipulating-the-database)
