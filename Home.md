@@ -14,6 +14,7 @@
 * [Stefan's nightly builds (Windows + .deb)](http://www.stefans-entwicklerecke.de/downloads/)
 
 ### For Developers
+* [Introduction to the source](https://github.com/ether/etherpad-lite/wiki/Introduction-to-the-source)
 * [Release Procedure](https://github.com/ether/etherpad-lite/wiki/Release-procedure)
 * [Etherpad Developer guidelines](https://github.com/ether/etherpad-lite/blob/master/CONTRIBUTING.md)
 * [Project to-do list](https://github.com/ether/etherpad-lite/wiki/TODO)
@@ -52,7 +53,6 @@
 
 ### for Developers
 
-* [Introduction to the source](https://github.com/ether/etherpad-lite/wiki/Introduction-to-the-source)
 * [Creating a plugin](https://github.com/ether/etherpad-lite/wiki/Creating-a-plugin)
 * [Building a local Etherpad development VM with Vagrant](https://github.com/rhelmer/etherpad-vagrant#readme)
 * [Manipulating the database](https://github.com/ether/etherpad-lite/wiki/Manipulating-the-database)
