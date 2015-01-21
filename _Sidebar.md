@@ -10,6 +10,7 @@
 * [HTTP API](http://etherpad.org/doc/v1.4.1/#index_http_api)
 * [Plugin framework (API hooks)](http://etherpad.org/doc/v1.4.1/#index_hooks)
 * [Plugins (available)](https://github.com/ether/etherpad-lite/wiki/Available-Plugins)
+* [Plugins (list)](https://github.com/ether/etherpad-lite/wiki/Plugin,-a-list)
 * [Plugins (wishlist)](https://github.com/ether/etherpad-lite/wiki/Plugin-Wishlist)
 * [Stefan's nightly builds (Windows + .deb)](http://www.stefans-entwicklerecke.de/downloads/)
 
