@@ -368,6 +368,20 @@ server {
         proxy_set_header       Host $host;
         proxy_buffering off;
     }
+    
+    location /socket.io {
+        rewrite /socket.io/(.*) /socket.io/$1 break;
+        proxy_pass http://localhost:9001/;
+        proxy_set_header Host $host;
+        proxy_buffering off;
+    }
+    
+    location /static {
+        rewrite /static/(.*) /static/$1 break;
+        proxy_pass http://localhost:9001/;
+        proxy_set_header Host $host;
+        proxy_buffering off;
+    }
 ```
 ### Hosted at / with rewrite rules to allow /padname
 ```nginx
