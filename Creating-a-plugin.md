@@ -61,7 +61,7 @@ You can omit the `FUNCTIONNAME` part, if the function to register has got the sa
 Note that there is a property called "parts" that is an array. You can use multiple parts in a plugin, and all of the parts will load. This can be helpful simply for organizational purposes, or for managing dependencies better. Read more about [[Plugin dependencies]].
 
 ### package.json
-This must be an ordinary npm [package file](http://npmjs.org/doc/json.html), describing the name , version number, author, dependencies, etc. of your plugin. Additionally, it allows you to publish your plugin in the npm registry.
+This must be an ordinary npm [package file](http://npmjs.org/doc/json.html), describing the name , version number, author, dependencies, etc. of your plugin. Additionally, it allows you to publish your plugin in the npm registry.  Your peerDependencies value should be set to the Etherpad version in which the hooks you leverage are available.
 ```json
 {
   "name": "ep_PLUGINNAME",
@@ -70,6 +70,7 @@ This must be an ordinary npm [package file](http://npmjs.org/doc/json.html), des
   "author": "USERNAME (REAL NAME) <MAIL@EXAMPLE.COM>",
   "contributors": [],
   "dependencies": {"MODULE": "0.3.20"},
+  "peerDependencies": "ep_etherpad_lite":">=1.5.1",
   "engines": { "node": ">= 0.6.0"}
 }
 ```
