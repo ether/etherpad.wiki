@@ -41,13 +41,13 @@ Version support 1.x
 
 ## PHP
 
-[Source](https://github.com/0x46616c6b/etherpad-lite-client), [Packagist](https://packagist.org/packages/0x46616c6b/etherpad-lite-client)
-
-Version support: 1.3
-
 [Source](https://github.com/TomNomNom/etherpad-lite-client)
 
 Version support 1.0 - 1.1.1
+
+[Source](https://github.com/0x46616c6b/etherpad-lite-client), [Packagist](https://packagist.org/packages/0x46616c6b/etherpad-lite-client) *Warning: requires composer.
+
+Version support: 1.3
 
 ## Java
 
