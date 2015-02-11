@@ -1,5 +1,3 @@
-# How to use Etherpad Lite with MySQL
-
 1. Connect to mysql by opening a command prompt and typing the following: `mysql -u root -p`
 2. Once logged in, issue the following command to create the database: 
 ``create database `etherpad-lite`;``
