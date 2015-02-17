@@ -56,7 +56,7 @@ We created a operator iterator. This iterator allows us to iterate over all oper
 > opiterator.hasNext()
 false
 </pre>
-There are 3 operators in this Changeset. There are 3 types of operators: ``+``,``-``,``=``.  Operators describe different changes on the text beginning at the first Character of the Text. 
+There are 3 operators in this Changeset. There are 3 types of operators: ``=``,``-``,``+``.  Operators describe different changes on the text beginning at the first Character of the Text. 
 
 The ``=`` operator doesn't change the text, but it may change the attributes of the text (For example make it bold). 
 
