@@ -29,7 +29,7 @@ Sites That Run Etherpad Lite
 
 ·         https://etherpad.wikimedia.org
 
-·         https://etherpad.fr
+·         https://etherpad.fr and https://code.etherpad.fr (using ep_codepad)
 
 ·         https://pad.secure-pass.net/ (secure pad, SecurePass account needed, open free on www.secure-pass.net/open)
 
