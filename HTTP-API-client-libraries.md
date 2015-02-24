@@ -37,7 +37,7 @@ Etherpad::API
 
 [CPAN](https://metacpan.org/pod/Etherpad::API)
 
-Version support 1.x
+Version support 1.0 - 1.2.10
 
 ## PHP
 
