@@ -7,10 +7,10 @@ Sometimes you want to know the answer to questions such as..
 
 Thankfully we provide tools to provide the answer.  We provide Load testing tools that test your Etherpad instance.
 
-Before you do any testing you will need to enable load testing in your ``settings.json``.  You can do this by opening settings.json and finding the ``loadTesting`` setting and setting it to ``true`` ie;
+Before you do any testing you will need to enable load testing in your ``settings.json``.  You can do this by opening settings.json and finding the ``loadTest`` setting and setting it to ``true`` ie;
 
 ```
-"loadTesting":true,
+"loadTest":true,
 ```
 
 WARNING:  This will dramatically reduce the security of your Etherpad instance, you should disable this setting once your load testing is complete.
