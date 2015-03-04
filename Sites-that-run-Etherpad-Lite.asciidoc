@@ -5,9 +5,30 @@ Sites That Run Etherpad Lite
 
 ## SSL Enabled
 
-·         https://piratepad.ca
-
 ·         https://pad.riseup.net/ (Tor exit enclave and hidden service, pads removed after 30 days of inactivity)
+
+·         https://pad.okfn.org/ (used for the 2014 Open Knowledge Festival, e.g. see here)
+
+·         https://etherpad.fr and https://code.etherpad.fr (using ep_codepad)
+
+·         https://piratenpad.de
+
+·         https://pad.secure-pass.net/ (secure pad, SecurePass account needed, open free on www.secure-pass.net/open)
+
+·         https://hub.pogoapp.com/demo/etherpad - fork your own, or use demo here: https://etherpad-demo.pogoapp.io/
+
+
+## Not SSL Enabled
+
+·         http://free.primarypad.com
+
+·         http://etherpad-demo.pogoapp.io
+
+·         http://bx3vpejrfhvgys67.onion (Tor hidden service)
+
+## Out of date instances (WARNING MAY CONTAIN SECURITY ISSUES)
+
+·         https://piratepad.ca
 
 ·         https://factor.cc/pad/
 
@@ -15,35 +36,19 @@ Sites That Run Etherpad Lite
 
 ·         https://pad.fnordig.de/
 
-·         https://notes.typo3.org/
-
 ·         https://pad.lqdn.fr/
 
-·         https://pad.okfn.org/ (used for the 2014 Open Knowledge Festival, e.g. see here)
-
-·         https://beta.publishwith.me
+·         https://notes.typo3.org/
 
 ·         https://tihlde.org/etherpad/
 
 ·         https://etherpad.wikimedia.org
-
-·         https://etherpad.fr and https://code.etherpad.fr (using ep_codepad)
-
-·         https://pad.secure-pass.net/ (secure pad, SecurePass account needed, open free on www.secure-pass.net/open)
-
-·         https://piratenpad.de
-
-·         https://hub.pogoapp.com/demo/etherpad - fork your own, or use demo here: https://etherpad-demo.pogoapp.io/
-
-·         https://mrkc.me/pad/
 
 ·         https://bitpad.co.nz/ (Tor hidden service, pads removed after 30 days of inactivity)
 
 ·         https://etherpad.mozilla.org/
 
 ·         https://text.allmende.io/
-
-## Not SSL Enabled
 
 ·         http://notas.dados.gov.br
 
@@ -53,27 +58,15 @@ Sites That Run Etherpad Lite
 
 ·         http://piratepad.be
 
-·         http://beta.primarypad.com/
-
 ·         http://pad.openerp.com
 
 ·         http://pad.planka.nu/
-
-·         http://qikpad.co.uk/
 
 ·         http://pad.tn/
 
 ·         http://etherpad.brownbag.me/
 
 ·         http://lite.framapad.org
-
-·         http://padeiro.hi.ato.br (abiword/import-export enabled; plugins: authornames, monospace_default, linkify, headings, signature; behind reverse-proxy with no ip logging)
-
-·         http://etherpad-demo.pogoapp.io
-
-·         http://bx3vpejrfhvgys67.onion (Tor hidden service)
-
-·         http://www.multipluma.com/ (engineering pads on spanish)
 
 ·         http://pad.hdc.pw/ (Email-Notification,SSL coming next, running in Austria)
 
