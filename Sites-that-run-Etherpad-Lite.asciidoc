@@ -5,8 +5,6 @@ Sites That Run Etherpad Lite
 
 ## SSL Enabled
 
-·         https://notebook.re
-
 ·         https://piratepad.ca
 
 ·         https://pad.riseup.net/ (Tor exit enclave and hidden service, pads removed after 30 days of inactivity)
