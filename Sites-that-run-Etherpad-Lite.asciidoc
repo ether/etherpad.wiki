@@ -1,15 +1,17 @@
-Sites That Run Etherpad Lite
+## Sites That Run Etherpad Lite
 
-## Development environments (used for testing new versions / plugins etc)
+### Development environments (used for testing new versions / plugins etc)
 ·         http://beta.etherpad.org (pads are destroyed after 30 days, used as a testing environment for new features and plugins
 
 ·         http://v.etherpad.org (used for testing webrtc video chat)
 
 ·         http://codepad.etherpad.org (used for testing codepad)
 
-## SSL Enabled
+### SSL Enabled
 
 ·         https://pad.riseup.net/ (Tor exit enclave and hidden service, pads removed after 30 days of inactivity)
+
+·         https://factor.cc/pad/
 
 ·         https://pad.okfn.org/ (used for the 2014 Open Knowledge Festival, e.g. see here)
 
@@ -22,7 +24,7 @@ Sites That Run Etherpad Lite
 ·         https://hub.pogoapp.com/demo/etherpad - fork your own, or use demo here: https://etherpad-demo.pogoapp.io/
 
 
-## Not SSL Enabled
+### Not SSL Enabled
 
 ·         http://free.primarypad.com
 
@@ -30,11 +32,9 @@ Sites That Run Etherpad Lite
 
 ·         http://bx3vpejrfhvgys67.onion (Tor hidden service)
 
-## Out of date instances (WARNING MAY CONTAIN SECURITY ISSUES)
+### Out of date instances (WARNING MAY CONTAIN SECURITY ISSUES)
 
 ·         https://piratepad.ca
-
-·         https://factor.cc/pad/
 
 ·         https://pad.systemli.org/ (pads removed after 30 days of inactivity)
 
