@@ -204,7 +204,7 @@ CUR_USER=`whoami`
 
 killproc() {
   pkill -u $USER -f $PGREP_STRING
-  pkill -u $USER -f $PGREP_NODE_STRING
+  pkill -u $USER -f "$PGREP_NODE_STRING"
 }
 
 killproc_node(){
@@ -230,7 +230,7 @@ check_proc() {
 }
 
 check_proc_node(){
-  pgrep -u $USER -f $PGREP_NODE_STRING >/dev/null
+  pgrep -u $USER -f "$PGREP_NODE_STRING" >/dev/null
 }
 
 start_script() {
@@ -251,6 +251,7 @@ start_script() {
     start_daemon /bin/su - $USER -c $START_CMD
 
   # Sleep for a while to see if anything cries
+  echo "Checking status..."
   sleep 5
   check_proc
 
