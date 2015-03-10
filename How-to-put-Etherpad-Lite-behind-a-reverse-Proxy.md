@@ -328,6 +328,7 @@ server {
         location / {
             proxy_pass             http://localhost:9001/;
             proxy_set_header       Host $host;
+            proxy_pass_header Server;
             # be carefull, this line doesn't override any proxy_buffering on set in a conf.d/file.conf
             proxy_buffering off;
             proxy_set_header X-Real-IP $remote_addr;  # http://wiki.nginx.org/HttpProxyModule
@@ -377,6 +378,7 @@ server {
         rewrite                /pad/(.*) /$1 break;
         rewrite                ^/pad$ /pad/ permanent; 
         proxy_pass             http://localhost:9001/;
+        proxy_pass_header Server;
         proxy_redirect         / /pad/;
         proxy_set_header       Host $host;
         proxy_buffering off;
@@ -446,6 +448,7 @@ server {
         # WebSocket proxying - from http://nginx.org/en/docs/http/websocket.html
         proxy_set_header Upgrade $http_upgrade;
         proxy_set_header Connection $connection_upgrade;
+        proxy_pass_header Server;
     }
 }
 # we're in the http context here
@@ -487,6 +490,7 @@ map $http_upgrade $connection_upgrade {
                 proxy_buffering off;
                 proxy_pass http://etherpad-lite/p/;
                 proxy_redirect / /p/;
+                proxy_pass_header Server;
                 # Note you might want to pass headers etc, see above configs.
         }
     }
