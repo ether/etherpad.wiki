@@ -41,7 +41,7 @@
 
 ·         https://pad.systemli.org/ (pads removed after 30 days of inactivity)
 
-·         https://pad.fnordig.de/
+·         http://pad.fnordig.de/
 
 ·         https://pad.lqdn.fr/
 
