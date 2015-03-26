@@ -27,6 +27,8 @@
 
 ·         https://etherpad.net/
 
+·         https://framapad.org/ (run by french NGO Framasoft)
+
 ### Not SSL Enabled
 
 ·         http://free.primarypad.com
@@ -70,8 +72,6 @@
 ·         http://pad.tn/
 
 ·         http://etherpad.brownbag.me/
-
-·         http://lite.framapad.org
 
 ·         http://pad.hdc.pw/ (Email-Notification,SSL coming next, running in Austria)
 
