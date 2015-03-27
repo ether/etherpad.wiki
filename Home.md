@@ -1,5 +1,6 @@
 ### General
 
+* [Accessibility and Keyboard Shortcuts](https://github.com/ether/etherpad-lite/wiki/Accessibility)
 * [FAQ](https://github.com/ether/etherpad-lite/wiki/FAQ)
 * [Sites that run Etherpad](https://github.com/ether/etherpad-lite/wiki/Sites-that-run-Etherpad-Lite)
 * [Third party apps with Etherpad support](https://github.com/ether/etherpad-lite/wiki/Third-party-web-services-that-have-support-for-Etherpad-Lite)
