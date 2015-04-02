@@ -68,6 +68,9 @@ Control Y will undo an action
 ### Clearing authorship colors on the entire Pad or selection.
 Control & Shift & C will clear authorship colors on the entire pad or on a selection.
 
+### Listing the authors of a selection / line
+Control & Shift & A will display a popup listing the authors of a line assuming they are clearly visible in the pad.
+
 ### Cutting a selection
 Control X will cut the current selection
 
