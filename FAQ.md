@@ -20,7 +20,7 @@ It can be regarded as stable.
 Yes, but you have to add support. Adding support for a new database backend is very easy. Etherpad Lite uses simple key values. All you need is a database driver for node. We're using a database module called [ueberDB](https://github.com/Pita/ueberDB). Just fork it and add support for your database. 
 
 ### I'm not a developer; how can I help you?
-Tell us about your experience as an administrator/user of Etherpad Lite. We're happy to hear what you like and what you don't like. The documentation (i.e., this wiki) can always use some cleaning up and expending. We're also asking people with all sorts of skills to [get involved](http://etherpad.org/get-involved). Stay tuned for an Openhatch site with ways to help, and also a more comprehensive listing of helpful things you can do.
+Tell us about your experience as an administrator/user of Etherpad Lite. We're happy to hear what you like and what you don't like. The documentation (i.e., this wiki) can always use some cleaning up and expending. We're also asking people with all sorts of skills to [get involved](http://etherpad.org/#contribute). Stay tuned for an Openhatch site with ways to help, and also a more comprehensive listing of helpful things you can do.
 
 ### Will Etherpad Lite replace Etherpad?
 That's up to the community to decide. We believe Etherpad Lite solves a lot of the problems the original Etherpad software wasn't able to solve. However by completely rewriting we have removed some functionality that may be core to certain users.
