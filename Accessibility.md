@@ -69,7 +69,7 @@ There are multiple ways of selecting text with a keyboard, we follow the usual c
 ``Control & Shift & C`` will clear authorship colors on the entire pad or on a selection.
 
 ### Listing the authors of a selection / line
-``Control & Shift & A`` will display a popup listing the authors of a line assuming they are clearly visible in the pad.
+``Control & Shift & 2`` will display a popup listing the authors of a line assuming they are clearly visible in the pad.
 
 ### Cutting a selection
 ``Control X`` will cut the current selection
