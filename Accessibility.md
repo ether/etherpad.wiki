@@ -57,13 +57,13 @@ There are multiple ways of selecting text with a keyboard, we follow the usual c
 ``Tab`` will indent the current line or a selection of lines
 
 ### Outdenting a selection
-``Shift Tab`` will indent the current line or a selection of lines
+``Shift Tab`` will outdent the current line or a selection of lines
 
 ### Undoing an action
 ``Control Z`` will undo an action
 
 ### Redoing an action
-``Control Y`` will undo an action
+``Control Y`` will redo an action
 
 ### Clearing authorship colors on the entire Pad or selection.
 ``Control & Shift & C`` will clear authorship colors on the entire pad or on a selection.
@@ -78,7 +78,7 @@ There are multiple ways of selecting text with a keyboard, we follow the usual c
 ``Control C`` will copy the current selection
 
 ### Pasting a selection
-``Control Y`` will paste contents from the clipboard
+``Control V`` will paste contents from the clipboard
 
 ## Timeslider Keyboard shortcuts
 ### Playing the Pad History
