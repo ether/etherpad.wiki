@@ -1,9 +1,9 @@
 ## Sites That Run Etherpad Lite
 
 ### Development environments (used for testing new versions / plugins etc)
-·         http://beta.etherpad.org (pads are destroyed after 30 days, used as a testing environment for new features and plugins
+·         https://beta.etherpad.org (pads are destroyed after 30 days, used as a testing environment for new features and plugins
 
-·         http://v.etherpad.org (used for testing webrtc video chat)
+·         https://v.etherpad.org (used for testing webrtc video chat)
 
 ·         http://codepad.etherpad.org (used for testing codepad)
 
