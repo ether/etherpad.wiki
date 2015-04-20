@@ -11,6 +11,8 @@
 
 ·         https://pad.riseup.net/ (Tor exit enclave and hidden service, pads removed after 30 days of inactivity)
 
+·         https://demo.sandstorm.io/appdemo/h37dm17aa89yrd8zuqpdn36p6zntumtv08fjpu8a8zrte7q1cn60 (Sandstorm demo server -- pads removed after 1 hour) or [run Etherpad on your own Sandstorm server](https://sandstorm.io/apps/)
+
 ·         https://factor.cc/pad/
 
 ·         https://pad.okfn.org/ (used for the 2014 Open Knowledge Festival, e.g. see here)
