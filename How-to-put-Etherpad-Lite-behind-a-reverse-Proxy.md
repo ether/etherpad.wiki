@@ -281,13 +281,10 @@ from /etc/apache2/webapps/org.etherpad.etherpad-lite.plist
 
 ## Lighttpd
 
-**We know that there is a problem with Lighttpd and socket.io. At the moment it doesn't work with lighttpd :/, see this bug <https://github.com/Pita/etherpad-lite/issues/28>**
-
 ### Simple Reverse Proxy
 
 ```lighttpd
 $HTTP["host"] =~ "^example.com$" {
-  proxy.balance = "hash"
   proxy.server  = ( "" => ( (
                               "host" => "127.0.0.1",
                               "port" => 9001
