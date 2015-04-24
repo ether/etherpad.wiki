@@ -66,6 +66,12 @@ Manually starts Etherpad on Linux/Unix.  Example..
 
 You can also pass the settings file as ``--settings thatSettingsFile.json`` for example ``bin/run.sh --settings thatSettingsFile.json`` or ``bin/run.sh --settings /home/etherpad/thatSettingsFile.json``
 
+# cleanRun.sh
+Cleans src/node_modules folder, destroying any dependency issues that might exists then manually starts Etherpad on Linux/Unix.  Example..
+``bin/cleanRun.sh``
+
+You can also pass the settings file as ``--settings thatSettingsFile.json`` for example ``bin/run.sh --settings thatSettingsFile.json`` or ``bin/run.sh --settings /home/etherpad/thatSettingsFile.json``
+
 # safeRun.sh
 This is a script often used by init scripts and other startup scripts.  You can use it to email you when Etherpad fails.  It keeps Etherpad running and helps with log handling.  You would usually run this script when you want to start in production but you would usually specify this script with a startup script.  Example
 ``bin/safeRun.sh /var/log/etherpad.log``
