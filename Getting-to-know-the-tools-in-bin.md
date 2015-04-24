@@ -67,7 +67,7 @@ Manually starts Etherpad on Linux/Unix.  Example..
 You can also pass the settings file as ``--settings thatSettingsFile.json`` for example ``bin/run.sh --settings thatSettingsFile.json`` or ``bin/run.sh --settings /home/etherpad/thatSettingsFile.json``
 
 # cleanRun.sh
-Cleans src/node_modules folder, destroying any dependency issues that might exists then manually starts Etherpad on Linux/Unix.  Example..
+Removes the ``src/node_modules`` folder, doing a clean install of all dependencies then manually starts Etherpad on Linux/Unix.  Example..
 ``bin/cleanRun.sh``
 
 You can also pass the settings file as ``--settings thatSettingsFile.json`` for example ``bin/run.sh --settings thatSettingsFile.json`` or ``bin/run.sh --settings /home/etherpad/thatSettingsFile.json``
