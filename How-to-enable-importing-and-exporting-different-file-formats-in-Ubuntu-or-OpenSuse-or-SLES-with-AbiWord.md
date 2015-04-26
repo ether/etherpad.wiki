@@ -1,6 +1,6 @@
 Etherpad Lite depends on [AbiWord][1] to import and export different file formats such as PDF, ODF and MS Word.
 
-## Ubuntu
+## Debian / Ubuntu
 
 The installation can be done through the command line. Copy and paste then execute the following, line by line:
 
