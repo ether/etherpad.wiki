@@ -22,10 +22,10 @@ We provide as much screen reader support as possible.  Please let us know if som
 ``Alt F9`` or Escape will return focus to the Pad from the Editbar
 
 ### Activating Chat
-``Alt C`` brings up Chat and puts focus in Chat input
+``Shift Alt C``(IE) or ``Alt C``(Modern browsers) brings up Chat and puts focus in Chat input
 
 ### Returning Focus to the Pad from Chat
-``Escape`` or ``Alt C`` while in Chat puts focus back into pad
+``Escape`` or ``Shift Alt C``(IE) or ``Alt C``(Modern browsers) while in Chat puts focus back into pad
 
 ### Selecting a selection of text
 There are multiple ways of selecting text with a keyboard, we follow the usual conventions.
