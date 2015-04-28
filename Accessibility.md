@@ -48,7 +48,7 @@ There are multiple ways of selecting text with a keyboard, we follow the usual c
 ``Control 5`` will apply Strikethrough to a selection of text
 
 ### Applying Ordered List to a selection
-``Control & Shift & N`` will apply Ordered List the current line or a selection of lines
+``Control & Shift & N`` or ``Control & Shift & 1``(chrome) will apply Ordered List the current line or a selection of lines
 
 ### Applying Unordered List to a selection
 ``Control & Shift & L`` will apply Unordered List the current line or a selection of lines
