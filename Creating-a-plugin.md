@@ -249,6 +249,6 @@ The only gotcha here is that admins need to be aware that JSON requires a , betw
 
 # My plugin hasn't showed up in Etherpad and I published with an ep_ prefix.
 
-Due to an NPM bug we have to maintain the Etherpad plugin list..  You can see when it was last updated at this location: https://github.com/ether/ether.github.com/commits/master/plugins.json
-
-If your plugin is not there bump John - contact@etherpad.org and he will update the plugin list. We do/need intend to have a way to automate this ASAP.
+Due to an NPM bug we have to maintain the [Etherpad plugin list](https://static.etherpad.org/plugins.json)..
+This list is updated every hour and your plugin should be there after the next update.
+If it is still missing after hours please contact John - contact@etherpad.org
