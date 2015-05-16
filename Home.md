@@ -13,6 +13,7 @@
 * [Plugins (available)](https://github.com/ether/etherpad-lite/wiki/Available-Plugins)
 * [Plugins (wishlist)](https://github.com/ether/etherpad-lite/wiki/Plugin-Wishlist)
 * [Stefan's nightly builds (Windows + .deb)](http://www.stefans-entwicklerecke.de/downloads/)
+* [Etherpad URIs / URLs to specific resources IE export](https://github.com/ether/etherpad-lite/wiki/URI-Paths)
 
 ### For Developers
 * [Introduction to the source](https://github.com/ether/etherpad-lite/wiki/Introduction-to-the-source)
