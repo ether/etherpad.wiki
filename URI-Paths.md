@@ -3,7 +3,7 @@
 Example ``http://127.0.0.1/p/foo/export/html`` where the padid is foo
 
 Supported Export types (with abiword installed)
-etherpad, html, pdf, txt, odf, doc, docx
+``etherpad, html, pdf, txt, odf, doc, docx``
 
 ## Admin
 ``/admin``
@@ -12,7 +12,7 @@ etherpad, html, pdf, txt, odf, doc, docx
 ``/admin/plugins``
 
 ## Instance info
-``admin/plugins/info``
+``/admin/plugins/info``
 
 ## Settings
 ``/admin/settings``
