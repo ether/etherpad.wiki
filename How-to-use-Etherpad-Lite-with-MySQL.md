@@ -8,11 +8,11 @@
 6. Run etherpad lite
 7. Exit etherpad-lite, connect again to mysql and run:
 
-``ALTER DATABASE `etherpad-lite` CHARACTER SET utf8 COLLATE utf8_bin;``
+``ALTER DATABASE `etherpad-lite` CHARACTER SET utf8mb4 COLLATE utf8mb4_bin;``
 
 ``USE `etherpad-lite`;``
 
-``ALTER TABLE `store` CONVERT TO CHARACTER SET utf8 COLLATE utf8_bin;``
+``ALTER TABLE `store` CONVERT TO CHARACTER SET utf8mb4 COLLATE utf8mb4_bin;``
 
 ## Example MySQL Socket Config.
 ```
