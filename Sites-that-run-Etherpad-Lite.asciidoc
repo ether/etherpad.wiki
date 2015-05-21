@@ -31,6 +31,8 @@
 
 ·         https://framapad.org/ (run by french NGO Framasoft)
 
+·         https://pad.ouvaton.coop/
+
 ### Not SSL Enabled
 
 ·         http://free.primarypad.com
