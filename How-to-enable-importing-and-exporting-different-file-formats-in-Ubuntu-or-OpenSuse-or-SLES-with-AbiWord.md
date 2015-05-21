@@ -9,6 +9,10 @@ The installation can be done through the command line. Copy and paste then execu
 
 The `abiword` executable should now be installed to `/usr/bin/abiword` but you can confirm this by running `which abiword`. Make a note of the path.
 
+It is important to ensure the web server user is able to access abiword. For instance on Debian, with sudo installed and www-data being the web server, one can edit /etc/sudoers and add the following for an abiword installation folder of /usr/bin/abiword.
+
+www-data ALL = NOPASSWD: /usr/bin/abiword
+
 ## OpenSuse 11.4
 
 * Install abiword by using YaST
