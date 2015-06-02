@@ -17,6 +17,7 @@
 * https://pad.secure-pass.net/ (secure pad, SecurePass account needed, open free on www.secure-pass.net/open)
 * https://piratenpad.de
 * https://text.allmende.io/
+* https://beta.publishwith.me
 
 ## Not SSL Enabled
 * http://notas.dados.gov.br
@@ -34,6 +35,7 @@
 * http://bx3vpejrfhvgys67.onion (Tor hidden service)
 * http://www.multipluma.com/ (engineering pads on spanish)
 * http://pad.hdc.pw/ (Email-Notification,SSL coming next, running in Austria) 
+* http://beta.publishwith.me
 
 ## Inactive (404 etc)
 * https://mrkc.me/pad/
@@ -41,7 +43,6 @@
 
 ## Very old instances or report error on connect, do not use
 * https://etherpad.mozilla.org/
-* https://beta.publishwith.me
 * https://pad.fnordig.de/
 
 ## Non-free
