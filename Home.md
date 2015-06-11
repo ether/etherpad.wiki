@@ -60,3 +60,4 @@
 * [Creating a plugin](https://github.com/ether/etherpad-lite/wiki/Creating-a-plugin)
 * [Building a local Etherpad development VM with Vagrant](https://github.com/rhelmer/etherpad-vagrant#readme)
 * [Manipulating the database](https://github.com/ether/etherpad-lite/wiki/Manipulating-the-database)
+* [Adding a new font icon to Etherpad](https://github.com/ether/etherpad-lite/wiki/Adding-a-new-font-icon-to-fontawesome-etherpad)
