@@ -33,6 +33,8 @@
 
 ·         https://pad.ouvaton.coop/
 
+·         https://etherpad.wikimedia.org
+
 ### Not SSL Enabled
 
 ·         http://free.primarypad.com
@@ -52,8 +54,6 @@
 ·         https://pad.lqdn.fr/
 
 ·         https://tihlde.org/etherpad/
-
-·         https://etherpad.wikimedia.org
 
 ·         https://bitpad.co.nz/ (Tor hidden service, pads removed after 30 days of inactivity)
 
