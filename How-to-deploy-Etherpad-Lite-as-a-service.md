@@ -1,3 +1,26 @@
+## Debian 8 jessie  (systemd)
+
+1. Create a user called etherpad-lite
+`adduser --system --home=/srv/etherpad-lite --group etherpad-lite`
+2. Ensure the etherpad-lite user has full access to the etherpad-lite source
+3. Create a new file etherpad-lite.service in /etc/systemd/system/
+```
+[Unit]
+Description=etherpad-lite (real-time collaborative document editing)
+After=syslog.target network.target
+
+[Service]
+Type=simple
+User=etherpad-lite
+Group=etherpad-lite
+ExecStart=/srv/etherpad-lite/bin/run.sh
+
+[Install]
+WantedBy=multi-user.target
+```
+4. Run `systemctl enable etherpad-lite` to enable the service on boot.
+5. Run `systemctl start etherpad-lite` to start the service.
+
 ##Ubuntu 10.04, Debian 6 (sysvinit)
 
 1. Create a user called etherpad-lite `adduser etherpad-lite --system --home /var/etherpad`
