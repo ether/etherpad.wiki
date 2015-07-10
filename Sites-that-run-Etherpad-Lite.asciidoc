@@ -37,6 +37,8 @@
 
 ### Not SSL Enabled
 
+·         http://board.net (including modules to paste images, video chat [click on user name], headlines, slideshow)
+
 ·         http://free.primarypad.com
 
 ·         http://etherpad-demo.pogoapp.io
@@ -62,8 +64,6 @@
 ·         https://text.allmende.io/
 
 ·         http://notas.dados.gov.br
-
-·         http://board.net (Demo and FAQ: http://board.net/p/community)
 
 ·         http://notes.occupy.net/
 
