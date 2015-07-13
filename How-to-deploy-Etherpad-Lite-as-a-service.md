@@ -153,8 +153,12 @@ end script
 
 ##Mac OS-X (launchd)
 
-1. Create a user and a group called etherpad
-2. Create a log folder for the service /var/log/etherpad-lite
+1. Create a user called etherpad-lite
+Either use Preferences > Users and Accounts > + (then select User or Group) or use the following commands:
+`dscl / -create /Users/etherpad` (Creates a user, note that you need further commands to create passwords, etc, [see here](http://osxdaily.com/2007/10/29/how-to-add-a-user-from-the-os-x-command-line-works-with-leopard/) )
+`sudo dscl . -create /groups/etherpad` (Creates a group, , note that you need further commands to create passwords, bind users with group etc. [See here. ](http://serverfault.com/questions/131942/how-do-i-add-a-group-in-mac-os-x-10-6))
+2. Create a log folder for the service at /var/log/etherpad-lite (requires sudo)
+`mkdir /var/log/etherpad-lite`
 3. Ensure the etherpad user has full access to the log and the git folder
 4. Copy following property list file as org.etherpad.etherpad-lite.plist to /Library/LaunchDaemons/. You might want to edit the paths and also configure the runSafe script in your git folder to ensure you get email notifications if there are problems with the applications
 5. Load into launchd: `sudo launchctl load /Library/LaunchDaemons/org.etherpad.etherpad-lite.plist`
