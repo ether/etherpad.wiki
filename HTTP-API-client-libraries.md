@@ -31,13 +31,15 @@ PyEtherpadLite:
 
 ## Perl
 
-Etherpad::API
+Etherpad::API (deprecated, [CPAN](https://metacpan.org/pod/Etherpad::API))
 
-[Source](https://github.com/ldidry/etherpad-api)
+Etherpad
 
-[CPAN](https://metacpan.org/pod/Etherpad::API)
+[Source](https://git.framasoft.org/luc/etherpad)
 
-Version support 1.0 - 1.2.10
+[CPAN](https://metacpan.org/pod/Etherpad)
+
+Version support 1.0 - 1.2.12
 
 ## PHP
 
