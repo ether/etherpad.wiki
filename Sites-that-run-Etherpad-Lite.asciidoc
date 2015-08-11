@@ -35,6 +35,8 @@
 
 ·         https://etherpad.wikimedia.org
 
+·         https://pad.systemli.org/ (pads removed after 30 days of inactivity)
+
 ### Not SSL Enabled
 
 ·         http://board.net (including modules to paste images, video chat [click on user name], headlines, slideshow)
