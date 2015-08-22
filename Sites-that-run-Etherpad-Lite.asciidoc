@@ -37,6 +37,8 @@
 
 ·         https://pad.systemli.org/ (pads removed after 30 days of inactivity)
 
+·         https://pad.lqdn.fr/ (run by French NGO La Quadrature du Net)
+
 ### Not SSL Enabled
 
 ·         http://board.net (including modules to paste images, video chat [click on user name], headlines, slideshow)
@@ -54,8 +56,6 @@
 ·         https://pad.systemli.org/ (pads removed after 30 days of inactivity)
 
 ·         http://pad.fnordig.de/
-
-·         https://pad.lqdn.fr/
 
 ·         https://tihlde.org/etherpad/
 
