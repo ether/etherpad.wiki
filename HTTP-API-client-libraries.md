@@ -53,13 +53,9 @@ Version support: 1.3
 
 ## Java
 
-[Source](https://github.com/jhollinger/java-etherpad-lite)
+[Source](https://github.com/nilsfr/java-etherpad-lite)
 
-[Documentation](http://jordanhollinger.com/docs/java-etherpad-lite/)
-
-[Jar downloads](https://github.com/jhollinger/java-etherpad-lite/downloads)
-
-Version support 1.1 - 1.1.1
+Version support 1.1 - 1.2
 
 ## Objective-C
 
