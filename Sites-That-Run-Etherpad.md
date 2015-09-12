@@ -21,7 +21,7 @@
 
 ## Not SSL Enabled
 * http://notas.dados.gov.br
-* http://board.net  (Demo and FAQ: http://board.net/p/community)
+* http://board.net  (feature list, demo and FAQ: http://board.net/p/community)
 * http://notes.occupy.net/
 * http://piratepad.be
 * http://pad.openerp.com
