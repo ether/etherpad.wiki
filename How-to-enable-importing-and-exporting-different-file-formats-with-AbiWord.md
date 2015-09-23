@@ -1,4 +1,4 @@
-Etherpad Lite depends on [AbiWord][1] to import and export different file formats such as PDF, ODF and MS Word.
+Etherpad depends on [AbiWord][1] to import and export different file formats such as PDF, ODF and MS Word.
 
 ## Ubuntu/Debian
 
@@ -38,9 +38,9 @@ The `abiword` executable should now be installed to `/usr/bin/abiword` but you c
  AbiWord:>
 </pre>
 
-## Set up Etherpad lite to use abiword
+## Set up Etherpad to use abiword
 
-Now you need to configure Etherpad Lite to your AbiWord installation. Open `{path to etherpad}settings.json` in a text editor. If you want to use VIM from the command line, assuming Etherpad Lite is installed to `/usr/local/etherpad-lite`, run `sudo vim /usr/local/etherpad-lite`.
+Now you need to configure Etherpad to your AbiWord installation. Open `{path to etherpad}settings.json` in a text editor. If you want to use VIM from the command line, assuming Etherpad is installed to `/usr/local/etherpad-lite`, run `sudo vim /usr/local/etherpad-lite`.
 
 Find the line that says:
 
@@ -56,7 +56,7 @@ Use the path to AbiWord noted above. To do this in VIM:
 2. Find the 'abiword' configuration and change it
 3. Save and close by pressing `<escape>` then `:wq` then `<enter>`
 
-Restart the Etherpad Lite service by running `sudo restart etherpad-lite`.
+Restart the Etherpad service by running `sudo restart etherpad-lite`.
 
 ## Tidy
 
