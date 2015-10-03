@@ -23,9 +23,11 @@ WantedBy=multi-user.target
 
 ##Ubuntu 10.04, Debian 6 (sysvinit)
 
-1. Create a user called etherpad-lite `adduser etherpad-lite --system --group --home /var/etherpad`
-2. Create a log folder for the service /var/log/etherpad-lite
-3. Ensure the etherpad-lite user have full access to the log and the git folder
+1. Create a user called etherpad-lite: `adduser etherpad-lite --system --group --home /var/etherpad`
+2. Setup a log folder for the service 
+  * Create: `mkdir /var/log/etherpad-lite`
+  * Permiss: `chown -R etherpad-lite /var/log/etherpad-lite`
+3. Ensure app has full access to its source folder: `chown -R etherpad-lite /path/to/install/dir`
 4. Copy following script to /etc/init.d/ and configure the variables. You might want also configure the runSafe script in your git folder to ensure you get email notifications if there are problems with the applications
 5. Make sure the script is marked as executable: `chmod +x /etc/init.d/etherpad-lite`
 6. If etherpad-lite is not installed in /usr/share/etherpad-lite create a link with `ln -s /your-path-to/etherpad-lite /usr/share/etherpad-lite`
