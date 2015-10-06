@@ -17,7 +17,7 @@ mysql -u USER -pPSW etherpad_lite -e 'select store.key from store' \
 or even simpler (here also the new pads are shown):
 
 ```sql
-select distinct substring(store.key,5,locate(":",store.key,5)-5) from store where store.key like "pad:%"
+select distinct substring(store.key,5,locate(":",store.key,5)-5) as "pads" from store where store.key like "pad:%"
 ```
 
 sqlite3:
