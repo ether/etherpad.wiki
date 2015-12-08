@@ -9,8 +9,6 @@
 
 ### SSL Enabled
 
-·         https://public.etherpad-mozilla.org/
-
 ·         https://etherpad.wikimedia.org
 
 ·         https://pad.riseup.net/ (Tor exit enclave and hidden service, pads removed after 30 days of inactivity)
