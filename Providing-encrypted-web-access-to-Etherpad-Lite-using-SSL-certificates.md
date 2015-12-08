@@ -18,7 +18,8 @@ The following description for **Linux** assume that you want to
 * generate **self-signed** keys
 * which are valid for **9000** days. 
 
-If you want to have your key signed by an approved Certificate Authority (CA), it's getting difficult and you usually need to pay yearly. There is at least one "Web of Trust" (WoT) community CA called "CAcert" (see reference section), which - once you became assured member (no costs) - allows you to get CAcert-signed server keys which lasts for two years (no costs).
+If you want to have your key signed by an approved Certificate Authority (CA), it's getting a bit more difficult and you often need to pay yearly.
+However there are several CAs which also offer free certificates which are also accepted by all mayor browser. Namely this are [StartSSL](https://www.startssl.com/) (offers uncommercial certs valid for one year), [WoSign](https://buy.wosign.com/free/#apply) - a Chinese CA, which offers certs valid up to three years and the new service [Let's Encrypt](https://letsencrypt.org/), which not only offers free certificates, but also makes it possible to completely automate the process of renewal and getting a certificate in a very simple way. If you want to use Let's Encrypt you just need to install a Python script [and enter some commands](https://letsencrypt.org/howitworks/). For all other CAs you currently have to follow the steps below.
 
 Some intermediate files will be generated but not explained here, too keep it concise. Read the page in "References" if you are curious what they are for.
 
@@ -88,5 +89,3 @@ ssh-keygen -lf /etc/ssh/ssh_host_rsa_key.pub
 
 ### references
 * [Creating Certificate Authorities and self-signed SSL certificates](http://web.archive.org/web/20110704035103/http://www.tc.umn.edu/~brams006/selfsign.html) if you want to know everything about CA and self-signed SSL certificates.
-* https://www.cacert.org If want to have free certificates issued to you, join the CAcert Community.
-* https://en.wikipedia.org/wiki/Cacert "CAcert.org is a community-driven certificate authority that issues free public key certificates to the public (unlike other certificate authorities which are commercial and sell certificates). CAcert has over 200,000 verified users and has issued nearly 800,000 certificates as of January 2012."
