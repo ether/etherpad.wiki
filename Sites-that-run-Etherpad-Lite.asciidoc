@@ -41,6 +41,8 @@
 
 ### Not SSL Enabled
 
+·         https://etherpad.mozilla.org/
+
 ·         http://board.net (including modules to paste images, video chat [click on user name], headlines, slideshow)
 
 ·         http://free.primarypad.com
@@ -60,8 +62,6 @@
 ·         https://tihlde.org/etherpad/
 
 ·         https://bitpad.co.nz/ (Tor hidden service, pads removed after 30 days of inactivity)
-
-·         https://etherpad.mozilla.org/
 
 ·         https://text.allmende.io/
 
