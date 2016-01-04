@@ -381,9 +381,10 @@ server {
         proxy_buffering off;
     }
     
-    location /socket.io {
-        rewrite /socket.io/(.*) /socket.io/$1 break;
+    location /pad/socket.io {
+        rewrite /pad/socket.io/(.*) /socket.io/$1 break;
         proxy_pass http://localhost:9001/;
+        proxy_redirect         / /pad/;
         proxy_set_header Host $host;
         proxy_buffering off;
         proxy_set_header X-Real-IP $remote_addr;  # http://wiki.nginx.org/HttpProxyModule
