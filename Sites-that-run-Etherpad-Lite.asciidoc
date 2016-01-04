@@ -39,9 +39,9 @@
 
 ·         https://pad.lqdn.fr/ (run by French NGO La Quadrature du Net)
 
-### Not SSL Enabled
-
 ·         https://etherpad.mozilla.org/
+
+### Not SSL Enabled
 
 ·         http://board.net (including modules to paste images, video chat [click on user name], headlines, slideshow)
 
