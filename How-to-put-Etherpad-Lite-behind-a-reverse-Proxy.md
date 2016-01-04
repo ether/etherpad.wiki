@@ -386,6 +386,12 @@ server {
         proxy_pass http://localhost:9001/;
         proxy_set_header Host $host;
         proxy_buffering off;
+        proxy_set_header X-Real-IP $remote_addr;  # http://wiki.nginx.org/HttpProxyModule
+        proxy_set_header Host $host;  # pass the host header                                                   
+        proxy_http_version 1.1;  # recommended with keepalive connections                                                    
+        # WebSocket proxying - from http://nginx.org/en/docs/http/websocket.html
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection $connection_upgrade;
     }
     
     location /static {
@@ -393,12 +399,6 @@ server {
         proxy_pass http://localhost:9001/;
         proxy_set_header Host $host;
         proxy_buffering off;
-        proxy_set_header X-Real-IP $remote_addr;  # http://wiki.nginx.org/HttpProxyModule
-        proxy_set_header Host $host;  # pass the host header                                                   
-        proxy_http_version 1.1;  # recommended with keepalive connections                                                    
-        # WebSocket proxying - from http://nginx.org/en/docs/http/websocket.html
-        proxy_set_header Upgrade $http_upgrade;
-        proxy_set_header Connection $connection_upgrade;
     }
 
 # we're in the http context here
