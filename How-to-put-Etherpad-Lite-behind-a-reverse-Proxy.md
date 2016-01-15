@@ -329,6 +329,7 @@ server {
             # be carefull, this line doesn't override any proxy_buffering on set in a conf.d/file.conf
             proxy_buffering off;
             proxy_set_header X-Real-IP $remote_addr;  # http://wiki.nginx.org/HttpProxyModule
+            proxy_set_header X-Forwarded-For $remote_addr; # EP logs to show the actual remote IP
             proxy_set_header Host $host;  # pass the host header                                                   
             proxy_http_version 1.1;  # recommended with keepalive connections                                                    
             # WebSocket proxying - from http://nginx.org/en/docs/http/websocket.html
@@ -388,6 +389,7 @@ server {
         proxy_set_header Host $host;
         proxy_buffering off;
         proxy_set_header X-Real-IP $remote_addr;  # http://wiki.nginx.org/HttpProxyModule
+        proxy_set_header X-Forwarded-For $remote_addr; # EP logs to show the actual remote IP
         proxy_set_header Host $host;  # pass the host header                                                   
         proxy_http_version 1.1;  # recommended with keepalive connections                                                    
         # WebSocket proxying - from http://nginx.org/en/docs/http/websocket.html
@@ -441,6 +443,7 @@ server {
         proxy_set_header Host $host;
         proxy_pass http://etherpad-lite;
         proxy_set_header X-Real-IP $remote_addr;  # http://wiki.nginx.org/HttpProxyModule
+        proxy_set_header X-Forwarded-For $remote_addr; # EP logs to show the actual remote IP
         proxy_set_header Host $host;  # pass the host header                                                   
         proxy_http_version 1.1;  # recommended with keepalive connections                                                    
         # WebSocket proxying - from http://nginx.org/en/docs/http/websocket.html
