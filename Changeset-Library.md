@@ -1,14 +1,14 @@
 you can try all this commands live on the node.js console!
 
 <pre>
-$ cd etherpad-lite/node
+$ cd etherpad-lite
 $ node
 </pre>
 
 ## Changesets
 
 <pre>
-> var Changeset = require("./utils/Changeset");
+> var Changeset = require("./src/static/js/Changeset");
 </pre>
 Lets require the Changeset Library. This code is still 99% from the old Etherpad
 <pre>
@@ -68,7 +68,7 @@ The ``opcode`` tells us the type of the operator. ``chars`` and ``lines`` is the
 
 An an example, The third operator adds one character with the attribute 0. It takes this one character out of the charBank you have seen above
 
-## APool
+## APool (Documentation deprecated)
 <pre>
 > var AttributePoolFactory = require("./utils/AttributePoolFactory");
 > var apool = AttributePoolFactory.createAttributePool();
