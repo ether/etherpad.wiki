@@ -45,7 +45,7 @@
 
 ### Not SSL Enabled
 
-·         http://board.net (including modules to paste images, video chat [click on user name], headlines, slideshow)
+·         http://board.net (including the following modules: upload and paste images, headlines, slideshow, comment, tables, insert signature, accept markdown, line numbers, show author on hover)
 
 ·         http://free.primarypad.com
 
