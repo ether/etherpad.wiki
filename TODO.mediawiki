@@ -50,7 +50,7 @@ The server.js should be cooperative when parsing the requests, I mean, a better 
 * Add teampads/private pads/pro pads, like in the original Etherpad (+1 scanferla, +1 flosse, +1 martindale, +1 JanCBorchardt, +1 cube, +1 micah, +1 spruce, +1 TinaJamPearl, +1 matlopes, +1 meredrica, +1 Gared, +1 mluto, +1 rasos, +1 nilstoedtmann).
 
 === miscellaneous ===
-* Robustness: the server shouldn't go down over a single error (+1 rspeer, +1 scanferla, +1 anarcat)
+* Robustness: the server shouldn't go down over a single error (+1 rspeer, +1 scanferla, +1 anarcat, -1 mblum14)
 
 === databases ===
 * PhpBB3 Connection/User Sync (+1 jcharaoui, +1 Maja88, +1 martindale)
