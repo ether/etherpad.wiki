@@ -43,6 +43,8 @@
 
 ·         https://etherpad.mozilla.org/
 
+·         https://pad.hashtagueule.fr/ (run by independent French blog Hashtagueule.fr team)
+
 ### Not SSL Enabled
 
 ·         http://board.net (including the following modules: upload and paste images, headlines, slideshow, comment, tables, insert signature, accept markdown, line numbers, show author on hover)
