@@ -1,20 +1,21 @@
 With systemd it is better not to use the run.sh but to let systemd run node directly:
 
 etherpad.service:
-[Unit]
-Description=Etherpad-lite, the collaborative editor.
-After=syslog.target network.target
 
-[Service]
-Type=simple
-User=etherpad
-Group=etherpad
-WorkingDirectory=/opt/etherpad
-ExecStart=/usr/bin/nodejs /opt/etherpad/node_modules/ep_etherpad-lite/node/server.js
-Restart=always
+    [Unit]
+    Description=Etherpad-lite, the collaborative editor.
+    After=syslog.target network.target
 
-[Install]
-WantedBy=multi-user.target
+    [Service]
+    Type=simple
+    User=etherpad
+    Group=etherpad
+    WorkingDirectory=/opt/etherpad
+    ExecStart=/usr/bin/nodejs /opt/etherpad/node_modules/ep_etherpad-lite/node/server.js
+    Restart=always
+
+    [Install]
+    WantedBy=multi-user.target
 
 So you have to have your etherpad Installation in /opt/etherpad and to add the system user and group etherpad.
 Obviously you can change the names and paths as needed.
