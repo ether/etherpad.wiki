@@ -12,3 +12,4 @@
 * [Plone](https://github.com/toutpt/collective.etherpad)
 * [Redmine](https://github.com/yourcelf/redmine_etherpad)
 * [Moodle](https://moodle.org/plugins/view/mod_etherpad)
+* [Discourse](https://github.com/fuerst/embed-etherpad-lite)
