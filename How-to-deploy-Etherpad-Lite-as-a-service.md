@@ -2,20 +2,22 @@ With systemd it is better not to use the run.sh but to let systemd run node dire
 
 etherpad.service:
 
-    [Unit]
-    Description=Etherpad-lite, the collaborative editor.
-    After=syslog.target network.target
+```ini
+[Unit]
+Description=Etherpad-lite, the collaborative editor.
+After=syslog.target network.target
 
-    [Service]
-    Type=simple
-    User=etherpad
-    Group=etherpad
-    WorkingDirectory=/opt/etherpad
-    ExecStart=/usr/bin/nodejs /opt/etherpad/node_modules/ep_etherpad-lite/node/server.js
-    Restart=always
+[Service]
+Type=simple
+User=etherpad
+Group=etherpad
+WorkingDirectory=/opt/etherpad
+ExecStart=/usr/bin/nodejs /opt/etherpad/node_modules/ep_etherpad-lite/node/server.js
+Restart=always
 
-    [Install]
-    WantedBy=multi-user.target
+[Install]
+WantedBy=multi-user.target
+```
 
 So you have to have your etherpad Installation in /opt/etherpad and to add the system user and group etherpad.
 Obviously you can change the names and paths as needed.
@@ -35,7 +37,7 @@ The output of etherpad is logged directly into the systemd journal.
 `adduser --system --home=/srv/etherpad-lite --group etherpad-lite`
 2. Ensure the etherpad-lite user has full access to the etherpad-lite source
 3. Create a new file etherpad-lite.service in /etc/systemd/system/
-```
+```ini
 [Unit]
 Description=etherpad-lite (real-time collaborative document editing)
 After=syslog.target network.target
@@ -197,7 +199,7 @@ Either use Preferences > Users and Accounts > + (then select User or Group) or u
 4. Copy following property list file as org.etherpad.etherpad-lite.plist to /Library/LaunchDaemons/. You might want to edit the paths and also configure the runSafe script in your git folder to ensure you get email notifications if there are problems with the applications
 5. Load into launchd: `sudo launchctl load /Library/LaunchDaemons/org.etherpad.etherpad-lite.plist`
 
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
@@ -241,7 +243,7 @@ Either use Preferences > Users and Accounts > + (then select User or Group) or u
 6. Enable it with `chkconfig etherpad-lite on`
 7. After a update the script "bin/run.sh" must be run once manual as root.
 
-```
+```bash
 #!/bin/bash
 # chkconfig: 2345 90 90
 # description: program_name
@@ -416,7 +418,7 @@ Feel free to provide better suggestions / improve this script.
 5. That's it! You should have a basic functioning script to start and stop Etherpad-Lite with. The commands are rc.d start etherpad-lite, rc.d stop etherpad-lite, and rc.d restart etherpad-lite.
 6. If you want Etherpad-Lite to start automatically at boot, place the string etherpad-lite in the DAEMONS section in /etc/rc.conf, like this: DAEMONS=(syslog-ng network netfs ntpd sshd crond httpd mysqld nginx etherpad-lite)
 
-```
+```sh
 #!/bin/sh
 
 . /etc/rc.conf
@@ -458,7 +460,7 @@ case "$1" in
 
 1. Create a user 'etherpad-lite'
 2. Copy this initscript into directory /etc/init.d
-```
+```shell
 #!/sbin/runscript
 # Copyright 1999-2012 Gentoo Foundation
 # Distributed under the terms of the GNU General Public License v2
@@ -484,7 +486,7 @@ stop() {
 3. **chmod 0755 /etc/init.d/etherpad-lite**
 
 4. Copy this File into Directory /etc/conf.d/ (Change as necessary)
-```
+```ini
 ETHERPATH="/local/etherpad-lite/"
 ARGS="node_modules/ep_etherpad-lite/node/server.js"
 ETHERLOG="${ETHERPATH}/log/error.log"
@@ -515,7 +517,7 @@ NODE="/usr/bin/node"
 7. Enable it with `chkconfig etherpad-lite on`
 8. start with `/etc/init.d/etherpad-lite start` or `rcetherpad-lite start`
 
-```
+```bash
 #!/bin/bash
 #
 #     Template LSB system startup script for example service etherpad-lite
@@ -657,7 +659,7 @@ rc_exit
 
 Create codepad.service in /usr/lib/systemd/system
 
-```
+```ini
 [Unit]
 Description=Run Etherpad-lite, the collaborative editor.
 After=syslog.target network.target
