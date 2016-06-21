@@ -144,6 +144,7 @@ To implement these configs place them in your Apache etc folder, usually /etc/ap
 	    RewriteCond %{REQUEST_URI} !^/ro/
 	    RewriteCond %{REQUEST_URI} !^/error/
 	    RewriteCond %{REQUEST_URI} !^/jserror
+	    RewriteCond %{REQUEST_URI} !^/redirect
     	    RewriteCond %{REQUEST_URI} !/favicon.ico
 	    RewriteCond %{REQUEST_URI} !/robots.txt
 	    RewriteRule ^/+(.+)$ https://etherpad.example.org/p/$1 [L]
@@ -436,6 +437,7 @@ server {
         rewrite ^/ro/(.*) /ro/$1 break;
         rewrite ^/error/(.*) /error/$1 break;
         rewrite ^/jserror(.*) /jserror$1 break;
+        rewrite ^/redirect(.*) /redirect$1 break;
         rewrite /favicon.ico /favicon.ico break;
         rewrite /robots.txt /robots.txt break;
         rewrite /(.*) /p/$1;
@@ -516,6 +518,7 @@ ProxyPass          ^/ep/(.*)$   http://etherpad.internal.example.org:9001/ep/$1
 ProxyPass          ^/api/(.*)$   http://etherpad.internal.example.org:9001/api/$1
 ProxyPass          ^/error/(.*)$   http://etherpad.internal.example.org:9001/error/$1
 ProxyPass          ^/jserror/(.*)$   http://etherpad.internal.example.org:9001/jserror/$1
+ProxyPass          ^/redirect(.*)$   http://etherpad.internal.example.org:9001/redirect$1
 ProxyPassReverse   /	http://etherpad.internal.example.org:9001/
 ```
 Save and close
