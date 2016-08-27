@@ -4,15 +4,8 @@
 3. Grant permissions to a new database account. Replace `<user>` and `<password>` with your own values. 
 ``grant CREATE,ALTER,SELECT,INSERT,UPDATE,DELETE on `etherpad-lite`.* to '<user>'@'localhost' identified by '<password>';``
 4. Leave the mysql client `exit`
-5. Edit settings.json in your Etherpad Lite root folder and change the database settings (if you have a non-default port configured for MySQL you will have to add the "port" setting).
+5. Edit settings.json in your Etherpad Lite root folder and change the database settings (if you have a non-default port configured for MySQL you will have to add the "port" setting). It is strongly encouraged to set the option "charset" to "utf8mb4".
 6. Run etherpad lite
-7. Exit etherpad-lite, connect again to mysql and run:
-
-``ALTER DATABASE `etherpad-lite` CHARACTER SET utf8mb4 COLLATE utf8mb4_bin;``
-
-``USE `etherpad-lite`;``
-
-``ALTER TABLE `store` CONVERT TO CHARACTER SET utf8mb4 COLLATE utf8mb4_bin;``
 
 ## Example MySQL Socket Config.
 ```
@@ -21,6 +14,7 @@
     "user"    : "user",
     "port"    : "/var/run/mysqld/mysqld.sock",
     "password": "secret",
-    "database": "database"
+    "database": "database",
+    "charset" : "utf8mb4"
 }
 ```
