@@ -1,4 +1,4 @@
-1. Connect to PostgreSQL by opening a command prompt and typing the following: `psql
+1. Connect to PostgreSQL by opening a command prompt and typing the following: `psql`
 2. Once logged in, issue the following command to create a new user :
 ``CREATE USER etherpad;̀``
 3. Configure a password for the created user. Replace `<password>` with your own value :
@@ -8,10 +8,10 @@
 5. Leave the mysql client `CTRL + D`
 6. Install `node-pg` :
 ``apt install node-pg``
-7. Edit settings.json in your Etherpad Lite root folder and change the database settings (if you have a non-default port configured for MySQL you will have to add the "port" setting). It is strongly encouraged to set the option "charset" to "utf8mb4". Depending on your PostgreSQL configuration, you will have to set the "host" key to "localhost".
+7. Edit settings.json in your Etherpad Lite root folder and change the database settings (if you have a non-default port configured for PostgreSQL you will have to add the "port" setting). It is strongly encouraged to set the option "charset" to "utf8mb4". Depending on your PostgreSQL configuration, you will have to set the "host" key to "localhost".
 6. Run etherpad lite
 
-## Example MySQL Socket Config.
+## Example PostgreSQL Socket Config.
 ```
 "dbType" : "postgres",
 "dbSettings" : {
