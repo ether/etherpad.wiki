@@ -6,7 +6,7 @@
 4. Create a new database which belongs to the new user :
 ``CREATE DATABASE etherpad OWNER etherpad;``
 5. Leave the mysql client `CTRL + D`
-6. Install `node-pg̀` :
+6. Install `node-pg` :
 ``apt install node-pg``
 7. Edit settings.json in your Etherpad Lite root folder and change the database settings (if you have a non-default port configured for MySQL you will have to add the "port" setting). It is strongly encouraged to set the option "charset" to "utf8mb4". Depending on your PostgreSQL configuration, you will have to set the "host" key to "localhost".
 6. Run etherpad lite
