@@ -45,6 +45,10 @@
 
 ·         https://pad.hashtagueule.fr/ (run by independent French blog Hashtagueule.fr team)
 
+·         https://pad.hashtagueule.fr/ (run by independent French blog Hashtagueule.fr team)
+
+·         [https://my-demo.cloudron.me/#/appstore/org.etherpad.cloudronapp](Cloudron demo server). Get Etherpad on your own server at [Cloudron.io](https://cloudron.io).
+
 ### Not SSL Enabled
 
 ·         http://board.net (including the following modules: upload and paste images, headlines, slideshow, comment, tables, insert signature, accept markdown, line numbers, show author on hover)
