@@ -70,7 +70,7 @@ This must be an ordinary npm [package file](http://npmjs.org/doc/json.html), des
   "author": "USERNAME (REAL NAME) <MAIL@EXAMPLE.COM>",
   "contributors": [],
   "dependencies": {"MODULE": "0.3.20"},
-  "peerDependencies": "ep_etherpad_lite":">=1.5.1",
+  "peerDependencies": {"ep_etherpad_lite":">=1.5.1"},
   "engines": { "node": ">= 0.6.0"}
 }
 ```
