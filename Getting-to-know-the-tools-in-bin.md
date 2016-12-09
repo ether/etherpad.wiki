@@ -12,7 +12,7 @@ Builds a dpkg debian .deb file from the source (must be run on a debby based dis
 Builds a Windows .zip file of Etherpad.  Example..
 ``bin/buildForWindows.sh``
 
-# checkpad.sh
+# checkpad.js
 Checks to see if a pad is currupt.  Example..
 ``bin/checkPad.js test``
 Will test the pad with the padID "Test".  It will display an error if it finds a fault..
