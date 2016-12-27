@@ -11,6 +11,8 @@
 
 ·         https://etherpad.wikimedia.org
 
+·         https://board.net (including the following modules: upload and paste images, headlines, run as slideshow, comment, insert signature, markdown, line numbers, show author on hover) run by NGO http://www.fairkom.eu/en/fair-cloud[fairkom.eu]
+
 ·         https://pad.riseup.net/ (Tor exit enclave and hidden service, pads removed after 30 days of inactivity)
 
 ·         https://demo.sandstorm.io/appdemo/h37dm17aa89yrd8zuqpdn36p6zntumtv08fjpu8a8zrte7q1cn60[https://demo.sandstorm.io/] (Sandstorm demo server -- pads removed after 1 hour) or https://sandstorm.io/apps/[run Etherpad on your own Sandstorm server]
@@ -50,8 +52,6 @@
 ·         https://my-demo.cloudron.me/#/appstore/org.etherpad.cloudronapp[Cloudron demo server] (username: cloudron password: cloudron). Get Etherpad on your own server at https://cloudron.io[Cloudron.io].
 
 ### Not SSL Enabled
-
-·         http://board.net (including the following modules: upload and paste images, headlines, slideshow, comment, tables, insert signature, accept markdown, line numbers, show author on hover)
 
 ·         http://free.primarypad.com
 
