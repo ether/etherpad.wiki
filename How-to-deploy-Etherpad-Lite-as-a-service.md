@@ -254,9 +254,9 @@ Either use Preferences > Users and Accounts > + (then select User or Group) or u
 # Default-Stop: 0 1 6# Description: Start the program
 ### END INIT INFO
 
-START_CMD="/home/etherpad-lite-dev/bin/run.sh > /var/log/etherpad.log 2>&1 &"
+START_CMD="/home/etherpad-lite-dev/bin/safeRun.sh > /var/log/etherpad.log 2>&1 &"
 NAME="etherpad"
-PGREP_STRING="/home/etherpad-lite-dev/bin/run.sh"
+PGREP_STRING="/home/etherpad-lite-dev/bin/safeRun.sh"
 PGREP_NODE_STRING="node /home/etherpad-lite-dev/node_modules/ep_etherpad-lite/node/server.js"
 PID_FILE="/var/run/etherpad/etherpad-dev.pid"
 USER="etherpad-lite"
