@@ -18,6 +18,7 @@
 * https://piratenpad.de
 * https://text.allmende.io/
 * https://beta.publishwith.me
+* http://pad.tn/
 
 ## Not SSL Enabled
 * http://notas.dados.gov.br
@@ -27,7 +28,6 @@
 * http://pad.openerp.com
 * http://pad.planka.nu/
 * http://qikpad.co.uk/
-* http://pad.tn/
 * http://etherpad.brownbag.me/
 * http://lite.framapad.org
 * http://padeiro.hi.ato.br (abiword/import-export enabled; plugins: authornames, monospace_default, linkify, headings, signature; behind reverse-proxy with no ip logging)
