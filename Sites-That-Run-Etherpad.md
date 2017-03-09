@@ -18,7 +18,7 @@
 * https://piratenpad.de
 * https://text.allmende.io/
 * https://beta.publishwith.me
-* http://pad.tn/
+* https://pad.tn/
 
 ## Not SSL Enabled
 * http://notas.dados.gov.br
