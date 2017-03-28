@@ -51,6 +51,8 @@
 
 ·         https://my-demo.cloudron.me/#/appstore/org.etherpad.cloudronapp[Cloudron demo server] (username: cloudron password: cloudron). Get Etherpad on your own server at https://cloudron.io[Cloudron.io].
 
+·         https://pad.aquilenet.fr
+
 ### Not SSL Enabled
 
 ·         http://free.primarypad.com
