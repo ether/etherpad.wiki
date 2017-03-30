@@ -68,3 +68,9 @@ API Version support 1.x
 [Source](https://github.com/r15ch13/EtherpadLiteDotNet)
 
 Version support Unknown
+
+## Go
+
+[Source](https://github.com/FabianWe/etherpadlite-golang)
+
+API Version support 1.2.13
