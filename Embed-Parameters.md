@@ -20,6 +20,7 @@ The above code will hide the chat AND the line numbers.
 * `noColors` : false/true
 * `alwaysShowChat` : false/true
 * `chatAndUsers` : false/true
+* `lang` : string (example: "lang=ar" translates the interface into Arabic, default: "lang=en")
 
 showChat false will disable access to chat
 alwaysShowChat will show the chat full size on the page.
