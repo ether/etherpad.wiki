@@ -57,7 +57,7 @@ WantedBy=multi-user.target
 NB: might need to change "/srv/etherpad-lite/bin/run.sh" with "/bin/sh /srv/etherpad-lite/bin/run.sh" according to configuration
 
 
-##Ubuntu 10.04, Debian 6 (sysvinit)
+## Ubuntu 10.04, Debian 6 (sysvinit)
 
 1. Create a user called etherpad-lite: `adduser etherpad-lite --system --group --home /var/etherpad`
 2. Setup a log folder for the service 
