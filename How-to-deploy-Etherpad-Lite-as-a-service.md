@@ -55,6 +55,8 @@ WantedBy=multi-user.target
 4. Run `systemctl enable etherpad-lite` to enable the service on boot.
 5. Run `systemctl start etherpad-lite` to start the service.
 NB: might need to change "/srv/etherpad-lite/bin/run.sh" with "/bin/sh /srv/etherpad-lite/bin/run.sh" according to configuration
+
+
 ##Ubuntu 10.04, Debian 6 (sysvinit)
 
 1. Create a user called etherpad-lite: `adduser etherpad-lite --system --group --home /var/etherpad`
