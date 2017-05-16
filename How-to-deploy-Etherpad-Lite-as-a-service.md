@@ -152,7 +152,7 @@ esac
 exit 0
 ```
 
-##Ubuntu 10.04 (upstart)
+## Ubuntu 10.04 (upstart)
 1. Create a user called etherpad-lite
 2. Create a log folder for the service /var/log/etherpad-lite
 3. Ensure the etherpad-lite user have full access to the log and the git folder
@@ -189,7 +189,7 @@ script
 end script
 ```
 
-##Mac OS-X (launchd)
+## Mac OS-X (launchd)
 
 1. Create a user called etherpad-lite
 Either use Preferences > Users and Accounts > + (then select User or Group) or use the following commands:
@@ -229,7 +229,7 @@ Either use Preferences > Users and Accounts > + (then select User or Group) or u
 </plist>
 ```
 
-##Windows (nssm)
+## Windows (nssm)
 
 1. Download and extract [nssm](https://iain.cx/src/nssm/), the non-sucking service manager. This application allows you to host an executable as a Windows service.  Put the nssm binary into a folder that is set in your PATH IE \windows\system32
 2. Install the service: `nssm.exe install etherpad C:\etherpad-location\start.bat`. Nssm creates the service under the Local System account, so you might want to consider changing this afterwards.  You will need to be running command prompt as the administrator to do this.
