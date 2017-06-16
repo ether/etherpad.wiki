@@ -47,26 +47,42 @@ General Apache security advice [added 2011-11-26]:<br/>
 Apache users should carefully check their version, and generally check their conf files for a potential security issue as described in http://www.h-online.com/open/news/item/Apache-patch-patches-poorly-1385107.html which could allow access to internal systems if the reverse proxy rules are configured incorrectly. The following configuration appears to be correct and safe, as the proxy statements ends with 
 a closing "/".
 
-To implement these configs place them in your Apache etc folder, usually /etc/apache2/sites-enabled/ -- If this new to you then you should read up on Apache virtual hosts and configuration.
+To implement these configs place them in your Apache configuration folder, usually /etc/httpd/conf/ -- If this is new to you then you should read up on Apache virtual hosts and configuration.
 
 ### Very basic rewrite
 ```Apache
 <VirtualHost *:80>
-  LoadModule  proxy_module         /usr/lib/apache2/modules/mod_proxy.so
-  LoadModule  proxy_http_module    /usr/lib/apache2/modules/mod_proxy_http.so
-  LoadModule  headers_module       /usr/lib/apache2/modules/mod_headers.so
-  LoadModule  deflate_module       /usr/lib/apache2/modules/mod_deflate.so
-  ProxyVia On
-  ProxyRequests Off
-  ProxyPass / http://localhost:9001/
-  ProxyPassReverse / http://localhost:9001/
-  ProxyPreserveHost on
-  <Proxy *>
-    Options FollowSymLinks MultiViews
-    AllowOverride All
-    Order allow,deny
-    allow from all
-  </Proxy>
+    ServerName etherpad.domain.org
+
+    # These LoadModule directives could be found commented out in the httpd.conf file
+    # It's probably best to un-comment them there. Apache will give a warning if they are present twice.
+    LoadModule  proxy_module         /usr/lib/apache2/modules/mod_proxy.so
+    LoadModule  proxy_http_module    /usr/lib/apache2/modules/mod_proxy_http.so
+    LoadModule  headers_module       /usr/lib/apache2/modules/mod_headers.so
+    LoadModule  deflate_module       /usr/lib/apache2/modules/mod_deflate.so
+    
+    ProxyVia On
+    ProxyRequests Off
+    ProxyPreserveHost on
+    
+    <Location />
+        ProxyPass http://localhost:9001/ retry=0 timeout=30
+        ProxyPassReverse http://localhost:9001/
+    </Location>
+    <Location /socket.io>
+        RewriteEngine On
+        RewriteCond %{QUERY_STRING} transport=websocket    [NC]
+        RewriteRule /(.*) ws://localhost:9001/socket.io/$1 [P,L]
+        ProxyPass http://localhost:9001/socket.io retry=0 timeout=30
+        ProxyPassReverse http://localhost:9001/socket.io
+    </Location>
+
+    <Proxy *>
+      Options FollowSymLinks MultiViews
+      AllowOverride All
+      Order allow,deny
+      allow from all
+    </Proxy>
 </VirtualHost>
 ```
 
@@ -74,139 +90,89 @@ To implement these configs place them in your Apache etc folder, usually /etc/ap
 ```Apache
 <IfModule mod_ssl.c>
     <VirtualHost *:443>
-        ServerAdmin support@example.org
-        ServerName etherpad.example.org
-        ServerSignature Off
-        CustomLog /var/log/apache2/etherpad_access.log combined
-        ErrorLog /var/log/apache2/etherpad_error.log
-        ErrorLog syslog:local2
+        ServerName etherpad.domain.org
+
+        # SSL configuration
+        SSLEngine on
+        # If you hold wildcard certificates for your domain the next two lines are not necessary.
+        # However letsencypt for instance does not offer those so you need a certificate for
+        # each sub-domain, and so for each VirtualHost.
+        SSLCertificateFile "/path/to/etherpad.domain.org/certificate.pem"
+        SSLCertificateKeyFile "/path/to/etherpad.domain.org/privatekey.pem"
+        
+        ProxyVia On
+        ProxyRequests Off
+        ProxyPreserveHost on    
 
         <Location />
             AuthType Basic
-            AuthName "Welcome to the example.org Etherpad"
+            AuthName "Welcome to the domain.org Etherpad"
             AuthUserFile /path/to/svn.passwd
             AuthGroupFile /path/to/svn.group
             Require group etherpad
+            ProxyPass http://localhost:9001/ retry=0 timeout=30
+            ProxyPassReverse http://localhost:9001/
         </Location>
-
-        <IfModule mod_proxy.c>
-            ProxyVia On
-            ProxyRequests Off
-            ProxyPass / http://etherpad.internal.example.org:9001/
-            ProxyPassReverse / http://etherpad.internal.example.org:9001/
-            ProxyPreserveHost on
-            <Proxy *>
-                Options FollowSymLinks MultiViews
-                AllowOverride All
-                Order allow,deny
-                allow from all
-            </Proxy>
-        </IfModule>
+        <Location /socket.io>
+            # This is needed to handle the websocket transport through the proxy, since
+            # etherpad does not use a specific sub-folder, such as /ws/ to handle this kind of traffic.
+            # Taken from https://github.com/ether/etherpad-lite/issues/2318#issuecomment-63548542
+            # Thanks to beaugunderson for the semantics
+            RewriteEngine On
+            RewriteCond %{QUERY_STRING} transport=websocket    [NC]
+            RewriteRule /(.*) ws://localhost:9001/socket.io/$1 [P,L]
+            ProxyPass http://localhost:9001/socket.io retry=0 timeout=30
+            ProxyPassReverse http://localhost:9001/socket.io
+        </Location>
+        
+        <Proxy *>
+            Options FollowSymLinks MultiViews
+            AllowOverride All
+            Order allow,deny
+            allow from all
+        </Proxy>
     </VirtualHost>
 </IfModule>
 ```
 
-### With SSL enabled, requiring authentication and allowing nice urls
-```apache
-<IfModule mod_ssl.c>
-    <VirtualHost *:443>
-        ServerAdmin support@example.org
-        ServerName etherpad.example.org
-        ServerSignature Off
-        CustomLog /var/log/apache2/etherpad_access.log combined
-        ErrorLog /var/log/apache2/etherpad_error.log
-        ErrorLog syslog:local2
-
-        <Location />
-            AuthType Basic
-            AuthName "Welcome to the example.org Etherpad"
-            AuthUserFile /path/to/svn.passwd
-            AuthGroupFile /path/to/svn.group
-            Require group etherpad
-        </Location>
-
-        <IfModule mod_proxy.c>
-            # the following allows "nice" urls such as https://etherpad.example.org/padname
-            # But, some users reported issues with this
-	    RewriteEngine On
-	    RewriteRule /p/*$ https://etherpad.example.org/ [NC,L]
-	    RewriteCond %{REQUEST_URI} !^/locales/
-	    RewriteCond %{REQUEST_URI} !^/locales.json
-	    RewriteCond %{REQUEST_URI} !^/admin
-	    RewriteCond %{REQUEST_URI} !^/p/
-	    RewriteCond %{REQUEST_URI} !^/static/
-	    RewriteCond %{REQUEST_URI} !^/pluginfw/
-	    RewriteCond %{REQUEST_URI} !^/javascripts/
-	    RewriteCond %{REQUEST_URI} !^/socket.io/
-	    RewriteCond %{REQUEST_URI} !^/ep/
-	    RewriteCond %{REQUEST_URI} !^/minified/
-	    RewriteCond %{REQUEST_URI} !^/api/
-	    RewriteCond %{REQUEST_URI} !^/ro/
-	    RewriteCond %{REQUEST_URI} !^/error/
-	    RewriteCond %{REQUEST_URI} !^/jserror
-	    RewriteCond %{REQUEST_URI} !^/redirect
-    	    RewriteCond %{REQUEST_URI} !/favicon.ico
-	    RewriteCond %{REQUEST_URI} !/robots.txt
-	    RewriteRule ^/+(.+)$ https://etherpad.example.org/p/$1 [L]
-
-            ProxyVia On
-            ProxyRequests Off
-            ProxyPass / http://etherpad.internal.example.org:9001/
-            ProxyPassReverse / http://etherpad.internal.example.org:9001/
-            ProxyPreserveHost on
-            <Proxy *>
-                Options FollowSymLinks MultiViews
-                AllowOverride All
-                Order allow,deny
-                allow from all
-            </Proxy>
-        </IfModule>
-    </VirtualHost>
-</IfModule>
+### Add this to allow nice urls, such as "https://etherpad.example.org/padname"
+```Apache
+RewriteEngine On
+RewriteRule /p/*$ https://etherpad.example.org/ [NC,L]
+RewriteCond %{REQUEST_URI} !^/locales/
+RewriteCond %{REQUEST_URI} !^/locales.json
+RewriteCond %{REQUEST_URI} !^/admin
+RewriteCond %{REQUEST_URI} !^/p/
+RewriteCond %{REQUEST_URI} !^/static/
+RewriteCond %{REQUEST_URI} !^/pluginfw/
+RewriteCond %{REQUEST_URI} !^/javascripts/
+RewriteCond %{REQUEST_URI} !^/socket.io/
+RewriteCond %{REQUEST_URI} !^/ep/
+RewriteCond %{REQUEST_URI} !^/minified/
+RewriteCond %{REQUEST_URI} !^/api/
+RewriteCond %{REQUEST_URI} !^/ro/
+RewriteCond %{REQUEST_URI} !^/error/
+RewriteCond %{REQUEST_URI} !^/jserror
+RewriteCond %{REQUEST_URI} !^/redirect
+RewriteCond %{REQUEST_URI} !/favicon.ico
+RewriteCond %{REQUEST_URI} !/robots.txt
+RewriteRule ^/+(.+)$ https://etherpad.example.org/p/$1 [L]
 ```
-#### Plugins
 
-In case you are using plugins, don't forget to add the RewriteCond needed for each one that use new link access.
-
-Some exemples (not an exhaustive list. Check your apache logs in case of problems with a plugin):
+In case you are using plugins, don't forget to add to this list the RewriteCond needed for each one that use new link access. Some examples (not an exhaustive list. Check your apache logs in case of problems with a plugin):
 * ep_list_pads plugin:
 ```
-	    RewriteCond %{REQUEST_URI} !^/list/
-	    RewriteCond %{REQUEST_URI} !^/public/
+RewriteCond %{REQUEST_URI} !^/list/
+RewriteCond %{REQUEST_URI} !^/public/
 ```
 * ep_historicalsearch plugin:
 ```
-	    RewriteCond %{REQUEST_URI} !^/historicalSearch
+RewriteCond %{REQUEST_URI} !^/historicalSearch
 ```
 * ep_fileupload plugin:
 ```
-	    RewriteCond %{REQUEST_URI} !^/fileUpload/
-	    RewriteCond %{REQUEST_URI} !^/up/
-```
-
-### Totally insecure, but simple
-
-Probably bad to use this on production servers, but it works!
-
-```apache
-    Redirect /pad /pad/
-
-    LoadModule  proxy_module         /usr/lib/apache2/modules/mod_proxy.so  
-    LoadModule  proxy_http_module    /usr/lib/apache2/modules/mod_proxy_http.so
-    LoadModule  headers_module       /usr/lib/apache2/modules/mod_headers.so
-    LoadModule  deflate_module       /usr/lib/apache2/modules/mod_deflate.so
-
-    ProxyVia On
-    ProxyRequests Off
-    ProxyPass /pad/ http://localhost:9001/
-    ProxyPassReverse /pad/ http://localhost:9001/
-    ProxyPreserveHost on
-    <Proxy *>
-        Options FollowSymLinks MultiViews
-        AllowOverride All
-        Order allow,deny
-        allow from all
-    </Proxy>
+RewriteCond %{REQUEST_URI} !^/fileUpload/
+RewriteCond %{REQUEST_URI} !^/up/
 ```
 
 ## Mac OS-X Lion Server webapp
