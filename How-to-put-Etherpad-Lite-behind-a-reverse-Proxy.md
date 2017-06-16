@@ -48,18 +48,12 @@ Apache users should carefully check their version, and generally check their con
 a closing "/".
 
 To implement these configs place them in your Apache configuration folder, usually /etc/httpd/conf/ -- If this is new to you then you should read up on Apache virtual hosts and configuration.
+You will need to activate (maybe after having installed) the **mod_proxy**, **mod_proxy_http**, **mod_headers**, **mod_deflate** and **mod_rewrite** Apache modules.
 
 ### Very basic rewrite
 ```Apache
 <VirtualHost *:80>
     ServerName etherpad.domain.org
-
-    # These LoadModule directives could be found commented out in the httpd.conf file
-    # It's probably best to un-comment them there. Apache will give a warning if they are present twice.
-    LoadModule  proxy_module         /usr/lib/apache2/modules/mod_proxy.so
-    LoadModule  proxy_http_module    /usr/lib/apache2/modules/mod_proxy_http.so
-    LoadModule  headers_module       /usr/lib/apache2/modules/mod_headers.so
-    LoadModule  deflate_module       /usr/lib/apache2/modules/mod_deflate.so
     
     ProxyVia On
     ProxyRequests Off
@@ -70,6 +64,10 @@ To implement these configs place them in your Apache configuration folder, usual
         ProxyPassReverse http://localhost:9001/
     </Location>
     <Location /socket.io>
+        # This is needed to handle the websocket transport through the proxy, since
+        # etherpad does not use a specific sub-folder, such as /ws/ to handle this kind of traffic.
+        # Taken from https://github.com/ether/etherpad-lite/issues/2318#issuecomment-63548542
+        # Thanks to beaugunderson for the semantics
         RewriteEngine On
         RewriteCond %{QUERY_STRING} transport=websocket    [NC]
         RewriteRule /(.*) ws://localhost:9001/socket.io/$1 [P,L]
@@ -95,8 +93,6 @@ To implement these configs place them in your Apache configuration folder, usual
         # SSL configuration
         SSLEngine on
         # If you hold wildcard certificates for your domain the next two lines are not necessary.
-        # However letsencypt for instance does not offer those so you need a certificate for
-        # each sub-domain, and so for each VirtualHost.
         SSLCertificateFile "/path/to/etherpad.domain.org/certificate.pem"
         SSLCertificateKeyFile "/path/to/etherpad.domain.org/privatekey.pem"
         
