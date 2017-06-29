@@ -89,4 +89,4 @@ ssh-keygen -lf /etc/ssh/ssh_host_rsa_key.pub
 
 ### references
 * [Creating Certificate Authorities and self-signed SSL certificates](http://web.archive.org/web/20110704035103/http://www.tc.umn.edu/~brams006/selfsign.html) if you want to know everything about CA and self-signed SSL certificates.
-* [Creating key and crt files for the existing certificates] (https://support.globalsign.com/customer/portal/articles/1353601).
+* Creating the key and crt files for the existing certificates: https://support.globalsign.com/customer/portal/articles/1353601 .
