@@ -43,7 +43,7 @@ The server.js should be cooperative when parsing the requests, I mean, a better 
 * add a basic spell checker (-1 TinaJamPearl, -1 anarcat) -- see ep_spellcheck
 * add a shortcut function, e.g. a set of pre-programmed abbreviations which gets expanded as you type
 
-=== authentication, authorisation, security, user adminstration, multi-user issues ===
+=== authentication, authorisation, security, user administration, multi-user issues ===
 * detect "REMOTE_USER" detected in the server.js - when it is available after a user authentication (Basic or negotiated, i.e. Kerberos) (+1 spicewiesel,+1 schinken, +1 aperezdc, +1 anarcat)
 * External authentication for users (i.e. connect to ldap, oauth, OpenID etc) (+1 sdague, +1 wikinaut +1 matlopes, -1 anarcat - see above instead, imap +1 rasos, +1 LDAP tilllt)
 * Password protected / encrypted pads (+1 0ip, +1 jcharaoui, +1 flosse, +1 MyPixelsOnYourScreen, +1 erucolindo, +1 micah, +1 wikinaut, +1 nodiscc, +1 snaut, +1 spruce, +1 TinaJamPearl, +1 matlopes, +1 anarcat - with the above, only need proper authorization, +1 nilstoedtmann) -- see settings.json
