@@ -13,6 +13,6 @@ Optimizing Etherpad is easy.
 
 1. If you run MySQL, switch your database to use MyISAM instead of InnoDB.  https://github.com/ether/etherpad-lite/wiki/Converting-from-InnoDB-to-MyISAM
 
-1. If you have a lot of plugins install, reflect on why you need so many..
+1. If you have a lot of plugins installed, reflect on why you need so many..
 
-1. Your plugin functionalighty might not require a plugin, for example always showing chat doesn't require a plugin, you can use a parameter in your URL to do this.  See: https://github.com/ether/etherpad-lite/wiki/Embed-Parameters
+1. Your plugin functionality might not require a plugin, for example always showing chat doesn't require a plugin, you can use a parameter in your URL to do this.  See: https://github.com/ether/etherpad-lite/wiki/Embed-Parameters
