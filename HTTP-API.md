@@ -85,7 +85,7 @@ Responses are valid JSON in the following format:
   * **2** internal error
   * **3** no such function
   * **4** no or wrong API Key
-* **message** a status message. Its ok if everything is fine, else it contains an error message
+* **message** a status message. It's ok if everything is fine, else it contains an error message
 * **data** the payload
 
 ## Overview
@@ -197,7 +197,7 @@ Pad content can be updated and retrieved through the API
   * `{code: 1, message:"padID does not exist", data: null}`
 
 ## Pad
-Group pads are normal pads, but with the name schema GROUPID$PADNAME. A security manager controls access of them and its forbidden for normal pads to include a $ in the name. 
+Group pads are normal pads, but with the name schema GROUPID$PADNAME. A security manager controls access of them and it's forbidden for normal pads to include a $ in the name. 
 
 * **createPad(padID [, text])** creates a new (non-group) pad.  Note that if you need to create a group Pad, you should call **createGroupPad**.<br><br>*Example returns:*
   * `{code: 0, message:"ok", data: null}`
