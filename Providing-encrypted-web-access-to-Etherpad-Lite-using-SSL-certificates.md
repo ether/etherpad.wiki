@@ -12,16 +12,16 @@ By default, Etherpad Lite runs via http:// which is **unsecure** in many respect
 
 But there is hope.
 
-As a server admin you can set up your Etherpad Lite to use the **native https** server part of **Node** and **Express** framework in a fully secure way. There is no need for using an additional Apache or Nginx server or proxy.
+As a server admin you can set up your Etherpad Lite to use the **native https** server part of **Node** and **Express** framework in a fully secure way. There is no need for using [an additional Apache or Nginx server or proxy](https://github.com/ether/etherpad-lite/wiki/How-to-put-Etherpad-Lite-behind-a-reverse-Proxy).
 
-The following description for **Linux** assume that you want to 
+The following description for **Linux** assumes that you want to 
 * generate **self-signed** keys
 * which are valid for **9000** days. 
 
 If you want to have your key signed by an approved Certificate Authority (CA), it's getting a bit more difficult and you often need to pay yearly.
-However there are several CAs which also offer free certificates which are also accepted by all mayor browser. Namely this are [StartSSL](https://www.startssl.com/) (offers uncommercial certs valid for one year), [WoSign](https://buy.wosign.com/free/#apply) - a Chinese CA, which offers certs valid up to three years and the new service [Let's Encrypt](https://letsencrypt.org/), which not only offers free certificates, but also makes it possible to completely automate the process of renewal and getting a certificate in a very simple way. If you want to use Let's Encrypt you just need to install a Python script [and enter some commands](https://letsencrypt.org/howitworks/). For all other CAs you currently have to follow the steps below.
+However there are several CAs which also offer free certificates which are also accepted by all major browsers. Namely this are [StartSSL](https://www.startssl.com/) (offers uncommercial certs valid for one year), [WoSign](https://buy.wosign.com/free/#apply) - a Chinese CA, which offers certs valid up to three years and the new service [Let's Encrypt](https://letsencrypt.org/), which not only offers free certificates, but also makes it possible to completely automate the process of renewal and getting a certificate in a very simple way. If you want to use Let's Encrypt you just need to install a Python script [and enter some commands](https://letsencrypt.org/howitworks/). For all other CAs you currently have to follow the steps below.
 
-Some intermediate files will be generated but not explained here, too keep it concise. Read the page in "References" if you are curious what they are for.
+Some intermediate files will be generated but not explained here, too keep it concise. Read the pages in "References" if you are curious what they are for.
 
 
 * uncomment the SSL section in the settings.json of your EPL installation
@@ -71,7 +71,7 @@ rm own-ca.crt
 ```
 * restart your EPL server
 
-### general SSL risk: "man in the middle" (MITM) attack
+### General SSL risk: "man in the middle" (MITM) attack
 An important thing is to tell users what a "fingerprint of the server key" is and how they can check whether the received fingerprint in the current browser connection matches the correct server fingerprint. (Details will be added later, I just wanted to mention it.)
 
 ### [Checking fingerprints of public keys](https://docs.astro.columbia.edu/wiki/fingerprint)
@@ -87,7 +87,7 @@ The fingerprint of the server key of the local machine can be printed by using
 ssh-keygen -lf /etc/ssh/ssh_host_rsa_key.pub
 ```
 
-### references
+### References
 * [Creating Certificate Authorities and self-signed SSL certificates](http://web.archive.org/web/20110704035103/http://www.tc.umn.edu/~brams006/selfsign.html) if you want to know everything about CA and self-signed SSL certificates.
 * Creating the key and crt files for the existing certificates: https://support.globalsign.com/customer/portal/articles/1353601 .
 * Openssl for Windows (32-bit and 64-bit): https://slproweb.com/products/Win32OpenSSL.html
