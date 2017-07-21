@@ -29,7 +29,7 @@ That's up to the community to decide. We believe Etherpad Lite solves a lot of t
 Both var/dirty.db and MySQL grow quickly. Production instances should use MySQL or some mature database storage mechanism. Dirty.db is not really designed for production and is just included so you can easily get started with Etherpad Lite. Etherpad Lite has no automated database pruning (removal of older revisions) mechanism.
 
 ### How can I view all existing pads and delete certain pads from my set of pads?
-You should use the [API](https://github.com/ether/etherpad-lite/wiki/HTTP-API) to delete certain pads from your set of pads.
+You should use the [API](https://github.com/ether/etherpad-lite/wiki/HTTP-API) to delete certain pads from your set of pads. Alternatively, you can install and use the ep_adminpads plugin, and view and delete pads from `/admin/pads`.
 
 ### Is there an administration web page where I can send API commands to manage my Etherpad Lite online?
 A simple jQuery- and EP-API-powered example framework in the git repository which can fire API calls would be a nice-to-have and a solution for pad deletion and pad password protection. Filed as improvement bug [192](https://github.com/ether/etherpad-lite/issues/192).
@@ -65,4 +65,4 @@ This is currently a feature request: https://github.com/ether/etherpad-lite/issu
 ```
 
 ### How is the changeset constructed from what I edit on the pad?
-See PDF files in the [documentation folder](https://github.com/ether/etherpad-lite/tree/master/doc/easysync) .
+See PDF files in the [documentation folder](https://github.com/ether/etherpad-lite/tree/master/doc/easysync).
