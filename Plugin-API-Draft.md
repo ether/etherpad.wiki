@@ -134,9 +134,8 @@ plugin.init = function(on) {
 * How to ensure that a plugin works with a specific version of etherpad lite?
 * How to enable plugins? Live via an admin interface or in a config file?
 * How can we detect plugins that are jamming up async due to dropped callbacks?
-* We need to find a way to get a list of all etherpad lite plugins in
-the npm registry.
-* We need some way so etherpad lite can find the the installed plugins. 
+* We need to find a way to get a list of all etherpad lite plugins in the npm registry.
+* We need some way for etherpad lite to find the installed plugins. 
 * Some plugins will need configs
 * Lots of references to static/js/plugins.js, but it's not obvious (to jhollinger) if they do anything
 * Should there be async as well as sync Hooks?
