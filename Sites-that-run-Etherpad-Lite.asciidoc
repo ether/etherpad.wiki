@@ -29,15 +29,13 @@
 
 ·         https://pad.secure-pass.net/ (secure pad, SecurePass account needed, open free on www.secure-pass.net/open)
 
-·         https://hub.pogoapp.com/demo/etherpad - fork your own, or use demo here: https://etherpad-demo.pogoapp.io/
-
 ·         https://notes.typo3.org/
 
 ·         https://etherpad.net/
 
 ·         https://framapad.org/ (run by french NGO Framasoft)
 
-·         https://pad.ouvaton.coop/
+·         https://pad.ouvaton.coop/ (pads removed after 400 days of inactivity)
 
 ·         https://pad.systemli.org/ (pads removed after 30 days of inactivity)
 
@@ -47,27 +45,23 @@
 
 ·         https://pad.hashtagueule.fr/ (run by independent French blog Hashtagueule.fr team)
 
-·         https://pad.hashtagueule.fr/ (run by independent French blog Hashtagueule.fr team)
-
 ·         https://my-demo.cloudron.me/#/appstore/org.etherpad.cloudronapp[Cloudron demo server] (username: cloudron password: cloudron). Get Etherpad on your own server at https://cloudron.io[Cloudron.io].
 
 ·         https://pad.aquilenet.fr (French non profit ISP member of FFDN.org)
 
-### Not SSL Enabled
+·         https://free.primarypad.com
 
-·         http://free.primarypad.com
+### Out of date or currently broken instances (WARNING MAY CONTAIN SECURITY ISSUES)
 
-·         http://etherpad-demo.pogoapp.io
+·         https://hub.pogoapp.com/demo/etherpad - fork your own, or use demo here: https://etherpad-demo.pogoapp.io/
 
 ·         http://bx3vpejrfhvgys67.onion (Tor hidden service)
-
-### Out of date instances (WARNING MAY CONTAIN SECURITY ISSUES)
 
 ·         https://piratepad.ca
 
 ·         https://pad.systemli.org/ (pads removed after 30 days of inactivity)
 
-·         http://pad.fnordig.de/
+·         https://pad.fnordig.de/
 
 ·         https://tihlde.org/etherpad/
 
@@ -81,14 +75,14 @@
 
 ·         http://piratepad.be
 
-·         http://pad.openerp.com
+·         https://pad.odoo.com/
 
-·         http://pad.planka.nu/
+·         https://pad.planka.nu/
 
 ·         http://pad.tn/
 
 ·         http://etherpad.brownbag.me/
 
-·         http://pad.hdc.pw/ (Email-Notification,SSL coming next, running in Austria)
+·         http://pad.hdc.pw/ (Email-Notification, SSL coming next, running in Austria)
 
 ·         http://pad.op99.org
