@@ -1,4 +1,4 @@
-Important Note: Before you get started you might want to use [development settings](https://github.com/ether/etherpad-lite/wiki/Example-Development-Settings.JSON) else your changes wont appear!
+Important Note: Before you get started you might want to use [development settings](https://github.com/ether/etherpad-lite/wiki/Example-Development-Settings.JSON) else your changes won't appear!
 
 
 ## tl;dr
