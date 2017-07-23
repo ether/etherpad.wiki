@@ -7,7 +7,7 @@
 5. Create a new entry in the changelog, documenting all changes.
 6. Push `release/x.x.x` to github
 7. Open a pull request from `release/x.x.x` to `master`
-8. Once the pull request is merged into master, tag the the merge commit with `x.x.x`
+8. Once the pull request is merged into master, tag the merge commit with `x.x.x`
 9. Create a new windows build
   1. Run `bin/buildForWindows.sh`
   2. Name the resulting zip file: `etherpad-lite-win-x.x.x-<git-sha>.zip`
