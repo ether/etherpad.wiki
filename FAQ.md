@@ -51,18 +51,8 @@ Yes, see [[How-to-put-Etherpad-Lite-behind-a-reverse-Proxy]].
 ### How can I set up several Etherpad installations which share the code, and perhaps also the database? I'd like to set up different Etherpad installation for different user groups, different favicons, different default pad texts.
 This is currently a feature request: https://github.com/ether/etherpad-lite/issues/195
 
-### How can I compile AbiWord (on Linux with gtk2) which is needed for import/export of pads?
-
-```
-  cd /usr/local/src
-  svn co http://svn.abisource.com/abiword/trunk abiword
-  cd abiword
-  ./autogen.sh
-  ./configure --enable-plugins="command" --with-gtk2
-  make
-  # make install
-  # ldconfig
-```
+### How can I install and use AbiWord which is needed for import/export of pads?
+Please see [[How-to-enable-importing-and-exporting-different-file-formats-with-AbiWord]].
 
 ### How is the changeset constructed from what I edit on the pad?
 See PDF files in the [documentation folder](https://github.com/ether/etherpad-lite/tree/master/doc/easysync).
