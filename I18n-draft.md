@@ -17,7 +17,7 @@ Things to consider:
 * How to / Should we provide translation functionality to plugins? (All plugins are currently in English.)
 
 ## Comments
-* At a minimum the host should provide a means to communicate the preferred localization(s) to plugins. As far as providing translations – I am skeptical. Generally speaking, shared translations are doomed to failure, since they are context-sensitive (even simple phrases like “new” can have a implicit dependency on class of an unspecified object). We could provide some shared library for it, but I think our time would be better spent on other things – there’s little difference between that and recommending some decent libraries for implementers to use. ~ @cweider
+* At a minimum the host should provide a means to communicate the preferred localization(s) to plugins. As far as providing translations – I am skeptical. Generally speaking, shared translations are doomed to failure, since they are context-sensitive (even simple phrases like “new” can have an implicit dependency on class of an unspecified object). We could provide some shared library for it, but I think our time would be better spent on other things – there’s little difference between that and recommending some decent libraries for implementers to use. ~ @cweider
 
 * I would heavily recommend this implementation of i18n for html pages https://github.com/fabi1cazenave/webL10n which is used on B2G/firefox OS to come. The file format of the extracted strings is good old plain .properties which is well-known among translators (note you can comment every line with #). Push en-US .properties files on http://www.babelzilla.org and you can get major languages rather soon.
  * +1, but how to treat strings, that are not part of a template, thus not in html? (see above) -- marcelklehr
@@ -30,4 +30,4 @@ I did a start on this now and implemented one of the possible solutions that are
   * The UI will always be displayed in the suiting language (no admin setting for language)
   * translations should be in core (this can be changes relatively easy, though)
 
-The pull request lives at https://github.com/Pita/etherpad-lite/pull/1153 -- marcel
+The pull request lives at https://github.com/ether/etherpad-lite/pull/1153 -- marcel
