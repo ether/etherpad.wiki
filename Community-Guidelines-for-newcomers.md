@@ -36,9 +36,9 @@ Help look after your community. The community is here for the benefit and enjoym
 
 [Mailing list](http://groups.google.com/group/etherpad-open-source-discuss) (use for general discussion or requests for mentoring)
 
-[We track issues and accept feature requests here.](https://github.com/Pita/etherpad-lite/issues)
+[We track issues and accept feature requests here.](https://github.com/ether/etherpad-lite/issues)
 
-[Other contact methods.](http://etherpad.org/contact/)
+[Other contact methods.](http://etherpad.org/#contact)
 
 # Basic programming guidelines
 @pitapoison, please complete this.  I found this book really useful: http://www.amazon.com/JavaScript-Good-Parts-Douglas-Crockford/dp/0596517742 for basic formatting and design details.
