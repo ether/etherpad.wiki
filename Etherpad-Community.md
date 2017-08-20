@@ -1,8 +1,8 @@
 This page describes the Etherpad user and developer communities, and ways you can get involved.  The project's homepage is [Etherpad.org](http://etherpad.org).
 
-Another good place to get started would be [Sites that run Etherpad Lite](https://github.com/Pita/etherpad-lite/wiki/Sites-that-run-Etherpad-Lite).  
+Another good place to get started would be [[Sites that run Etherpad Lite]].  
 
-Particularly if you're interested in development, have a look at [Community Guidelines](https://github.com/Pita/etherpad-lite/wiki/Community-Guidelines-for-newcomers).
+Particularly if you're interested in development, have a look at [[Community Guidelines for newcomers]].
 
 Etherpad has been used in a many collaborative projects ranging from research to citizenship to creative writing.  Some interesting examples are described below.
 
