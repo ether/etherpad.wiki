@@ -306,7 +306,7 @@ Things in context:
 1. message - the message being handled
 2. client - the client object from socket.io
 
-This hook will be called once a message arrive. If a plugin calls `callback(null)` the message will be dropped. However it is not possible to modify the message.
+This hook will be called once a message arrive. If a plugin calls `callback(null)` the message will be dropped. However, it is not possible to modify the message.
 
 Plugins may also decide to implement custom behavior once a message arrives.
 
