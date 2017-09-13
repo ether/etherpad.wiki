@@ -1,6 +1,6 @@
 * [Wordpress Etherpad Lite Plugin](http://wordpress.org/extend/plugins/wp-etherpad-lite/)
 * [Drupal plugin](http://drupal.org/project/etherpad)
-* [DokuWiki] (http://starburst.hackerfriendly.com/?p=1808)
+* [DokuWiki](http://starburst.hackerfriendly.com/?p=1808)
 * [MediaWiki Extension:EtherpadLite](http://www.mediawiki.org/wiki/Extension:EtherpadLite)
 * [PmWiki](http://www.pmwiki.org/wiki/Cookbook/EtherpadInclusion)
 * [Atlassian](https://plugins.atlassian.com/plugin/details/530139)
