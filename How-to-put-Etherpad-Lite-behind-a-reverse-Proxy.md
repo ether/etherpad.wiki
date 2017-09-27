@@ -48,7 +48,7 @@ Apache users should carefully check their version, and generally check their con
 a closing "/".
 
 To implement these configs place them in your Apache configuration folder, usually /etc/httpd/conf/ -- If this is new to you then you should read up on Apache virtual hosts and configuration.
-You will need to activate (maybe after having installed) the **mod_proxy**, **mod_proxy_http**, **mod_headers**, **mod_deflate** and **mod_rewrite** Apache modules.
+You will need to activate (maybe after having installed) the **mod_proxy**, **mod_proxy_http**, **mod_headers**, **proxy_wstunnel**, **mod_deflate** and **mod_rewrite** Apache modules.
 
 ### Very basic rewrite
 ```Apache
