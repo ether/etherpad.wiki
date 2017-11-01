@@ -41,7 +41,7 @@
 
 ·         https://pad.lqdn.fr/ (run by French NGO La Quadrature du Net)
 
-·         https://etherpad.mozilla.org/
+·         https://public.etherpad-mozilla.org/
 
 ·         https://pad.hashtagueule.fr/ (run by independent French blog Hashtagueule.fr team)
 
