@@ -409,54 +409,6 @@ esac
 
 exit 0
 ```
-## Arch Linux
-Ok, this script can be made better, but it's a cleaner way than the old way that was mentioned in the wiki.
-Feel free to provide better suggestions / improve this script.
-
-1. Create a user for etherpad and set up a "homefolder" from git.
-2. Paste the script below in to /etc/rc.d/etherpad-lite
-3. Edit the variables HOME and USER in the script to match your configuration.
-4. chmod +x /etc/rc.d/ethterpad-lite 
-5. That's it! You should have a basic functioning script to start and stop Etherpad-Lite with. The commands are rc.d start etherpad-lite, rc.d stop etherpad-lite, and rc.d restart etherpad-lite.
-6. If you want Etherpad-Lite to start automatically at boot, place the string etherpad-lite in the DAEMONS section in /etc/rc.conf, like this: DAEMONS=(syslog-ng network netfs ntpd sshd crond httpd mysqld nginx etherpad-lite)
-
-```sh
-#!/bin/sh
-
-. /etc/rc.conf
-. /etc/rc.d/functions
-
-USER="etherpad-lite"
-HOMEDIR="/opt/etherpad-lite"
-PID=/run/etherpad-lite.pid
-LOG=/var/log/etherpad-lite.log
-
-case "$1" in
-        'start')
-                # Start Etherpad.
-                cd $HOMEDIR
-                exec nohup sudo -u $USER bin/run.sh > $LOG 2>$1 < /dev/null &
-
-                # Wait five seconds for the node.js server to start up.
-                sleep 5
-
-                # Store the PID in a file.
-                ps ax | grep [s]erver.js | awk '{print $1}' > $PID
-                ;;
-        'stop')
-                # Terminate Etherpad-Lite.
-                kill `cat $PID`
-                rm -f $PID
-
-                ;;
-        'status')
-                ps ax | grep [n]ode
-                ;;
-        *)
-                echo "USAGE: $0 {start|stop|status}"
-                exit 0
-        esac                                                                                                                                                                                                                                                                                      
-```
 
 ## Gentoo
 
