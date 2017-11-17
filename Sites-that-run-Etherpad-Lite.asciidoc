@@ -50,6 +50,7 @@
 ·         https://pad.aquilenet.fr (French non profit ISP member of FFDN.org)
 
 ·         https://free.primarypad.com
+·         https://ondesk.work/pad
 
 ### Out of date or currently broken instances (WARNING MAY CONTAIN SECURITY ISSUES)
 
