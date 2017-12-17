@@ -551,3 +551,28 @@ sub vcl_recv{
   return (pipe);
 }
 ```
+
+## Caddy
+
+### From subdirectory URL
+```
+example.com {
+    # Needed for some reason
+    redir /pad /pad/
+}
+
+example.com/etherpad/ {
+    proxy / localhost:9001
+}
+
+example.com/etherpad/socket.io {
+    proxy / localhost:9001/socket.io {
+        websocket
+        transparent
+    }
+}
+
+example.com/static {
+    proxy / localhost:9001/static
+}
+```
