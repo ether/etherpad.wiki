@@ -3,7 +3,7 @@ A web-based collaborative real-time editor, allowing authors to simultaneously e
 More: https://en.wikipedia.org/wiki/Etherpad#Etherpad_Lite
 
 ### Is there help or general discussion available?
-Yes! We're usually found in #etherpad-lite-dev on Freenode: irc://irc.freenode.net:6667/etherpad-lite-dev
+Yes! We're usually found in #etherpad-lite-dev on Freenode: irc://irc.freenode.net:6667/etherpad-lite-dev IRC SEEMS TO BE BROKEN
 
 There aren't always a lot of people around, but ask your question and be patient, we'll try to get around to you. Also, Tuesday nights at 20:00 (8PM UTC±00:00) are an active time.
 
