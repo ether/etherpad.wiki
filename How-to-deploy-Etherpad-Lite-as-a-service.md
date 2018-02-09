@@ -13,8 +13,7 @@ User=etherpad
 Group=etherpad
 WorkingDirectory=/opt/etherpad
 ExecStart=/usr/bin/nodejs /opt/etherpad/node_modules/ep_etherpad-lite/node/server.js
-Restart=always
-RestartSec=3
+Restart=always # use mysql plus a complete settings.json to avoid Service hold-off time over, scheduling restart.
 
 [Install]
 WantedBy=multi-user.target
