@@ -14,6 +14,7 @@ Group=etherpad
 WorkingDirectory=/opt/etherpad
 ExecStart=/usr/bin/nodejs /opt/etherpad/node_modules/ep_etherpad-lite/node/server.js
 Restart=always
+RestartSec=3
 
 [Install]
 WantedBy=multi-user.target
