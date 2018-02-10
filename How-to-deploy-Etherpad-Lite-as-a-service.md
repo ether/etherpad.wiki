@@ -620,7 +620,7 @@ After=syslog.target network.target
 
 [Service]
 Type=simple
-ExecStart=/home/etherpad-user/etherpad-lite/bin/run.sh 2>$1 < /dev/null &
+ExecStart=/home/etherpad-user/etherpad-lite/bin/run.sh 2>&1 < /dev/null &
 
 [Install]
 WantedBy=multi-user.target
