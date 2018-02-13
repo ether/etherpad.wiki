@@ -51,7 +51,7 @@
 
 ·         https://free.primarypad.com
 
-·         https://ondesk.work/pad
+·         https://pad.ondesk.work  (also as Android WebApp: https://play.google.com/store/apps/details?id=ondesk.work)
 
 ### Out of date or currently broken instances (WARNING MAY CONTAIN SECURITY ISSUES)
 
