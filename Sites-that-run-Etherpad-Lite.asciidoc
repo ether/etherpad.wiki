@@ -53,6 +53,8 @@
 
 ·         https://pad.ondesk.work  (also as Android WebApp: https://play.google.com/store/apps/details?id=ondesk.work)
 
+·         https://demo.maadix.org/etherpad/ (Installation includes the ep_maadix plugin https://github.com/MaadixNet/ep_maadix which allows to create private groups and invite users, assigning them different roles)
+
 ### Out of date or currently broken instances (WARNING MAY CONTAIN SECURITY ISSUES)
 
 ·         https://hub.pogoapp.com/demo/etherpad - fork your own, or use demo here: https://etherpad-demo.pogoapp.io/
