@@ -7,6 +7,43 @@ https://github.com/ether/etherpad-lite/pull/1202 .
 
 Creating Certificate Authorities and self-signed SSL certificates: http://web.archive.org/web/20110704035103/http://www.tc.umn.edu/~brams006/selfsign.html
 
+## `http-proxy`
+
+Accept `https://` encrypted traffic and force `http://` to `https://`
+
+Simple proxy to accept https traffic and proxy to port `9001` and redirect `http://` traffic dynamically to become `https`. 
+
+_Includes default paths to letsencrypt cert files (created by running `certbot certonly --standalone -d yourdomain.com ` after installing [certbot](https://certbot.eff.org/docs/install.html))._
+
+```javascript
+const fs = require('fs');
+const http = require('http');
+const httpProxy = require('http-proxy');
+
+//
+// Create a HTTP proxy server
+//
+const targetPort = 9001;
+
+httpProxy.createServer({
+    target: {
+        host: 'localhost',
+        port: targetPort,
+    },
+    ssl: {
+        key: fs.readFileSync('/etc/letsencrypt/live/yourdomain.com/privkey.pem', 'utf8'),
+        cert: fs.readFileSync('/etc/letsencrypt/live/yourdomain.com/cert.pem', 'utf8'),
+    },
+}).listen(443);
+
+http.createServer(function (req, res) {
+    res.writeHead(301, { "Location": "https://" + req.headers['host'] + req.url });
+    res.end();
+}).listen(80);
+
+console.log('Now proxying port 443 → http://0.0.0.0:'+targetPort +' and redirecting port 80 to port 443');
+```
+
 ## node-http-proxy
 
 Simple example proxy server implemented in node.js with node-http-proxy.  This example proxies on port 80 and 443.  The port 80 proxy proxies to port 81 (where Apache is listening), and the port 443 proxy connects to Etherpad on port 9001.
