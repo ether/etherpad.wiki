@@ -19,8 +19,6 @@
 
 ·         https://factor.cc/pad/
 
-·         https://pad.okfn.org/ (used for the 2014 Open Knowledge Festival, e.g. see here)
-
 ·         https://etherpad.fr and https://code.etherpad.fr (using ep_codepad)
 
 ·         https://piratenpad.de
