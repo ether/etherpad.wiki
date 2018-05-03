@@ -9,7 +9,7 @@ npm install measured
 
 After this the start of the server fails with
 
-# nodejs src/node/server.js
+nodejs src/node/server.js
 /srv/etherpad-lite/src/node/server.js:29
 log4js.replaceConsole();
        ^
