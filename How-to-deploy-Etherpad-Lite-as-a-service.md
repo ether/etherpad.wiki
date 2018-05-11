@@ -12,6 +12,7 @@ Type=simple
 User=etherpad
 Group=etherpad
 WorkingDirectory=/opt/etherpad
+Environment=NODE_ENV=production
 ExecStart=/usr/bin/nodejs /opt/etherpad/node_modules/ep_etherpad-lite/node/server.js
 Restart=always # use mysql plus a complete settings.json to avoid Service hold-off time over, scheduling restart.
 
@@ -46,6 +47,7 @@ After=syslog.target network.target
 Type=simple
 User=etherpad-lite
 Group=etherpad-lite
+Environment=NODE_ENV=production
 ExecStart=/srv/etherpad-lite/bin/run.sh
 
 [Install]
