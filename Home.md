@@ -35,6 +35,7 @@
 * [Running Etherpad on Phusion Passenger](https://github.com/ether/etherpad-lite/wiki/Running-Etherpad-on-Phusion-Passenger)
 * [Putting Etherpad behind a reverse Proxy (HTTPS/SSL)](https://github.com/ether/etherpad-lite/wiki/How-to-put-Etherpad-Lite-behind-a-reverse-Proxy)
 * [How to setup Etherpad on Ubuntu 12.04 using Ansible](https://github.com/ether/etherpad-lite/wiki/How-to-setup-Etherpad-on-Ubuntu-12.04-using-Ansible)
+* [Deploying Etherpad on Cloudron](https://github.com/ether/etherpad-lite/wiki/Deploying-Etherpad-on-Cloudron)
 
 ### Advanced steps
 
