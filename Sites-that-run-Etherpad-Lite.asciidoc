@@ -7,11 +7,11 @@
 
 ·         http://codepad.etherpad.org (used for testing codepad)
 
-### SSL Enabled
+### SSL Enabled (Secure Data Transfer)
 
 ·         https://etherpad.wikimedia.org
 
-·         https://board.net (including the following modules: upload and paste images, headlines, run as slideshow, comment, insert signature, markdown, line numbers, show author on hover) run by NGO http://www.fairkom.eu/en/fair-cloud[fairkom.eu]
+·         https://board.net (including the following modules: upload and paste images, headlines, run as slideshow, comment, markdown, line numbers, show author on hover) run by NGO http://www.fairkom.eu/en/fair-cloud[fairkom.eu] as part of https://fairapps.net[fairapps] in Austria
 
 ·         https://pad.riseup.net/ (Tor exit enclave and hidden service, pads removed after 30 days of inactivity)
 
