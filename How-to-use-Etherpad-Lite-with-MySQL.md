@@ -25,5 +25,5 @@ CREATE TABLE `store` (
   `key` varchar(100) COLLATE utf8mb4_bin NOT NULL DEFAULT '',
   `value` longtext COLLATE utf8mb4_bin NOT NULL,
   PRIMARY KEY (`key`)
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin
+) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin
 ```
