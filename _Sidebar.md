@@ -1,6 +1,7 @@
 ### General
 
 * [FAQ](https://github.com/ether/etherpad-lite/wiki/FAQ)
+* [Sites that run Etherpad Lite](https://github.com/ether/etherpad-lite/wiki/Sites-that-run-Etherpad-Lite)
 * [Sites that run Etherpad](https://github.com/ether/etherpad-lite/wiki/Sites-that-run-Etherpad)
 * [Third party apps with Etherpad support](https://github.com/ether/etherpad-lite/wiki/Third-party-web-services-that-have-support-for-Etherpad-Lite)
 
