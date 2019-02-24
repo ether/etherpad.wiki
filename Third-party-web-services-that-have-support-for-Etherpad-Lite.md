@@ -13,3 +13,4 @@
 * [Redmine](https://github.com/yourcelf/redmine_etherpad)
 * [Moodle](https://moodle.org/plugins/view/mod_etherpad)
 * [Discourse](https://github.com/fuerst/embed-etherpad-lite)
+* [etherpad-cli](https://github.com/rogierlommers/etherpad-cli)
