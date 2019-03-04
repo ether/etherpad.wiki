@@ -21,8 +21,6 @@
 
 ·         https://etherpad.fr and https://code.etherpad.fr (using ep_codepad)
 
-·         https://piratenpad.de
-
 ·         https://pad.symatapp.com (integrated with https://symatapp.com[SyMAT], a simple math and programming IDE)
 
 ·         https://pad.secure-pass.net/ (secure pad, SecurePass account needed, open free on www.secure-pass.net/open)
