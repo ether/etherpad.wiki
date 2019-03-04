@@ -16,7 +16,6 @@
 * https://etherpad.wikimedia.org
 * https://etherpad.fr
 * https://pad.secure-pass.net/ (secure pad, SecurePass account needed, open free on www.secure-pass.net/open)
-* https://piratenpad.de
 * https://text.allmende.io/
 * https://beta.publishwith.me
 * https://pad.tn/
