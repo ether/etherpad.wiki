@@ -20,12 +20,12 @@ It can be regarded as stable.
 Yes, but you have to add support. Adding support for a new database backend is very easy. Etherpad Lite uses simple key values. All you need is a database driver for node. We're using a database module called [ueberDB](https://github.com/Pita/ueberDB). Just fork it and add support for your database. 
 
 ### I'm not a developer; how can I help you?
-Tell us about your experience as an administrator/user of Etherpad Lite. We're happy to hear what you like and what you don't like. The documentation (i.e., this wiki) can always use some cleaning up and expending. We're also asking people with all sorts of skills to [get involved](http://etherpad.org/#contribute). Stay tuned for an Openhatch site with ways to help, and also a more comprehensive listing of helpful things you can do.
+Tell us about your experience as an administrator/user of Etherpad Lite. We're happy to hear what you like and what you don't like. The documentation (i.e., this wiki) can always use some cleaning up and expanding. We're also asking people with all sorts of skills to [get involved](http://etherpad.org/#contribute). Stay tuned for an Openhatch site with ways to help, and also a more comprehensive listing of helpful things you can do.
 
 ### Will Etherpad Lite replace Etherpad?
-That's up to the community to decide. We believe Etherpad Lite solves a lot of the problems the original Etherpad software wasn't able to solve. However by completely rewriting we have removed some functionality that may be core to certain users.
+That's up to the community to decide. We believe Etherpad Lite solves a lot of the problems the original Etherpad software wasn't able to solve. However, by completely rewriting, we have removed some functionalities that may be core to certain users.
 
-### How can I prune the database so that only the last n "revisions" are kept ? 
+### How can I prune the database so that only the last n "revisions" are kept? 
 Both var/dirty.db and MySQL grow quickly. Production instances should use MySQL or some mature database storage mechanism. Dirty.db is not really designed for production and is just included so you can easily get started with Etherpad Lite. Etherpad Lite has no automated database pruning (removal of older revisions) mechanism.
 
 ### How can I view all existing pads and delete certain pads from my set of pads?
@@ -37,7 +37,7 @@ A simple jQuery- and EP-API-powered example framework in the git repository whic
 ### How can I limit to a certain set of pads? I wish to offer a certain number of pads (limiting the number of pads), and to offer a certain predefined set of pads with names "test", "mypad", "sandbox". Is this possible?
 No, you should put a feature request in for this.
 
-However, you _can_ create a set of predefined pads, and then prevent users from creating new ones. Create the pads you want, then enable the "editOnly" option, which prevents the creation of new pads (except through the API).
+However, you _can_ create a set of predefined pads and then prevent users from creating new ones. Create the pads you want, then enable the "editOnly" option, which prevents the creation of new pads (except through the API).
 
 ### How can I run a password-protected Etherpad Lite with https:// using Apache?
 See [[How-to-put-Etherpad-Lite-behind-a-reverse-Proxy]] for password-protecting the access to your Etherpad Lite installation as such, not to single pads.
@@ -48,7 +48,7 @@ See [[How-to-put-Etherpad-Lite-behind-a-reverse-Proxy]].
 ### Can we please have nice urls like "http://etherpad.example.com/padname"?
 Yes, see [[How-to-put-Etherpad-Lite-behind-a-reverse-Proxy]].
 
-### How can I set up several Etherpad installations which share the code, and perhaps also the database? I'd like to set up different Etherpad installation for different user groups, different favicons, different default pad texts.
+### How can I set up several Etherpad installations which share the code, and perhaps also the database? I'd like to set up different Etherpad installation for different user groups, different fav icons, different default pad texts.
 This is currently a feature request: https://github.com/ether/etherpad-lite/issues/195
 
 ### How can I install and use AbiWord which is needed for import/export of pads?
