@@ -55,6 +55,9 @@
 
 ·         https://yourpart.eu (run by German Federal Youth Council and also integrated in their barcamptools.eu)
 
+·         https://pad.pedeagua.org/ (run by brazillian NGO Caminho das Águas)
+
+
 ### Out of date or currently broken instances (WARNING MAY CONTAIN SECURITY ISSUES)
 
 ·         https://hub.pogoapp.com/demo/etherpad - fork your own, or use demo here: https://etherpad-demo.pogoapp.io/
