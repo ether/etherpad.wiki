@@ -31,6 +31,8 @@
 
 ·         https://framapad.org/ (run by french NGO Framasoft)
 
+·         https://pad.picasoft.net/ (run by french NGO Picasoft)
+
 ·         https://pad.ouvaton.coop/ (pads removed after 400 days of inactivity)
 
 ·         https://pad.systemli.org/ (pads removed after 30 days of inactivity)
