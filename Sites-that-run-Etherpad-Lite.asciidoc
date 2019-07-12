@@ -29,9 +29,9 @@
 
 ·         https://etherpad.net/
 
-·         https://framapad.org/ (run by french NGO Framasoft)
+·         https://framapad.org/ (run by french NGO Framasoft member of CHATONS)
 
-·         https://pad.picasoft.net/ (run by french NGO Picasoft)
+·         https://pad.picasoft.net/ (run by french NGO Picasoft member of CHATONS)
 
 ·         https://pad.ouvaton.coop/ (pads removed after 400 days of inactivity)
 
