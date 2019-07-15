@@ -1,0 +1,1 @@
+<iframe name='embed_readwrite' src='https://etherpad.osuosl.org/God?showControls=true&showChat=true&showLineNumbers=true&useMonospaceFont=false' width=600 height=400></iframe>
