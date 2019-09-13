@@ -22,7 +22,7 @@
 ```
 ## Example for Debian
 1. Install Postgres:\
-`apt install postgres`
+`apt install postgresql`
 2. Setup postgres access:\
 Note: Username needs to be same name as your user that will/is running nodejs.\
 `sudo -u postgres sh -c 'createuser -d etherpad && createdb -O etherpad etherpad'`
