@@ -66,8 +66,6 @@
 
 ·         http://bx3vpejrfhvgys67.onion (Tor hidden service)
 
-·         https://piratepad.ca
-
 ·         https://pad.systemli.org/ (pads removed after 30 days of inactivity)
 
 ·         https://pad.fnordig.de/
@@ -81,8 +79,6 @@
 ·         http://notas.dados.gov.br
 
 ·         http://notes.occupy.net/
-
-·         http://piratepad.be
 
 ·         https://pad.odoo.com/
 
