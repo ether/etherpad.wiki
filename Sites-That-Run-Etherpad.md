@@ -2,7 +2,6 @@
 * http://primarypad.com (Etherpad with plugins and management to be used in schools/education/classroom environments)
 
 ## SSL Enabled
-* https://ondesk.work/pad
 * https://beta.etherpad.org (pads are destroyed after 30 days, used as a testing environment for new features and plugins
 * https://notebook.re
 * https://piratepad.ca
