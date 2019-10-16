@@ -18,6 +18,7 @@
 * https://text.allmende.io/
 * https://beta.publishwith.me
 * https://pad.tn/
+* https://pad.disroot.org
 
 ## Not SSL Enabled
 * http://notas.dados.gov.br
