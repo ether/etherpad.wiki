@@ -3,8 +3,6 @@
 ### Development environments (used for testing new versions / plugins etc)
 ·         https://beta.etherpad.org (pads are destroyed after 30 days, used as a testing environment for new features and plugins)
 
-·         https://v.etherpad.org (used for testing webrtc video chat)
-
 ·         http://codepad.etherpad.org (used for testing codepad)
 
 ### SSL Enabled (Secure Data Transfer)
@@ -27,7 +25,7 @@
 
 ·         https://notes.typo3.org/
 
-·         https://etherpad.net/
+·         https://etherpad.net/ (until December 2019)
 
 ·         https://framapad.org/ (run by french NGO Framasoft member of CHATONS)
 
@@ -39,15 +37,13 @@
 
 ·         https://pad.lqdn.fr/ (run by French NGO La Quadrature du Net)
 
-·         https://public.etherpad-mozilla.org/
+·         https://public.etherpad-mozilla.org/ (requires login)
 
 ·         https://pad.hashtagueule.fr/ (run by independent French blog Hashtagueule.fr team)
 
 ·         https://my-demo.cloudron.me/#/appstore/org.etherpad.cloudronapp[Cloudron demo server] (username: cloudron password: cloudron). Get Etherpad on your own server at https://cloudron.io[Cloudron.io].
 
 ·         https://pad.aquilenet.fr (French non profit ISP member of FFDN.org)
-
-·         https://free.primarypad.com
 
 ·         https://pad.ondesk.work  (also as Android WebApp: https://play.google.com/store/apps/details?id=ondesk.work)
 
@@ -61,6 +57,12 @@
 
 
 ### Out of date or currently broken instances (WARNING MAY CONTAIN SECURITY ISSUES)
+
+·         https://free.primarypad.com - 503 when creating new pad with name, generated name gives `An error occurred while loading the pad
+
+Error: The module at "ep_etherpad-lite/static/js/pad" does not exist. in https://free.primarypad.com/static/js/require-kernel.js (line 1)` on 2019-11-04T16:13 GMT
+
+·         https://v.etherpad.org (used for testing webrtc video chat) - expired security certificate (2016) and 502 Bad Gateway on 2019-11-04T16:13 GMT
 
 ·         https://hub.pogoapp.com/demo/etherpad - fork your own, or use demo here: https://etherpad-demo.pogoapp.io/
 
