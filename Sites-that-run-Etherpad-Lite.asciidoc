@@ -55,6 +55,8 @@
 
 ·         https://pad.pedeagua.org/ (run by brazillian NGO Caminho das Águas)
 
+·         https://etherpad.devol.it (run by italian NGO devol)
+
 
 ### Out of date or currently broken instances (WARNING MAY CONTAIN SECURITY ISSUES)
 
