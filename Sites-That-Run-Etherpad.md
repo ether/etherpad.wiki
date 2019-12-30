@@ -6,7 +6,6 @@
 * https://notebook.re
 * https://piratepad.ca
 * https://pad.riseup.net/ (Tor exit enclave and hidden service, pads removed after 30 days of inactivity)
-* https://factor.cc/pad/
 * https://pad.systemli.org/ (pads removed after 30 days of inactivity)
 * https://notes.typo3.org/
 * https://pad.lqdn.fr/
