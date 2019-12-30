@@ -15,8 +15,6 @@
 
 ·         https://demo.sandstorm.io/appdemo/h37dm17aa89yrd8zuqpdn36p6zntumtv08fjpu8a8zrte7q1cn60[https://demo.sandstorm.io/] (Sandstorm demo server -- pads removed after 1 hour) or https://sandstorm.io/apps/[run Etherpad on your own Sandstorm server]
 
-·         https://factor.cc/pad/ (until December 2019)
-
 ·         https://etherpad.fr and https://code.etherpad.fr (using ep_codepad)
 
 ·         https://pad.symatapp.com (integrated with https://symatapp.com[SyMAT], a simple math and programming IDE)
@@ -24,8 +22,6 @@
 ·         https://pad.secure-pass.net/ (secure pad, SecurePass account needed, open free on www.secure-pass.net/open)
 
 ·         https://notes.typo3.org/
-
-·         https://etherpad.net/ (until December 2019)
 
 ·         https://framapad.org/ (run by french NGO Framasoft member of CHATONS)
 
