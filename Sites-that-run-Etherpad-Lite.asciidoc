@@ -41,7 +41,7 @@
 
 ·         https://pad.aquilenet.fr (French non profit ISP member of FFDN.org)
 
-·         https://pad.ondesk.work  (also as Android WebApp: https://play.google.com/store/apps/details?id=ondesk.work)
+
 
 ·         https://demo.maadix.org/etherpad/ (Installation includes the ep_maadix plugin https://github.com/MaadixNet/ep_maadix which allows to create private groups and invite users, assigning them different roles)
 
@@ -91,3 +91,5 @@ Error: The module at "ep_etherpad-lite/static/js/pad" does not exist. in https:/
 ·         http://pad.hdc.pw/ (Email-Notification, SSL coming next, running in Austria)
 
 ·         http://pad.op99.org
+
+·         https://pad.ondesk.work  (also as Android WebApp: https://play.google.com/store/apps/details?id=ondesk.work)
