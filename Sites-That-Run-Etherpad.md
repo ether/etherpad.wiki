@@ -36,6 +36,7 @@
 ## Inactive (404 etc)
 * https://mrkc.me/pad/
 * https://bitpad.co.nz/ (Tor hidden service, pads removed after 30 days of inactivity)
+* https://primarypad.com/
 
 ## Very old instances or report error on connect, do not use
 * https://etherpad.mozilla.org/
