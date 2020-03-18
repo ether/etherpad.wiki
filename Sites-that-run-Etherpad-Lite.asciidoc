@@ -52,6 +52,7 @@
 ·         https://pad.pedeagua.org/ (run by brazillian NGO Caminho das Águas)
 
 ·         https://etherpad.devol.it (run by italian NGO devol)
+
 ·         https://coropad.lou.quebec (run by independent developer in Montréal, Québec, Canada)
 
 
