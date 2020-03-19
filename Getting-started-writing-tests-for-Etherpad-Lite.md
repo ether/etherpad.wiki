@@ -67,3 +67,8 @@ Another way is to interact use the sendKeys library IE
 ```
 
 Sendkeys can't do complex events such as Control Z but it is more readable for passing strings such as "Hello world"
+
+# Backend Tests
+To run the backend tests 
+
+``cd src`` then ``npm test``
