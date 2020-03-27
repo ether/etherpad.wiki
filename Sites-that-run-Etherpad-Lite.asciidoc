@@ -1,9 +1,7 @@
 ## Sites That Run Etherpad Lite
 
 ### Development environments (used for testing new versions / plugins etc)
-·         https://beta.etherpad.org (pads are destroyed after 30 days, used as a testing environment for new features and plugins)
-
-·         http://codepad.etherpad.org (used for testing codepad)
+·         https://video.etherpad.org (used for testing Etherpad and Video conferencing)
 
 ### SSL Enabled (Secure Data Transfer)
 
@@ -14,12 +12,6 @@
 ·         https://pad.riseup.net/ (Tor exit enclave and hidden service, pads removed after 30 days of inactivity)
 
 ·         https://demo.sandstorm.io/appdemo/h37dm17aa89yrd8zuqpdn36p6zntumtv08fjpu8a8zrte7q1cn60[https://demo.sandstorm.io/] (Sandstorm demo server -- pads removed after 1 hour) or https://sandstorm.io/apps/[run Etherpad on your own Sandstorm server]
-
-·         https://etherpad.fr and https://code.etherpad.fr (using ep_codepad)
-
-·         https://pad.symatapp.com (integrated with https://symatapp.com[SyMAT], a simple math and programming IDE)
-
-·         https://pad.secure-pass.net/ (secure pad, SecurePass account needed, open free on www.secure-pass.net/open)
 
 ·         https://notes.typo3.org/
 
