@@ -72,3 +72,11 @@ Sendkeys can't do complex events such as Control Z but it is more readable for p
 To run the backend tests 
 
 ``cd src`` then ``npm test``
+
+To run an individual test
+
+``npx mocha tests/backend/specs/api/chat.js``
+
+Or if you have mocha installed globally
+
+``mocha tests/backend/specs/api/chat.js``
