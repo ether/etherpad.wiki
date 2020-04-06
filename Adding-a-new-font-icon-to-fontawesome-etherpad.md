@@ -5,8 +5,15 @@ Etherpad comes with a lot of icons on the fontawesome-etherpad font, but in case
 ![Screen shot](http://i.imgur.com/GZOvSBw.png)
 * Click on "Download webfont";
 * Unzip the downloaded file;
-* On the resulting unzipped folder, copy the `config.json` `css/fontawesome-etherpad.css` and the four files `font/fontawesome-etherpad.*` into `src/static/font/`;
-* That's it! Your code is ready for a pull request, and your icon is available for you to use. Here's [an example](https://github.com/ether/etherpad-lite/pull/2690) of pull request that added an icon.
+* On the resulting unzipped folder, copy the `config.json` and the four files `font/fontawesome-etherpad.*` into `src/static/font/`;
+* in unzipped folder, open `css/fontawesome-etherpad.css`, and  copy the list of icons rules like 
+```css
+.buttonicon-sync-alt:before { content: '\e800'; }
+.buttonicon-print:before { content: '\e801'; }
+...
+```
+Into `src/static/css/pad/icons.css` (replacing old similar css rules)
+* That's it! Your code is ready for a pull request, and your icon is available for you to use. Here's [an example](https://github.com/ether/etherpad-lite/pull/2690) of pull request that added an icon
 
 # Using an icon from fontawesome-etherpad
 
