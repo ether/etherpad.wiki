@@ -30,22 +30,23 @@
 
 * [Installing Etherpad](https://github.com/ether/etherpad-lite/blob/master/README.md)
 * [Deploying Etherpad as a service](https://github.com/ether/etherpad-lite/wiki/How-to-deploy-Etherpad-Lite-as-a-service)
+* [Putting Etherpad behind a reverse Proxy (HTTPS/SSL)](https://github.com/ether/etherpad-lite/wiki/How-to-put-Etherpad-Lite-behind-a-reverse-Proxy)
+* [Providing encrypted web access to Etherpad using SSL certificates](https://github.com/ether/etherpad-lite/wiki/Providing-encrypted-web-access-to-Etherpad-Lite-using-SSL-certificates)
+* [Using Etherpad with MySQL](https://github.com/ether/etherpad-lite/wiki/How-to-use-Etherpad-Lite-with-MySQL)
+* [Enable import/export functionality with AbiWord (Ubuntu, OpenSuse or SLES)](https://github.com/ether/etherpad-lite/wiki/How-to-enable-importing-and-exporting-different-file-formats-with-AbiWord)
+* [Customizing the Etherpad web interface](https://github.com/ether/etherpad-lite/wiki/How-to-customize-your-Etherpad-Lite-installation)
+* [Optimizing Etherpad performance including faster page loads](https://github.com/ether/etherpad-lite/wiki/Optimizing-Etherpad)
+
+### Third party deployments (supported by each platform by itself)
 * [Deploying Etherpad on CloudFoundry](https://github.com/ether/etherpad-lite/wiki/How-to-deploy-Etherpad-Lite-on-Cloudfoundry)
 * [Deploying Etherpad on Heroku](https://github.com/ether/etherpad-lite/wiki/Deploying-etherpad-lite-on-Heroku)
 * [Running Etherpad on Phusion Passenger](https://github.com/ether/etherpad-lite/wiki/Running-Etherpad-on-Phusion-Passenger)
-* [Putting Etherpad behind a reverse Proxy (HTTPS/SSL)](https://github.com/ether/etherpad-lite/wiki/How-to-put-Etherpad-Lite-behind-a-reverse-Proxy)
 * [How to setup Etherpad on Ubuntu 12.04 using Ansible](https://github.com/ether/etherpad-lite/wiki/How-to-setup-Etherpad-on-Ubuntu-12.04-using-Ansible)
 * [Deploying Etherpad on Cloudron](https://github.com/ether/etherpad-lite/wiki/Deploying-Etherpad-on-Cloudron)
 
 ### Advanced steps
 
-* [Migrating from old Etherpad to Etherpad](https://github.com/ether/etherpad-lite/wiki/How-to-migrate-the-database-from-Etherpad-to-Etherpad-Lite)
-* [Using Etherpad with MySQL](https://github.com/ether/etherpad-lite/wiki/How-to-use-Etherpad-Lite-with-MySQL)
-* [Customizing the Etherpad web interface](https://github.com/ether/etherpad-lite/wiki/How-to-customize-your-Etherpad-Lite-installation)
-* [Enable import/export functionality with AbiWord (Ubuntu, OpenSuse or SLES)](https://github.com/ether/etherpad-lite/wiki/How-to-enable-importing-and-exporting-different-file-formats-with-AbiWord)
 * [Getting a list of all pads](https://github.com/ether/etherpad-lite/wiki/How-to-list-all-pads)
-* [Providing encrypted web access to Etherpad using SSL certificates](https://github.com/ether/etherpad-lite/wiki/Providing-encrypted-web-access-to-Etherpad-Lite-using-SSL-certificates)
-* [Optimizing Etherpad performance including faster page loads](https://github.com/ether/etherpad-lite/wiki/Optimizing-Etherpad)
 * [Getting to know the tools and scripts in the Etherpad /bin/ folder](https://github.com/ether/etherpad-lite/wiki/Getting-to-know-the-tools-in-bin)
 * [Load Testing Etherpad](https://github.com/ether/etherpad-lite/wiki/Load-Testing-Etherpad)
 
