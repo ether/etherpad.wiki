@@ -15,6 +15,7 @@
 * https://beta.publishwith.me
 * https://pad.tn/
 * https://pad.disroot.org
+* https://pad.feneas.org
 
 ## Not SSL Enabled
 * http://notas.dados.gov.br
