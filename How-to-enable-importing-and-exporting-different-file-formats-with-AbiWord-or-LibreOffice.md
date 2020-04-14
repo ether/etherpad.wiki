@@ -1,3 +1,5 @@
+TODO: This page needs an update to recommend Libreoffice or Abiword.
+
 Etherpad depends on [AbiWord][1] to import and export different file formats such as PDF, ODF and MS Word.
 
 ## Debian / Ubuntu
