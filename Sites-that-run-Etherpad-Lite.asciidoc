@@ -49,4 +49,4 @@ Side note: It's humbling how many pad servers are here and how many stay live fo
 
 ·         https://coropad.lou.quebec (run by independent developer in Montréal, Québec, Canada)
 
-.         https://pad.education (run by France Université Numérique)
+·         https://pad.education (run by France Université Numérique)
