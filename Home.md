@@ -22,6 +22,7 @@
 * [Project to-do list](https://github.com/ether/etherpad-lite/wiki/TODO)
 * [Changeset Library documentation](https://github.com/ether/etherpad-lite/wiki/Changeset-Library)
 * [EasySync documentation](https://github.com/ether/etherpad-lite/raw/master/doc/easysync/easysync-full-description.pdf)
+* [Attributes documentation](https://github.com/ether/etherpad-lite/wiki/How-does-Etherpad-go-from-a-Pad-to-other-formats-and-vice-versa.)
 * [Alternative Etherpad-Clients](https://github.com/ether/etherpad-lite/wiki/Alternative-clients)
 
 ## How to's
