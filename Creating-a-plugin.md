@@ -182,11 +182,25 @@ See [How to add new icon to etherpad](https://github.com/ether/etherpad-lite/wik
   </div>
 </div>
 ```
+Insert this template with `eejsBlock_editorContainerBox` hook.
 
-And to open/close it from javascript
+to open/close it from javascript
 ```js
 $('#my-popup-id').addClass('popup-show'); // show
 $('#my-popup-id').removeClass('popup-show'); // hide
+```
+
+For positioning the popup, you can either use javascript
+```js
+$('#my-popup-id').css('left', $('.ep_XXX-button').offset().left);
+```
+
+Or simply positioning the popup or the left with
+```css
+.ep_XXXX-popup {
+  left: 30px;
+  right: auto;
+}
 ```
 
 Check how it is done in [ep_hyper_link](https://github.com/seballot/ep_embedded_hyperlinks2/tree/master/templates) for a simple example
