@@ -1,4 +1,6 @@
-With systemd it is better not to use the run.sh but to let systemd run node directly:
+With systemd it is better not to use the run.sh but to let systemd run node directly.
+
+**Important!** A manual run of **bin/installDeps.sh** is needed before the first start as service.
 
 etherpad.service:
 
