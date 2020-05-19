@@ -9,6 +9,10 @@
     "port"        : 6379, // Adjust port if you have multiple instances of redis.
     "database"    : 0 // You should choose a database id that is not already used.
                       // If you run redis only for etherpad you can leave this as 0.
+    "client_options": {
+      "password": "<very secure redis password>"
+    }
+
 }
 ```
 3. Run etherpad lite
