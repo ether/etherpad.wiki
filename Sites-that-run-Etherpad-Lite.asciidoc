@@ -21,6 +21,8 @@ Side note: It's humbling how many pad servers are here and how many stay live fo
 
 ·         https://pad.picasoft.net/ (run by french NGO Picasoft member of CHATONS)
 
+·         https://pad.infini.fr/ (run by french NGO Infini member of CHATONS)
+
 ·         https://pad.ouvaton.coop/ (pads removed after 400 days of inactivity)
 
 ·         https://pad.systemli.org/ (pads removed after 30 days of inactivity)
