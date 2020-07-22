@@ -41,7 +41,7 @@
 * [Migrating from old Etherpad to Etherpad](https://github.com/ether/etherpad-lite/wiki/How-to-migrate-the-database-from-Etherpad-to-Etherpad-Lite)
 * [Using Etherpad with MySQL](https://github.com/ether/etherpad-lite/wiki/How-to-use-Etherpad-Lite-with-MySQL)
 * [Customizing the Etherpad web interface](https://github.com/ether/etherpad-lite/wiki/How-to-customize-your-Etherpad-Lite-installation)
-* [Enable import/export functionality with AbiWord (Ubuntu, OpenSuse or SLES)](https://github.com/ether/etherpad-lite/wiki/How-to-enable-importing-and-exporting-different-file-formats-with-AbiWord)
+* [Enable import/export functionality with AbiWord (Ubuntu, openSUSE or SLE)](https://github.com/ether/etherpad-lite/wiki/How-to-enable-importing-and-exporting-different-file-formats-with-AbiWord)
 * [Getting a list of all pads](https://github.com/ether/etherpad-lite/wiki/How-to-list-all-pads)
 * [Providing encrypted web access to Etherpad using SSL certificates](https://github.com/ether/etherpad-lite/wiki/Providing-encrypted-web-access-to-Etherpad-Lite-using-SSL-certificates)
 * [Optimizing Etherpad performance including faster page loads](https://github.com/ether/etherpad-lite/wiki/Optimizing-Etherpad)
