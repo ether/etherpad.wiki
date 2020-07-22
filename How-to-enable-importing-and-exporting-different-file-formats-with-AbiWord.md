@@ -18,7 +18,7 @@ or
 
 The `soffice` executable should now be installed to `/usr/bin/soffice` but you can confirm this by running `which soffice`. Make a note of the path.
 
-## OpenSUSE 11.4
+## openSUSE 11.4
 
 Install abiword by using YaST
 
