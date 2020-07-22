@@ -34,7 +34,7 @@
 * [Putting Etherpad behind a reverse Proxy (HTTPS/SSL)](https://github.com/ether/etherpad-lite/wiki/How-to-put-Etherpad-Lite-behind-a-reverse-Proxy)
 * [Providing encrypted web access to Etherpad using SSL certificates](https://github.com/ether/etherpad-lite/wiki/Providing-encrypted-web-access-to-Etherpad-Lite-using-SSL-certificates)
 * [Using Etherpad with MySQL](https://github.com/ether/etherpad-lite/wiki/How-to-use-Etherpad-Lite-with-MySQL)
-* [Enable import/export functionality with AbiWord (Ubuntu, OpenSuse or SLES)](https://github.com/ether/etherpad-lite/wiki/How-to-enable-importing-and-exporting-different-file-formats-with-AbiWord)
+* [Enable import/export functionality with AbiWord (Ubuntu, openSUSE or SLE)](https://github.com/ether/etherpad-lite/wiki/How-to-enable-importing-and-exporting-different-file-formats-with-AbiWord)
 * [Customizing the Etherpad web interface](https://github.com/ether/etherpad-lite/wiki/How-to-customize-your-Etherpad-Lite-installation)
 * [Optimizing Etherpad performance including faster page loads](https://github.com/ether/etherpad-lite/wiki/Optimizing-Etherpad)
 
