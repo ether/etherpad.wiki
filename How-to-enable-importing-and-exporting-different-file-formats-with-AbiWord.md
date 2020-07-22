@@ -18,9 +18,11 @@ or
 
 The `soffice` executable should now be installed to `/usr/bin/soffice` but you can confirm this by running `which soffice`. Make a note of the path.
 
-## openSUSE 11.4
+## openSUSE Leap 15.2 / Tumbleweed
 
-Install abiword by using YaST
+<pre>
+ zypper in abiword
+</pre>
 
 ### Download and compile AbiWord on SLE-11 (SUSE Linux Enterprise Edition)
 
