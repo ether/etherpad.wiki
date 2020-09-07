@@ -1,12 +1,10 @@
 ## SSL Enabled
 * https://beta.etherpad.org (pads are destroyed after 30 days, used as a testing environment for new features and plugins
-* https://notebook.re
 * https://piratepad.ca
 * https://pad.riseup.net/ (Tor exit enclave and hidden service, pads removed after 30 days of inactivity)
 * https://pad.systemli.org/ (pads removed after 30 days of inactivity)
 * https://notes.typo3.org/
 * https://pad.lqdn.fr/
-* https://pad.okfn.org/ (used for the 2014 Open Knowledge Festival, e.g. [see here](https://pad.okfn.org/p/oddc15thJuly2014))
 * https://tihlde.org/etherpad/
 * https://etherpad.wikimedia.org
 * https://etherpad.fr
@@ -39,6 +37,8 @@
 * https://bitpad.co.nz/ (Tor hidden service, pads removed after 30 days of inactivity)
 * https://primarypad.com/
 * https://tihlde.org/etherpad/
+* https://notebook.re
+* https://pad.okfn.org/ (used for the 2014 Open Knowledge Festival, e.g. [see here](https://pad.okfn.org/p/oddc15thJuly2014))
 
 ## Very old instances or report error on connect, do not use
 * https://etherpad.mozilla.org/
