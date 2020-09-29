@@ -9,6 +9,7 @@ The installation can be done through the command line. Copy and paste then execu
     sudo apt-get update
     sudo apt-get install abiword
 or
+
     sudo apt-get update
     sudo apt-get install libreoffice
 
