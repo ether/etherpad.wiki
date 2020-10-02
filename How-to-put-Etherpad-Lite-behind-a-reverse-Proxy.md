@@ -399,8 +399,8 @@ server {
         proxy_set_header Connection $connection_upgrade;
     }
     
-    location /static {
-        rewrite /static/(.*) /static/$1 break;
+    location /pad/static {
+        rewrite /pad/static/(.*) /static/$1 break;
         proxy_pass http://localhost:9001/;
         proxy_set_header Host $host;
         proxy_buffering off;
