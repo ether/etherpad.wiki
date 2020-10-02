@@ -1,8 +1,8 @@
-Feel free to add your own config examples.   
+Feel free to add your own config examples.
 
 ## node-https (without proxy)
 
-If you want a secure SSL connection to your Etherpad, you can also use a native Node https server, see 
+If you want a secure SSL connection to your Etherpad, you can also use a native Node https server, see
 https://github.com/ether/etherpad-lite/pull/1202 .
 
 Creating Certificate Authorities and self-signed SSL certificates: http://web.archive.org/web/20110704035103/http://www.tc.umn.edu/~brams006/selfsign.html
@@ -11,7 +11,7 @@ Creating Certificate Authorities and self-signed SSL certificates: http://web.ar
 
 Accept `https://` encrypted traffic and force `http://` to `https://`
 
-Simple proxy to accept https traffic and proxy to port `9001` and redirect `http://` traffic dynamically to become `https`. 
+Simple proxy to accept https traffic and proxy to port `9001` and redirect `http://` traffic dynamically to become `https`.
 
 _Includes default paths to letsencrypt cert files (created by running `certbot certonly --standalone -d yourdomain.com ` after installing [certbot](https://certbot.eff.org/docs/install.html))._
 
@@ -49,39 +49,39 @@ console.log('Now proxying port 443 → http://0.0.0.0:'+targetPort +' and redire
 Simple example proxy server implemented in node.js with node-http-proxy.  This example proxies on port 80 and 443.  The port 80 proxy proxies to port 81 (where Apache is listening), and the port 443 proxy connects to Etherpad on port 9001.
 
 ```javascript
-var fs = require('fs'),                                                                                                                                                              
-http = require('http'),                                                                                                                                                              
-https = require('https'),                                                                                                                                                            
-httpProxy = require('http-proxy');                                                                                                                                                   
-                                                                                                                                                                                     
-//                                                                                                                                                                                   
-// Create a HTTP proxy server                                                                                                                                                        
-//                                                                                                                                                                                   
-var regular_proxy = httpProxy.createServer(81, 'localhost').listen(80);                                                                                                              
-                                                                                                                                                                                     
-var routes_json = {                                                                                                                                                                  
-"server.org/pad": "127.0.0.1:9001",                                                                                                                                                  
-".*": "127.0.0.1:81"                                                                                                                                                                 
-};                                                                                                                                                                                   
-                                                                                                                                                                                     
-//                                                                                                                                                                                   
-// Create a HTTPS proxy server                                                                                                                                                       
-//                                                                                                                                                                                   
-var ssl_proxy = httpProxy.createServer({                                                                                                                                             
-    router: routes_json,                                                                                                                                                             
-    https: {                                                                                                                                                                         
-        key: fs.readFileSync('/etc/apache2/ssl/server.org.key', 'utf8'),                                                                                                             
-        cert: fs.readFileSync('/etc/apache2/ssl/server.org.crt', 'utf8'),                                                                                                            
-        ca: fs.readFileSync('/etc/apache2/ssl/gd_bundle.crt', 'utf8')                                                                                                                
-    },                                                                                                                                                                               
-}).listen(443);                                                                                                                                                                      
+var fs = require('fs'),
+http = require('http'),
+https = require('https'),
+httpProxy = require('http-proxy');
+
+//
+// Create a HTTP proxy server
+//
+var regular_proxy = httpProxy.createServer(81, 'localhost').listen(80);
+
+var routes_json = {
+"server.org/pad": "127.0.0.1:9001",
+".*": "127.0.0.1:81"
+};
+
+//
+// Create a HTTPS proxy server
+//
+var ssl_proxy = httpProxy.createServer({
+    router: routes_json,
+    https: {
+        key: fs.readFileSync('/etc/apache2/ssl/server.org.key', 'utf8'),
+        cert: fs.readFileSync('/etc/apache2/ssl/server.org.crt', 'utf8'),
+        ca: fs.readFileSync('/etc/apache2/ssl/gd_bundle.crt', 'utf8')
+    },
+}).listen(443);
 
 ```
 
 ## Apache
 
 General Apache security advice [added 2011-11-26]:<br/>
-Apache users should carefully check their version, and generally check their conf files for a potential security issue as described in http://www.h-online.com/open/news/item/Apache-patch-patches-poorly-1385107.html which could allow access to internal systems if the reverse proxy rules are configured incorrectly. The following configuration appears to be correct and safe, as the proxy statements ends with 
+Apache users should carefully check their version, and generally check their conf files for a potential security issue as described in http://www.h-online.com/open/news/item/Apache-patch-patches-poorly-1385107.html which could allow access to internal systems if the reverse proxy rules are configured incorrectly. The following configuration appears to be correct and safe, as the proxy statements ends with
 a closing "/".
 
 To implement these configs place them in your Apache configuration folder, usually /etc/httpd/conf/ -- If this is new to you then you should read up on Apache virtual hosts and configuration.
@@ -91,11 +91,11 @@ You will need to activate (maybe after having installed) the **mod_proxy**, **mo
 ```Apache
 <VirtualHost *:80>
     ServerName etherpad.domain.org
-    
+
     ProxyVia On
     ProxyRequests Off
     ProxyPreserveHost on
-    
+
     <Location />
         ProxyPass http://localhost:9001/ retry=0 timeout=30
         ProxyPassReverse http://localhost:9001/
@@ -132,10 +132,10 @@ You will need to activate (maybe after having installed) the **mod_proxy**, **mo
         # If you hold wildcard certificates for your domain the next two lines are not necessary.
         SSLCertificateFile "/path/to/etherpad.domain.org/certificate.pem"
         SSLCertificateKeyFile "/path/to/etherpad.domain.org/privatekey.pem"
-        
+
         ProxyVia On
         ProxyRequests Off
-        ProxyPreserveHost on    
+        ProxyPreserveHost on
 
         <Location />
             AuthType Basic
@@ -157,7 +157,7 @@ You will need to activate (maybe after having installed) the **mod_proxy**, **mo
             ProxyPass http://localhost:9001/socket.io retry=0 timeout=30
             ProxyPassReverse http://localhost:9001/socket.io
         </Location>
-        
+
         <Proxy *>
             Options FollowSymLinks MultiViews
             AllowOverride All
@@ -210,7 +210,7 @@ RewriteCond %{REQUEST_URI} !^/up/
 
 ## Mac OS-X Lion Server webapp
 
-/etc/apache2/webapps/org.etherpad.etherpad-lite.plist 
+/etc/apache2/webapps/org.etherpad.etherpad-lite.plist
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -219,7 +219,7 @@ RewriteCond %{REQUEST_URI} !^/up/
 <!-- See man pages for webapp.plist(5) and webappctl(8) for information about this example webapp.plist -->
 
 <plist version="1.0">
-<dict> 
+<dict>
 	<key>includeFiles</key>
 	<array>		<!-- Include files are activated in virtual host when webapp is started -->
 		<string>/etc/apache2/httpd_etherpad.conf</string>
@@ -277,7 +277,7 @@ If you don't want to restrict access to specific group delete
 	<string>/etc/apache2/httpd_etherpad.conf</string>
 
 ```
-from /etc/apache2/webapps/org.etherpad.etherpad-lite.plist 
+from /etc/apache2/webapps/org.etherpad.etherpad-lite.plist
 
 ## Lighttpd
 
@@ -303,53 +303,60 @@ http://redmine.lighttpd.net/wiki/lighttpd/Docs:ModProxy
 ### Https only
 
 ```nginx
+upstream etherpad {
+    server localhost:9001;
+}
+
 server {
-        listen       443;
-        server_name  pad.example.com;
+    listen       443 http2;
+    listen       [::]:443 ssl http2;
+    server_name  pad.example.com;
 
-        access_log  /var/log/nginx/eplite.access.log;
-        error_log   /var/log/nginx/eplite.error.log;
+    access_log  /var/log/nginx/eplite.access.log;
+    error_log   /var/log/nginx/eplite.error.log;
 
-        ssl                  on;
-        ssl_certificate      /etc/nginx/ssl/eplite.crt;
-        ssl_certificate_key  /etc/nginx/ssl/eplite.key;
+    ssl                  on;
+    ssl_certificate      /etc/nginx/ssl/eplite.crt;
+    ssl_certificate_key  /etc/nginx/ssl/eplite.key;
 
-        ssl_session_timeout  5m;
+    ssl_session_timeout  5m;
 
-        ssl_protocols TLSv1 TLSv1.1 TLSv1.2;
-        ssl_prefer_server_ciphers on;
-        ssl_ciphers "EECDH+ECDSA+AESGCM EECDH+aRSA+AESGCM EECDH+ECDSA+SHA384 \
-        EECDH+ECDSA+SHA256 EECDH+aRSA+SHA384 EECDH+aRSA+SHA256 EECDH+aRSA+RC4 \
-        EECDH EDH+aRSA RC4 !aNULL !eNULL !LOW !3DES !MD5 !EXP !PSK !SRP !DSS";
+    ssl_protocols TLSv1.2;
+    ssl_prefer_server_ciphers on;
+    ssl_ciphers "EECDH+ECDSA+AESGCM EECDH+aRSA+AESGCM EECDH+ECDSA+SHA384 \
+    EECDH+ECDSA+SHA256 EECDH+aRSA+SHA384 EECDH+aRSA+SHA256 EECDH+aRSA+RC4 \
+    EECDH EDH+aRSA RC4 !aNULL !eNULL !LOW !3DES !MD5 !EXP !PSK !SRP !DSS";
 
-        location / {
-            proxy_pass             http://localhost:9001/;
-            proxy_set_header       Host $host;
-            proxy_pass_header Server;
-            # be careful, this line doesn't override any proxy_buffering on set in a conf.d/file.conf
-            proxy_buffering off;
-            proxy_set_header X-Real-IP $remote_addr;  # http://wiki.nginx.org/HttpProxyModule
-            proxy_set_header X-Forwarded-For $remote_addr; # EP logs to show the actual remote IP
-            proxy_set_header X-Forwarded-Proto $scheme; # for EP to set secure cookie flag when https is used
-            proxy_set_header Host $host;  # pass the host header                                                   
-            proxy_http_version 1.1;  # recommended with keepalive connections                                                    
-            # WebSocket proxying - from http://nginx.org/en/docs/http/websocket.html
-            proxy_set_header Upgrade $http_upgrade;
-            proxy_set_header Connection $connection_upgrade;
+    location / {
+        proxy_pass         http://etherpad;
+        proxy_buffering    off; # be careful, this line doesn't override any proxy_buffering on set in a conf.d/file.conf
+        proxy_set_header   Host $host;
+        proxy_pass_header  Server;
 
-        }
+        # Note you might want to pass these headers etc too.
+        proxy_set_header    X-Real-IP $remote_addr; # https://nginx.org/en/docs/http/ngx_http_proxy_module.html
+        proxy_set_header    X-Forwarded-For $remote_addr; # EP logs to show the actual remote IP
+        proxy_set_header    X-Forwarded-Proto $scheme; # for EP to set secure cookie flag when https is used
+        proxy_http_version  1.1; # recommended with keepalive connections
+
+        # WebSocket proxying - from https://nginx.org/en/docs/http/websocket.html
+        proxy_set_header  Upgrade $http_upgrade;
+        proxy_set_header  Connection $connection_upgrade;
+    }
 }
 
 # we're in the http context here
 map $http_upgrade $connection_upgrade {
-  default upgrade;
-  ''      close;
+    default upgrade;
+    ''      close;
 }
 
+# enforce HTTPS
 server {
-    listen      80;
-    server_name pad.example.com;
-    rewrite     ^(.*)   https://$server_name$1 permanent;
+    listen       80;
+    listen       [::]:80;
+    server_name  pad.example.com;
+    return 301   https://$host$request_uri;
 }
 ```
 
@@ -357,148 +364,154 @@ In newer versions of nginx you can use:
 
 ```nginx
 server {
-        listen       443 ssl;
-        server_name  pad.example.com;
+    listen       443 http2;
+    listen       [::]:443 ssl http2;
+    server_name  pad.example.com;
 
-        access_log  /var/log/nginx/eplite.access.log;
-        error_log   /var/log/nginx/eplite.error.log;
+    access_log  /var/log/nginx/eplite.access.log;
+    error_log   /var/log/nginx/eplite.error.log;
 
-        ssl_certificate      /etc/nginx/ssl/eplite.crt;
-        ssl_certificate_key  /etc/nginx/ssl/eplite.key;
+    ssl_certificate      /etc/nginx/ssl/eplite.crt;
+    ssl_certificate_key  /etc/nginx/ssl/eplite.key;
 
-        location / { ... }
+    location / { ... }
 }
 ...
 ```
 ### from subdirectory URL
 
 ```nginx
-    location /pad {        
-        rewrite                /pad/(.*) /$1 break;
-        rewrite                ^/pad$ /pad/ permanent; 
-        proxy_pass             http://localhost:9001/;
-        proxy_pass_header Server;
-        proxy_redirect         / /pad/;
-        proxy_set_header       Host $host;
-        proxy_buffering off;
-    }
-    
-    location /pad/socket.io {
-        rewrite /pad/socket.io/(.*) /socket.io/$1 break;
-        proxy_pass http://localhost:9001/;
-        proxy_redirect         / /pad/;
-        proxy_set_header Host $host;
-        proxy_buffering off;
-        proxy_set_header X-Real-IP $remote_addr;  # http://wiki.nginx.org/HttpProxyModule
-        proxy_set_header X-Forwarded-For $remote_addr; # EP logs to show the actual remote IP
-        proxy_set_header X-Forwarded-Proto $scheme; # for EP to set secure cookie flag when https is used
-        proxy_set_header Host $host;  # pass the host header                                                   
-        proxy_http_version 1.1;  # recommended with keepalive connections                                                    
-        # WebSocket proxying - from http://nginx.org/en/docs/http/websocket.html
-        proxy_set_header Upgrade $http_upgrade;
-        proxy_set_header Connection $connection_upgrade;
-    }
-    
-    location /pad/static {
-        rewrite /pad/static/(.*) /static/$1 break;
-        proxy_pass http://localhost:9001/;
-        proxy_set_header Host $host;
-        proxy_buffering off;
-    }
-
-# we're in the http context here
-map $http_upgrade $connection_upgrade {
-  default upgrade;
-  ''      close;
-}
-
-
-```
-### Hosted at / with rewrite rules to allow /padname
-```nginx
-upstream etherpad-lite {
-    server 127.0.0.1:9001;
+upstream etherpad {
+    server localhost:9001;
 }
 
 server {
-    listen 80 default_server;
-    location / {
-        rewrite ^/$ / break;
-        rewrite ^/locales/(.*) /locales/$1 break;
-        rewrite ^/locales.json /locales.json break;
-        rewrite ^/admin(.*) /admin/$1 break;
-        rewrite ^/p/(.*) /p/$1 break;
-        rewrite ^/static/(.*) /static/$1 break;
-        rewrite ^/pluginfw/(.*) /pluginfw/$1 break;
-        rewrite ^/javascripts/(.*) /javascripts/$1 break;
-        rewrite ^/socket.io/(.*) /socket.io/$1 break;
-        rewrite ^/ep/(.*) /ep/$1 break;
-        rewrite ^/minified/(.*) /minified/$1 break;
-        rewrite ^/api/(.*) /api/$1 break;
-        rewrite ^/ro/(.*) /ro/$1 break;
-        rewrite ^/error/(.*) /error/$1 break;
-        rewrite ^/jserror(.*) /jserror$1 break;
-        rewrite ^/redirect(.*) /redirect$1 break;
-        rewrite /favicon.ico /favicon.ico break;
-        rewrite /robots.txt /robots.txt break;
-        rewrite /(.*) /p/$1;
-        proxy_buffering off;
-        proxy_set_header Host $host;
-        proxy_pass http://etherpad-lite;
-        proxy_set_header X-Real-IP $remote_addr;  # http://wiki.nginx.org/HttpProxyModule
-        proxy_set_header X-Forwarded-For $remote_addr; # EP logs to show the actual remote IP
-        proxy_set_header X-Forwarded-Proto $scheme; # for EP to set secure cookie flag when https is used
-        proxy_set_header Host $host;  # pass the host header                                                   
-        proxy_http_version 1.1;  # recommended with keepalive connections                                                    
-        # WebSocket proxying - from http://nginx.org/en/docs/http/websocket.html
-        proxy_set_header Upgrade $http_upgrade;
-        proxy_set_header Connection $connection_upgrade;
-        proxy_pass_header Server;
+    ...
+
+    location /pad {
+        rewrite         /pad/(.*) /$1 break;
+        rewrite         ^/pad$ /pad/ permanent;
+        proxy_redirect  / /pad/;
+
+        proxy_pass         http://etherpad;
+        proxy_buffering    off; # be careful, this line doesn't override any proxy_buffering on set in a conf.d/file.conf
+        proxy_set_header   Host $host;
+        proxy_pass_header  Server;
+
+        # Note you might want to pass more headers etc too. See above configs.
+    }
+
+    location /pad/socket.io {
+        rewrite         /pad/socket.io/(.*) /socket.io/$1 break;
+        proxy_redirect  / /pad/;
+
+        proxy_pass         http://etherpad;
+        proxy_buffering    off; # be careful, this line doesn't override any proxy_buffering on set in a conf.d/file.conf
+        proxy_set_header   Host $host;
+        proxy_pass_header  Server;
+
+        # Note you might want to pass more headers etc too. See above configs.
+    }
+
+    location /pad/static {
+        rewrite  /pad/static/(.*) /static/$1 break;
+
+        proxy_pass         http://etherpad;
+        proxy_buffering    off; # be careful, this line doesn't override any proxy_buffering on set in a conf.d/file.conf
+        proxy_set_header   Host $host;
+        proxy_pass_header  Server;
+
+        # Note you might want to pass more headers etc too. See above configs.
     }
 }
-# we're in the http context here
-map $http_upgrade $connection_upgrade {
-  default upgrade;
-  ''      close;
+```
+### Hosted at / with rewrite rules to allow /padname
+```nginx
+upstream etherpad {
+    server localhost:9001;
+}
+
+server {
+    ...
+
+    location / {
+        rewrite  ^/$ / break;
+        rewrite  ^/locales/(.*) /locales/$1 break;
+        rewrite  ^/locales.json /locales.json break;
+        rewrite  ^/admin(.*) /admin/$1 break;
+        rewrite  ^/p/(.*) /p/$1 break;
+        rewrite  ^/static/(.*) /static/$1 break;
+        rewrite  ^/pluginfw/(.*) /pluginfw/$1 break;
+        rewrite  ^/javascripts/(.*) /javascripts/$1 break;
+        rewrite  ^/socket.io/(.*) /socket.io/$1 break;
+        rewrite  ^/ep/(.*) /ep/$1 break;
+        rewrite  ^/minified/(.*) /minified/$1 break;
+        rewrite  ^/api/(.*) /api/$1 break;
+        rewrite  ^/ro/(.*) /ro/$1 break;
+        rewrite  ^/error/(.*) /error/$1 break;
+        rewrite  ^/jserror(.*) /jserror$1 break;
+        rewrite  ^/redirect(.*) /redirect$1 break;
+        rewrite  /favicon.ico /favicon.ico break;
+        rewrite  /robots.txt /robots.txt break;
+        rewrite  /(.*) /p/$1;
+
+        proxy_pass         http://etherpad;
+        proxy_buffering    off; # be careful, this line doesn't override any proxy_buffering on set in a conf.d/file.conf
+        proxy_set_header   Host $host;
+        proxy_pass_header  Server;
+
+        # Note you might want to pass more headers etc too. See above configs.
+    }
 }
 ```
 
 ### Hosted at `/` with friendly URLs for pads
 
 ```nginx
-    upstream etherpad-lite {
-        server 127.0.0.1:8080;
+upstream etherpad {
+    server localhost:9001;
+}
+
+server {
+    ...
+
+    # Allow normal files to pass through
+    location ~ ^/(locales/|locales.json|admin/|static/|pluginfw/|javascripts/|socket.io/|ep/|minified/|api/|ro/|error/|jserror/|favicon.ico|robots.txt) {
+        proxy_pass         http://etherpad;
+        proxy_buffering    off; # be careful, this line doesn't override any proxy_buffering on set in a conf.d/file.conf
+        proxy_set_header   Host $host;
+        proxy_pass_header  Server;
+
+        # Note you might want to pass more headers etc too. See above configs.
     }
 
-    server {
-        listen       80;
- 
-        # Allow normal files to pass through
-        location ~ ^/(locales/|locales.json|admin/|static/|pluginfw/|javascripts/|socket.io/|ep/|minified/|api/|ro/|error/|jserror/|favicon.ico|robots.txt) {
-                proxy_buffering off;
-                proxy_pass http://etherpad-lite;
-        }
-
-        # Redirect to force /p/* URLs to the friendly version
-        location /p/ {
-                rewrite ^/p/(.*) /$1 redirect;
-        }
-
-        # Match the home page
-        location ~ ^/$ {
-                proxy_buffering off;
-                proxy_pass http://etherpad-lite;
-        }
-
-        # Handle pad URLs here
-        location / {
-                proxy_buffering off;
-                proxy_pass http://etherpad-lite/p/;
-                proxy_redirect / /p/;
-                proxy_pass_header Server;
-                # Note you might want to pass headers etc, see above configs.
-        }
+    # Redirect to force /p/* URLs to the friendly version
+    location /p/ {
+        rewrite  ^/p/(.*) /$1 redirect;
     }
+
+    # Match the home page
+    location ~ ^/$ {
+        proxy_pass         http://etherpad;
+        proxy_buffering    off; # be careful, this line doesn't override any proxy_buffering on set in a conf.d/file.conf
+        proxy_set_header   Host $host;
+        proxy_pass_header  Server;
+
+        # Note you might want to pass more headers etc too. See above configs.
+    }
+
+    # Handle pad URLs here
+    location / {
+        proxy_redirect  / /p/;
+
+        proxy_pass         http://etherpad/p/;
+        proxy_buffering    off; # be careful, this line doesn't override any proxy_buffering on set in a conf.d/file.conf
+        proxy_set_header   Host $host;
+        proxy_pass_header  Server;
+
+        # Note you might want to pass more headers etc too. See above configs.
+    }
+}
 ```
 
 ## IIS 6 - This is currently part tested.
