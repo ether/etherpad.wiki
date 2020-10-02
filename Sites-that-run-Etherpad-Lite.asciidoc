@@ -57,4 +57,4 @@ Side note: It's humbling how many pad servers are here and how many stay live fo
 
 ·         https://docs.valenciatech.com (run by VALENCIATECH - Servicios de Informática in Valencia,Spain)
 
-.         https://pad.disroot.org
+·         https://pad.disroot.org
