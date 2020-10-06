@@ -122,7 +122,7 @@ end script
 
 script
   cd $EPHOME/
-  exec su -s /bin/sh -c 'exec "$0" "$@"' $EPUSER -- node node_modules/ep_etherpad-lite/node/server.js \
+  exec su -s /bin/sh -c 'exec "$0" "$@"' $EPUSER -- node --experimental-worker node_modules/ep_etherpad-lite/node/server.js \
                         >> $EPLOGS/access.log \
                         2>> $EPLOGS/error.log
 end script
@@ -194,7 +194,7 @@ end script
 START_CMD="/home/etherpad-lite-dev/bin/run.sh > /var/log/etherpad.log 2>&1 &"
 NAME="etherpad"
 PGREP_STRING="/home/etherpad-lite-dev/bin/run.sh"
-PGREP_NODE_STRING="node /home/etherpad-lite-dev/node_modules/ep_etherpad-lite/node/server.js"
+PGREP_NODE_STRING="node --experimental-worker /home/etherpad-lite-dev/node_modules/ep_etherpad-lite/node/server.js"
 PID_FILE="/var/run/etherpad/etherpad-dev.pid"
 USER="etherpad-lite"
 
@@ -424,7 +424,7 @@ stop() {
 4. Copy this File into Directory /etc/conf.d/ (Change as necessary)
 ```
 ETHERPATH="/local/etherpad-lite/"
-ARGS="node_modules/ep_etherpad-lite/node/server.js"
+ARGS="--experimental-worker node_modules/ep_etherpad-lite/node/server.js"
 ETHERLOG="${ETHERPATH}/log/error.log"
 USER="etherpad-lite"
 PIDFILE="/var/run/etherpad-lite.pid"
