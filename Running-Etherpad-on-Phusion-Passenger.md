@@ -24,7 +24,7 @@ At this time, it is not possible to run Etherpad on Phusion Passenger for Apache
 
 ## Phusion Passenger Standalone
 
-You need to pass `--app-type node --startup-file node_modules/ep_etherpad-lite/node/server.js` to Phusion Passenger Standalone. Here is an example, which starts Etherpad in Phusion Passenger Standalone on port 9001:
+You need to pass `--app-type node --experimental-worker --startup-file node_modules/ep_etherpad-lite/node/server.js` to Phusion Passenger Standalone. Here is an example, which starts Etherpad in Phusion Passenger Standalone on port 9001:
 
     cd /path-to-etherpad
-    passenger start --app-type node --startup-file node_modules/ep_etherpad-lite/node/server.js --port 9001
+    passenger start --app-type node --experimental-worker --startup-file node_modules/ep_etherpad-lite/node/server.js --port 9001
