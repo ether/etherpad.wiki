@@ -39,3 +39,15 @@ PostgreSQL:
 create or replace view v_pads as select substring(key from 'pad:(.*):revs:0') as name from store where key ~ 'pad:.*:revs:0' order by key;
 select * from v_pads;
 ```
+
+-----
+
+Alternatively you can use [Etherpad API](https://etherpad.org/doc/latest/#index_http_api).
+
+```bash
+ETHERPAD_HOST='https://pad.example.com'
+ETHERPAD_API_KEY='...' # can be found in APIKEY.txt file in the Etherpad installation directory
+LIST_PADS_URL="${ETHERPAD_HOST}/api/listAllPads?apikey=${ETHERPAD_API_KEY}"
+
+curl -s -X GET "${LIST_PADS_URL}" | jq -r '.data.padIDs[]'
+```
