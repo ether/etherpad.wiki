@@ -57,6 +57,7 @@
 ### for Developers
 
 * [Creating a plugin](https://github.com/ether/etherpad-lite/wiki/Creating-a-plugin)
+* [Automatically deploying your plugin to npmjs on commit to Github](https://github.com/ether/etherpad-lite/wiki/Plugins:-Automatically-publishing-to-npm-on-commit-to-Github-Repo)
 * [Building a local Etherpad development VM with Vagrant](https://github.com/rhelmer/etherpad-vagrant#readme)
 * [Manipulating the database](https://github.com/ether/etherpad-lite/wiki/Manipulating-the-database)
 * [Adding a new font icon to Etherpad](https://github.com/ether/etherpad-lite/wiki/Adding-a-new-font-icon-to-fontawesome-etherpad)
