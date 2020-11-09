@@ -1,8 +1,7 @@
 ### General
 
 * [FAQ](https://github.com/ether/etherpad-lite/wiki/FAQ)
-* [Sites that run Etherpad Lite](https://github.com/ether/etherpad-lite/wiki/Sites-that-run-Etherpad-Lite)
-* [Sites that run Etherpad](https://github.com/ether/etherpad-lite/wiki/Sites-that-run-Etherpad)
+* [Sites that run Etherpad](https://github.com/ether/etherpad-lite/wiki/Sites-that-run-Etherpad-Lite)
 * [Third party apps with Etherpad support](https://github.com/ether/etherpad-lite/wiki/Third-party-web-services-that-have-support-for-Etherpad-Lite)
 
 ### Resources
@@ -15,6 +14,7 @@
 * [Plugins (wishlist)](https://github.com/ether/etherpad-lite/wiki/Plugin-Wishlist)
 * [Stefan's nightly builds (Windows + .deb)](http://www.stefans-entwicklerecke.de/downloads/)
 * [Etherpad URIs / URLs to specific resources IE export](https://github.com/ether/etherpad-lite/wiki/URI-Paths)
+* [Etherpad Full data export](https://github.com/ether/etherpad-lite/wiki/Understanding-Etherpad%27s-Full-Data-Export-capabilities)
 
 ### For Developers
 * [Introduction to the source](https://github.com/ether/etherpad-lite/wiki/Introduction-to-the-source)
