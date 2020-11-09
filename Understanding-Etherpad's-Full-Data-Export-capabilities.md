@@ -7,9 +7,9 @@ Microsoft leverage OneDrive to introduce Version History functionality but alas 
 
 Etherpad is the only editor which allows complete data portability including historic edits and changes without compromise.  This makes Etherpad the most truthful format, editor and therefor document.  Etherpad provides plugins to achieve historical comparisons:
 
-["Who Did What?"](https://www.npmjs.org/package/ep_who_did_what)
-["What have I missed?"](https://www.npmjs.org/package/ep_what_have_i_missed)
-["Timeslider Diff"](https://www.npmjs.org/package/ep_timesliderdiff)
+* ["Who Did What?"](https://www.npmjs.org/package/ep_who_did_what)
+* ["What have I missed?"](https://www.npmjs.org/package/ep_what_have_i_missed)
+* ["Timeslider Diff"](https://www.npmjs.org/package/ep_timesliderdiff)
 
 -- These plugins can be installed after-the-fact and used when required.
 
