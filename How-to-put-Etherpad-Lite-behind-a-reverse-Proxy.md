@@ -303,10 +303,6 @@ http://redmine.lighttpd.net/wiki/lighttpd/Docs:ModProxy
 ### Https only
 
 ```nginx
-upstream etherpad {
-    server localhost:9001;
-}
-
 server {
     listen       443 ssl http2;
     listen       [::]:443 ssl http2;
@@ -328,7 +324,7 @@ server {
     EECDH EDH+aRSA RC4 !aNULL !eNULL !LOW !3DES !MD5 !EXP !PSK !SRP !DSS";
 
     location / {
-        proxy_pass         http://etherpad;
+        proxy_pass         http://127.0.0.1:9001;
         proxy_buffering    off; # be careful, this line doesn't override any proxy_buffering on set in a conf.d/file.conf
         proxy_set_header   Host $host;
         proxy_pass_header  Server;
@@ -381,10 +377,6 @@ server {
 ### from subdirectory URL
 
 ```nginx
-upstream etherpad {
-    server localhost:9001;
-}
-
 server {
     ...
 
@@ -393,7 +385,7 @@ server {
         rewrite         ^/pad$ /pad/ permanent;
         proxy_redirect  / /pad/;
 
-        proxy_pass         http://etherpad;
+        proxy_pass         http://127.0.0.1:9001;
         proxy_buffering    off; # be careful, this line doesn't override any proxy_buffering on set in a conf.d/file.conf
         proxy_set_header   Host $host;
         proxy_pass_header  Server;
@@ -405,7 +397,7 @@ server {
         rewrite         /pad/socket.io/(.*) /socket.io/$1 break;
         proxy_redirect  / /pad/;
 
-        proxy_pass         http://etherpad;
+        proxy_pass         http://127.0.0.1:9001;
         proxy_buffering    off; # be careful, this line doesn't override any proxy_buffering on set in a conf.d/file.conf
         proxy_set_header   Host $host;
         proxy_pass_header  Server;
@@ -416,7 +408,7 @@ server {
     location /pad/static {
         rewrite  /pad/static/(.*) /static/$1 break;
 
-        proxy_pass         http://etherpad;
+        proxy_pass         http://127.0.0.1:9001;
         proxy_buffering    off; # be careful, this line doesn't override any proxy_buffering on set in a conf.d/file.conf
         proxy_set_header   Host $host;
         proxy_pass_header  Server;
@@ -427,10 +419,6 @@ server {
 ```
 ### Hosted at / with rewrite rules to allow /padname
 ```nginx
-upstream etherpad {
-    server localhost:9001;
-}
-
 server {
     ...
 
@@ -455,7 +443,7 @@ server {
         rewrite  /robots.txt /robots.txt break;
         rewrite  /(.*) /p/$1;
 
-        proxy_pass         http://etherpad;
+        proxy_pass         http://127.0.0.1:9001;
         proxy_buffering    off; # be careful, this line doesn't override any proxy_buffering on set in a conf.d/file.conf
         proxy_set_header   Host $host;
         proxy_pass_header  Server;
@@ -468,16 +456,12 @@ server {
 ### Hosted at `/` with friendly URLs for pads
 
 ```nginx
-upstream etherpad {
-    server localhost:9001;
-}
-
 server {
     ...
 
     # Allow normal files to pass through
     location ~ ^/(locales/|locales.json|admin/|static/|pluginfw/|javascripts/|socket.io/|ep/|minified/|api/|ro/|error/|jserror/|favicon.ico|robots.txt) {
-        proxy_pass         http://etherpad;
+        proxy_pass         http://127.0.0.1:9001;
         proxy_buffering    off; # be careful, this line doesn't override any proxy_buffering on set in a conf.d/file.conf
         proxy_set_header   Host $host;
         proxy_pass_header  Server;
@@ -492,7 +476,7 @@ server {
 
     # Match the home page
     location ~ ^/$ {
-        proxy_pass         http://etherpad;
+        proxy_pass         http://127.0.0.1:9001;
         proxy_buffering    off; # be careful, this line doesn't override any proxy_buffering on set in a conf.d/file.conf
         proxy_set_header   Host $host;
         proxy_pass_header  Server;
@@ -504,7 +488,7 @@ server {
     location / {
         proxy_redirect  / /p/;
 
-        proxy_pass         http://etherpad/p/;
+        proxy_pass         http://127.0.0.1:9001;
         proxy_buffering    off; # be careful, this line doesn't override any proxy_buffering on set in a conf.d/file.conf
         proxy_set_header   Host $host;
         proxy_pass_header  Server;
