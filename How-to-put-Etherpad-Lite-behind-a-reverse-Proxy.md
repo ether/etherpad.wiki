@@ -207,7 +207,52 @@ RewriteCond %{REQUEST_URI} !^/historicalSearch
 RewriteCond %{REQUEST_URI} !^/fileUpload/
 RewriteCond %{REQUEST_URI} !^/up/
 ```
+## HAproxy
+During the setup phase, **HAProxy** can work in HTTP mode, processing layer 7 information. It detects automatically the **Connection: Upgrade** exchange and is ready to switch to tunnel mode if the upgrade negotiation succeeds. During this phase, there are 3 timeouts involved:
 
+1.  **timeout client**: client inactivity
+2.  **timeout connect**: allowed TCP connection establishment time
+3.  **timeout server**: allowed time to the server to process the request
+
+If everything goes well, the **websocket** is established, then **HAProxy** fails over to tunnel mode, no data is analyzed anymore (and anyway, **websocket** does not speak HTTP). There is a single timeout involved:
+
+1.  **timeout tunnel**: take precedence over client and server timeout
+
+**timeout connect** is not used since the TCP connection is already established 🙂
+
+Sample simple config:
+/etc/haproxy/haproxy.cfg
+```  
+    frontend http
+        mode http
+        bind                    *:80
+        bind                    *:443 ssl crt  /path/to/your/cert.pem no-sslv3 alpn h2,http/1.1
+        option http-keep-alive
+        compression algo gzip
+        http-request redirect scheme https code 301 unless { ssl_fc }
+        acl		  PAD_ACL     hdr(host)   -i pad.exemple.net
+        use_backend   PAD         if          PAD_ACL
+
+    backend PAD
+        option httplog
+        option  http-server-close
+        option  dontlognull
+        option  redispatch
+        option  contstats
+        retries 3
+        backlog 10000
+        timeout client          25s
+        timeout connect          5s
+        timeout server          25s
+        timeout tunnel        3600s
+        timeout http-keep-alive  1s
+        timeout http-request    15s
+        timeout queue           30s
+        timeout tarpit          60s
+        option forwardfor
+        http-request add-header X-Forwarded-Proto https if { ssl_fc }
+        server                  PAD     SERVER_IP:9001
+```
 ## Mac OS-X Lion Server webapp
 
 /etc/apache2/webapps/org.etherpad.etherpad-lite.plist
