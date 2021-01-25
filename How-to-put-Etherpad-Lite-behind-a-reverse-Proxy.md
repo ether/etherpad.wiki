@@ -222,7 +222,7 @@ If everything goes well, the **websocket** is established, then **HAProxy** fail
 
 Sample config with redirect HTTP (:80) to HTTPS (:443):
 /etc/haproxy/haproxy.cfg
-```  
+```
     frontend http
         mode http
         bind                    *:80
