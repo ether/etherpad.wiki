@@ -220,7 +220,7 @@ If everything goes well, the **websocket** is established, then **HAProxy** fail
 
 **timeout connect** is not used since the TCP connection is already established 🙂
 
-Sample simple config:
+Sample config with redirect HTTP (:80) to HTTPS (:443):
 /etc/haproxy/haproxy.cfg
 ```  
     frontend http
@@ -230,7 +230,7 @@ Sample simple config:
         option http-keep-alive
         compression algo gzip
         http-request redirect scheme https code 301 unless { ssl_fc }
-        acl		  PAD_ACL     hdr(host)   -i pad.exemple.net
+        acl	      PAD_ACL     hdr(host)   -i pad.exemple.net
         use_backend   PAD         if          PAD_ACL
 
     backend PAD
@@ -251,7 +251,7 @@ Sample simple config:
         timeout tarpit          60s
         option forwardfor
         http-request add-header X-Forwarded-Proto https if { ssl_fc }
-        server                  PAD     SERVER_IP:9001
+        server                  PAD     SERVER_IP:9001 ckeck
 ```
 ## Mac OS-X Lion Server webapp
 
