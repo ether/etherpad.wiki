@@ -4,7 +4,7 @@ Important Note: Before you get started you might want to use [development settin
 ## tl;dr
 > I'm lazy, I don't want to read.  Show me a video instead.
 
-[A video for how to setup etherpad as a dev environment and to create a plugin.] (https://www.youtube.com/watch?v=-pCNSqZF1dw)
+[A video for how to setup etherpad as a dev environment and to create a plugin.](https://www.youtube.com/watch?v=-pCNSqZF1dw)
 
 # What is a plugin?
 Etherpad-Lite allows you to extend its functionality with plugins. A plugin registers functions for certain API hooks (thus certain features of etherpad-lite) to add its own functionality to these.
