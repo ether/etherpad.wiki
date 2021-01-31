@@ -17,4 +17,12 @@
 ```
 3. Run etherpad lite
    
-   > Note: If you get `Error: Cannot find module 'redis'` you need to run `npm install redis` or `npm install hiredis redis` in the directory `src`.
+* If you get `Error: Cannot find module 'redis'` you need to run `npm install redis` or `npm install hiredis redis` in the directory `src`.
+
+* If you get `Error: Callback was already called`, you may find help with [this issue](https://github.com/ether/etherpad-lite/issues/4693) or by configuring the database with this format:
+```json
+  "dbType": "${DB_TYPE:redis}",
+  "dbSettings": {
+    "port":     "${DB_PORT:redis://:PASSWORD@HOST:PORT}"
+  }
+```
