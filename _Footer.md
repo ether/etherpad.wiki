@@ -1,1 +1,1 @@
-footer!!  Nah!
+footer!!  Why can public users edit this?!
