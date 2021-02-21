@@ -1,4 +1,4 @@
-Admins are able to view available plugins at `<etherpad-instance>/admin/plugins`, which also allows you to install or uninstall plugins. For a list of available plugins, see the ["Plugin, a list" page](Plugin,-a-list).
+Admins are able to view available plugins at `<etherpad-instance>/admin/plugins`, which also allows you to install or uninstall plugins. For a list of available plugins, see the [Plugins site](https://static.etherpad.org).
 
 ## Installing Plugins with Admin Interface
 
