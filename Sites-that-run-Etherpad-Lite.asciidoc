@@ -45,7 +45,7 @@ Side note: It's humbling how many pad servers are here and how many stay live fo
 
 ·         https://yopad.eu (run by German Federal Youth Council DBJR)
 
-·         https://pad.pedeagua.org/ (run by brazillian NGO Caminho das Águas)
+·         https://pad.aguas.ml/ (run by brazillian NGO Caminho das Águas)
 
 ·         https://etherpad.devol.it (run by italian NGO devol)
 
