@@ -405,7 +405,7 @@ In newer versions of nginx you can use:
 
 ```nginx
 server {
-    listen       443 http2;
+    listen       443 ssl http2;
     listen       [::]:443 ssl http2;
     server_name  pad.example.com;
 
