@@ -33,11 +33,10 @@ ep_PLUGINNAME/
  + ep.json
  + package.json
 ```
-If your plugin includes client-side hooks, put them in `static/js/`. If you're adding in CSS or image files, you should put those files in `static/css/ `and `static/image/`, respectively.
+
+If your plugin includes client-side hooks, put them in `static/js/`. If you're adding in CSS or image files, you should put those files in `static/css/ `and `static/image/`, respectively. The front end **will not** load assets from outside of the `static/` directory of your plugin.
 
 If your plugin adds or modifies the front end HTML (e.g. adding buttons or changing their functions), you should put the necessary HTML code for such operations in `templates/`, in files of type ".ejs", since Etherpad-Lite uses [EJS](https://github.com/visionmedia/ejs) for HTML templating.
-
-A Standard directory structure like this makes it easier to navigate through your code. That said, please note, that none of this is actually *required* to make your plugin run, but it might come in handy some day...
 
 ### ep.json
 This file registers callback functions (hooks), indicates the parts of a plugin and the order of execution. Hooks are events for certain processes in Etherpad Lite; a documentation of all available hooks can be found in the docs.
