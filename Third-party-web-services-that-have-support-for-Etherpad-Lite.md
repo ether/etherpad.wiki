@@ -15,3 +15,4 @@
 * [Discourse](https://github.com/fuerst/embed-etherpad-lite)
 * [etherpad-cli](https://github.com/rogierlommers/etherpad-cli)
 * [HumHub](https://www.humhub.com/en/marketplace/notes/)
+* [Joomla](https://github.com/joomdev/etherpad-for-joomla)
