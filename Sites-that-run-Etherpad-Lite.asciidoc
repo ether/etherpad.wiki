@@ -59,6 +59,4 @@ Side note: It's humbling how many pad servers are here and how many stay live fo
 
 ·         https://pad.piratensommer.de (run by the https://www.piraten-sachsen.de[Piraten Sachsen])
 
-·         https://etherpad.p2pu.org/ (run by https://www.p2pu.org[Peer 2 Peer University]
-
-·         http://xeiqjt36taszvdhfe2sdkvd6tw4siqgh2bko4mvr6a5fg36gzfdam5qd.onion (Tor hidden service only, includes following modules: headlines, markdown, comments, aligning, font colouring, embedded hyperlinks)
+·         https://etherpad.p2pu.org/ (run by https://www.p2pu.org[Peer 2 Peer University])
