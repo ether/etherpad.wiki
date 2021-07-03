@@ -655,3 +655,21 @@ example.com/static {
     proxy / localhost:9001/static
 }
 ```
+## Traefik 2 ( Docker )
+
+With Labels
+```
+traefik.docker.network 	yourfrontendnetwork # Required if connected to multiple Networks
+traefik.enable 	true
+
+traefik.http.middlewares.sslheader.headers.customrequestheaders.X-Forwarded-Proto 	https # Required if eg Authelia is used
+
+traefik.http.routers.etherpad.entrypoints 	websecure
+traefik.http.routers.etherpad.middlewares 	sslheader
+traefik.http.routers.etherpad.rule 	Host(`pad.yourdomain`)
+traefik.http.routers.etherpad.service 	etherpad
+traefik.http.routers.etherpad.tls.certresolver 	yourcertresolver
+
+traefik.http.services.etherpad.loadbalancer 	9001
+traefik.http.services.etherpad.loadbalancer.passhostheader 	true
+```
