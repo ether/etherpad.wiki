@@ -610,7 +610,7 @@ Example setting block
 ```
 The only gotcha here is that admins need to be aware that JSON requires a , between objects so need to prefix "ep_MY_PLUGIN_NAME" with a "," resulting in ",ep_MY_PLUGIN_NAME".  We need a perma solution for this that makes it easier for plugins to manage settings and apply settings.
 
-# My plugin hasn't showed up in Etherpad and I published with an ep_ prefix.
+# My plugin hasn't shown up in Etherpad and I published it with an ep_ prefix.
 
 Due to an NPM bug we have to maintain the [Etherpad plugin list](https://static.etherpad.org/plugins.json)..
 This list is updated every hour and your plugin should be there after the next update.
