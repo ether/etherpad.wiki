@@ -45,10 +45,25 @@ This file registers callback functions (hooks), indicates the parts of a plugin 
   "parts": [
     {
       "name": "main",
+      "client_hooks": {
+        "aceEditEvent": "ep_PLUGINNAME/static/js/index",
+        "postToolbarInit": "ep_PLUGINNAME/static/js/index",
+        "aceDomLineProcessLineAttributes": "ep_PLUGINNAME/static/js/index",
+        "postAceInit": "ep_PLUGINNAME/static/js/index",
+        "aceInitialized": "ep_PLUGINNAME/static/js/index",
+        "aceAttribsToClasses": "ep_PLUGINNAME/static/js/index",
+        "collectContentPre": "ep_PLUGINNAME/static/js/shared",
+        "aceRegisterBlockElements": "ep_PLUGINNAME/static/js/index"
+      },
       "hooks": {
-        "authorize" : "ep_PLUGINNAME/YOURFILE:FUNCTIONNAME1",
+        "authorize": "ep_PLUGINNAME/YOURFILE:FUNCTIONNAME1",
         "authenticate": "ep_PLUGINNAME/YOURFILE:FUNCTIONNAME2",
         "expressCreateServer": "ep_PLUGINNAME/YOURFILE:FUNCTIONNAME3"
+        "eejsBlock_editbarMenuLeft": "ep_PLUGINNAME/index",
+        "collectContentPre": "ep_PLUGINNAME/static/js/shared",
+        "collectContentPost": "ep_PLUGINNAME/static/js/shared",
+        "padInitToolbar": "ep_PLUGINNAME/index",
+        "getLineHTMLForExport": "ep_PLUGINNAME/index"
       }
     }
   ]
