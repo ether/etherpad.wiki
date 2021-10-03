@@ -6,7 +6,7 @@ Important Note: Before you get started you might want to use [development settin
 
 [A video for how to setup etherpad as a dev environment and to create a plugin.](https://www.youtube.com/watch?v=-pCNSqZF1dw)
 
-# Start and Create your new ep_plugin with all mandatory folders and files in a breeze
+# Create your new ep_plugin with all mandatory folders and files in a breeze
 Copy-paste the content of the gist ep_newplugin.txt into your terminal and change the name of the plugin folder to your plugin name.
 https://gist.github.com/lisandi/e2ed83af0862e0f013150da58ad160c5
 
