@@ -66,11 +66,64 @@ This must be an ordinary npm [package file](http://npmjs.org/doc/json.html), des
   "name": "ep_PLUGINNAME",
   "version": "0.0.1",
   "description": "DESCRIPTION",
-  "author": "USERNAME (REAL NAME) <MAIL@EXAMPLE.COM>",
-  "contributors": [],
-  "dependencies": {"MODULE": "0.3.20"},
-  "peerDependencies": {"ep_etherpad_lite":">=1.5.1"},
-  "engines": { "node": ">= 0.6.0"}
+  "author": {
+    "name": "USERNAME (REAL NAME)",
+    "email":  "<MAIL@EXAMPLE.COM>",
+  },  
+  "contributors": [
+   "CONTRIBUTORNAME (REAL NAME)",
+    "url": "https://github.com/ether/myplugin/CONTRIBUTING.md",
+  ],  
+  "keywords": [
+    "etherpad",
+    "plugin",
+    "ep",
+  ], 
+"license": {
+  "Apache2",
+  "url": "https://github.com/ether/myplugin/LICENSE.md",
+} 
+ "repository": {
+    "type": "git",
+    "url": "https://github.com/ether/myplugin.git",
+  },
+  "bugs": {
+    "url": "https://github.com/ether/myplugin/issues",
+  },
+  "homepage": {
+    "url": "https://github.com/ether/myplugin/README.md",
+  },
+  "funding": {
+    "type": "individual",
+    "url": "https://etherpad.org/",
+  },
+  "dependencies": {
+    "MODULE": "0.3.20",
+  }, 
+  "peerDependencies": {
+    "ep_etherpad_lite":">=1.8.6",
+  }, 
+  "devDependencies": {
+    "eslint": "^7.18.0",
+    "eslint-config-etherpad": "^1.0.24",
+    "eslint-plugin-eslint-comments": "^3.2.0",
+    "eslint-plugin-mocha": "^8.0.0",
+    "eslint-plugin-node": "^11.1.0",
+    "eslint-plugin-prefer-arrow": "^1.2.3",
+    "eslint-plugin-promise": "^4.2.1",
+    "eslint-plugin-you-dont-need-lodash-underscore": "^6.10.0",
+  },
+    "eslintConfig": {
+    "root": true,
+    "extends": "etherpad/plugin",
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "lint:fix": "eslint --fix .",
+  },
+  "engines": { 
+    "node": ">= 10.13.0",
+  }
 }
 ```
 
