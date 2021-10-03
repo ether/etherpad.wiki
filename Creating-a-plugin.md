@@ -36,11 +36,17 @@ ep_PLUGINNAME/
 
 If your plugin includes client-side hooks, put them in `static/js/`. If you're adding in CSS or image files, you should put those files in `static/css/ `and `static/image/`, respectively. The front end **will not** load assets from outside of the `static/` directory of your plugin.
 
+`mkdir ep_123 ep_123/locales ep_123/static ep_123/static/css ep_123/static/js ep_123/static/image ep_123/static/tests ep_123/templates`
+
+`mv ep_123 ep_my_example`
+
 If your plugin adds or modifies the front end HTML (e.g. adding buttons or changing their functions), you should put the necessary HTML code for such operations in `templates/`, in files of type ".ejs", since Etherpad-Lite uses [EJS](https://github.com/visionmedia/ejs) for HTML templating.
 
 ### ep.json
-This file registers callback functions (hooks), indicates the parts of a plugin and the order of execution. Hooks are events for certain processes in Etherpad Lite; a documentation of all available hooks can be found in the docs.
+This file registers callback functions (hooks), indicates the parts of a plugin and the order of execution. Hooks are events for certain processes in Etherpad Lite; documentation of all available hooks can be found in the docs.
+Please create your plugin config file **ep.json** using cat<<EOF >ep.json ... EOF as listed below and edit the entries to your needs.
 ```json
+cat<<EOF >ep.json
 {
   "parts": [
     {
@@ -68,15 +74,18 @@ This file registers callback functions (hooks), indicates the parts of a plugin 
     }
   ]
 }
+EOF
 ```
 
-You can omit the `FUNCTIONNAME` part, if the function to register has got the same name as the hook. So `"authorize" : "ep_PLGUINNAME/YOURFILE"` will call the function `exports.authorize` in `ep_PLUGINRNAME/YOURFILE`
+You can omit the `FUNCTIONNAME` part if the function to register has got the same name as the hook. So `"authorize" : "ep_PLGUINNAME/YOURFILE"` will call the function `exports.authorize` in `ep_PLUGINRNAME/YOURFILE`
 
 Note that there is a property called "parts" that is an array. You can use multiple parts in a plugin, and all of the parts will load. This can be helpful simply for organizational purposes, or for managing dependencies better. Read more about [[Plugin dependencies]].
 
 ### package.json
-This must be an ordinary npm [package file](http://npmjs.org/doc/json.html), describing the name , version number, author, dependencies, etc. of your plugin. Additionally, it allows you to publish your plugin in the npm registry.  Your peerDependencies value should be set to the Etherpad version in which the hooks you leverage are available.
+This must be an ordinary npm [package file](http://npmjs.org/doc/json.html), describing the name, version number, author, dependencies, etc. of your plugin. Additionally, it allows you to publish your plugin in the npm registry.  Your peerDependencies value should be set to the Etherpad version in which the hooks you leverage are available.
+Please create your package.json with `cat<<EOF >package.json ... EOF` as listed below and edit the entries to your needs.
 ```json
+cat <<EOF >package.json
 {
   "name": "ep_PLUGINNAME",
   "version": "0.0.1",
@@ -86,19 +95,17 @@ This must be an ordinary npm [package file](http://npmjs.org/doc/json.html), des
     "email":  "<MAIL@EXAMPLE.COM>",
   },  
   "contributors": [
-   "CONTRIBUTORNAME (REAL NAME)",
-    "url": "https://github.com/ether/myplugin/CONTRIBUTING.md",
+    "CONTRIBUTORNAME (REAL NAME)",
   ],  
   "keywords": [
     "etherpad",
     "plugin",
     "ep",
   ], 
-"license": {
-  "Apache2",
-  "url": "https://github.com/ether/myplugin/LICENSE.md",
-} 
- "repository": {
+  "license": {
+    "Apache2"
+  }, 
+  "repository": {
     "type": "git",
     "url": "https://github.com/ether/myplugin.git",
   },
@@ -140,6 +147,7 @@ This must be an ordinary npm [package file](http://npmjs.org/doc/json.html), des
     "node": ">= 10.13.0",
   }
 }
+EOF
 ```
 
 ### YOURFILE.js
@@ -164,27 +172,182 @@ Creating your own plugin in Etherpad Lite is really simple.   You will need some
 ## Step 1.
 ```bash
 cd <path/to/etherpad-lite>/plugins-available
-mkdir ep_my_example
+mkdir ep_123 ep_123/locales ep_123/static ep_123/static/css ep_123/static/js ep_123/static/image ep_123/static/tests ep_123/templates
+mv ep_123 ep_my_example
 cd ep_my_example
 npm init
 ```
 You can safely accept all the default settings suggested by npm init.
 
 ## Step 2.
-Edit your plugin config file **package.json**
+Please create your package.json with `cat<<EOF >package.json ... EOF` as listed below and edit the entries to your needs.
+```json
+cat <<EOF >package.json
+{
+  "name": "ep_PLUGINNAME",
+  "version": "0.0.1",
+  "description": "DESCRIPTION",
+  "author": {
+    "name": "USERNAME (REAL NAME)",
+    "email":  "<MAIL@EXAMPLE.COM>",
+  },  
+  "contributors": [
+    "CONTRIBUTORNAME (REAL NAME)",
+  ],  
+  "keywords": [
+    "etherpad",
+    "plugin",
+    "ep",
+  ], 
+  "license": {
+    "Apache2"
+  }, 
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ether/myplugin.git",
+  },
+  "bugs": {
+    "url": "https://github.com/ether/myplugin/issues",
+  },
+  "homepage": {
+    "url": "https://github.com/ether/myplugin/README.md",
+  },
+  "funding": {
+    "type": "individual",
+    "url": "https://etherpad.org/",
+  },
+  "dependencies": {
+    "MODULE": "0.3.20",
+  }, 
+  "peerDependencies": {
+    "ep_etherpad_lite":">=1.8.6",
+  }, 
+  "devDependencies": {
+    "eslint": "^7.18.0",
+    "eslint-config-etherpad": "^1.0.24",
+    "eslint-plugin-eslint-comments": "^3.2.0",
+    "eslint-plugin-mocha": "^8.0.0",
+    "eslint-plugin-node": "^11.1.0",
+    "eslint-plugin-prefer-arrow": "^1.2.3",
+    "eslint-plugin-promise": "^4.2.1",
+    "eslint-plugin-you-dont-need-lodash-underscore": "^6.10.0",
+  },
+    "eslintConfig": {
+    "root": true,
+    "extends": "etherpad/plugin",
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "lint:fix": "eslint --fix .",
+  },
+  "engines": { 
+    "node": ">= 10.13.0",
+  }
+}
+EOF
+```
+
+## Step 3
+Edit your plugin config file **package.json** to your needs. Please keep the order of its structure and add new entries if necessary at the end
 ```json
 {
-  "name": "ep_my_example",  // Your plugin name must begin with ep_  
-  "description": "Adds an Apple response on /apples",
+  "name": "ep_my_example", // Your plugin name must begin with ep_ 
   "version": "0.0.1",
-  "author": "RedHog (Egil Moeller) <egil.moller@freecode.no>",
-  "contributors": ["johnyma22 (John McLear) <john@mclear.co.uk>"],
-  "dependencies": {},
-  "engines": { "node": ">= 0.4.1 < 0.7.0" }
+  "description": "Adds an Apple response on /apples",
+  "author": {
+    "name": "RedHog (Egil Moeller)",
+    "email":  "<egil.moller@freecode.no>",
+  },  
+  "contributors": [
+    "johnyma22 (John McLear) <john@mclear.co.uk>",
+  ],  
+  "keywords": [
+    "etherpad",
+    "plugin",
+    "ep",
+  ], 
+  "license": {
+    "Apache2"
+  }, 
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ether/myplugin.git",
+  },
+  "bugs": {
+    "url": "https://github.com/ether/myplugin/issues",
+  },
+  "homepage": {
+    "url": "https://github.com/ether/myplugin/README.md",
+  },
+  "funding": {
+    "type": "individual",
+    "url": "https://etherpad.org/",
+  },
+  "dependencies": {
+    "MODULE": "0.3.20",
+  }, 
+  "peerDependencies": {
+    "ep_etherpad_lite":">=1.8.6",
+  }, 
+  "devDependencies": {
+    "eslint": "^7.18.0",
+    "eslint-config-etherpad": "^1.0.24",
+    "eslint-plugin-eslint-comments": "^3.2.0",
+    "eslint-plugin-mocha": "^8.0.0",
+    "eslint-plugin-node": "^11.1.0",
+    "eslint-plugin-prefer-arrow": "^1.2.3",
+    "eslint-plugin-promise": "^4.2.1",
+    "eslint-plugin-you-dont-need-lodash-underscore": "^6.10.0",
+  },
+    "eslintConfig": {
+    "root": true,
+    "extends": "etherpad/plugin",
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "lint:fix": "eslint --fix .",
+  },
+  "engines": { 
+    "node": ">= 0.4.1 < 0.7.0",
+  }
 }
 ```
-## Step 3.
-Edit your plugin config file **ep.json**
+## Step 4.
+Please create your plugin config file **ep.json** using cat<<EOF >ep.json ... EOF and then edit the file to your needs by keeping its base structure as is.
+```json
+cat<<EOF >ep.json
+{
+  "parts": [
+    {
+      "name": "main",
+      "client_hooks": {
+        "aceEditEvent": "ep_PLUGINNAME/static/js/index",
+        "postToolbarInit": "ep_PLUGINNAME/static/js/index",
+        "aceDomLineProcessLineAttributes": "ep_PLUGINNAME/static/js/index",
+        "postAceInit": "ep_PLUGINNAME/static/js/index",
+        "aceInitialized": "ep_PLUGINNAME/static/js/index",
+        "aceAttribsToClasses": "ep_PLUGINNAME/static/js/index",
+        "collectContentPre": "ep_PLUGINNAME/static/js/shared",
+        "aceRegisterBlockElements": "ep_PLUGINNAME/static/js/index",
+      },
+      "hooks": {
+        "authorize": "ep_PLUGINNAME/YOURFILE:FUNCTIONNAME1",
+        "authenticate": "ep_PLUGINNAME/YOURFILE:FUNCTIONNAME2",
+        "expressCreateServer": "ep_PLUGINNAME/YOURFILE:FUNCTIONNAME3",
+        "eejsBlock_editbarMenuLeft": "ep_PLUGINNAME/index",
+        "collectContentPre": "ep_PLUGINNAME/static/js/shared",
+        "collectContentPost": "ep_PLUGINNAME/static/js/shared",
+        "padInitToolbar": "ep_PLUGINNAME/index",
+        "getLineHTMLForExport": "ep_PLUGINNAME/index",
+      }
+    }
+  ]
+}
+EOF
+```
+
+## Step 5.
+Edit your plugin config file **ep.json** to your needs by keeping its base structure as is.
 ```json
 {
   "parts": [
@@ -197,7 +360,74 @@ Edit your plugin config file **ep.json**
   ]
 }
 ```
-## Step 4.
+
+## Step 6.
+Create your README.md file if it is not existing already and add edit it to reflect your plugin name and plugin description with a minimum of 50 letters!
+```
+cat<<EOF >README.md
+# My Example Plugin Name
+
+![Publish Status](https://github.com/ether/ep_my_example/workflows/Node.js%20Package/badge.svg) ![Publish Status](https://github.com/ether/ep_my_example/workflows/Node.js%20Package/badge.svg)
+
+![Screenshot](https://user-images.githubusercontent.com/220864/107214131-5c3dd600-6a01-11eb-82d9-b2d67ec8ae93.png)
+
+## What is this?
+An Etherpad Plugin to apply the my_example_plugin functionality (describe what it is) in a pad.  
+
+Currently supports:
+* My example functionality 1
+* My example functionality 2
+* My example functionality 3
+* My example functionality 4
+
+## Export support
+Experimental.  As a special attribute on Etherpad, some weirdness may be experienced.
+
+## History
+I decided to copy/paste the ep_headings2 plugin over ep_align to fix a load of issues.
+
+## License
+Apache 2
+
+## Development
+Development did for free to help support continued learning due to disruption by the coronavirus.  26LLC supported.
+
+## Author
+My Example Plugin by XYZ
+
+## Funding
+Place your funding information here.
+
+EOF
+```
+
+## Step 7.
+Create your LICENSE.md file and add your license (default is Apache2 for all created plugins with NO LICENSE mentioned)
+```
+cat<<EOF >LICENSE.md
+Copyright 2021 [ENTER YOUR FULL REAL NAME]
+
+Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at
+
+http://www.apache.org/licenses/LICENSE-2.0
+Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.
+EOF
+```
+
+## Step 8.
+Create your locales/en.json etc. files and add the language data entries to your templates and js
+
+`data-l10n-id="ep_my_example.toolbar.left.title"` - Please check how the translation data entries have been added to other ep_plugins
+
+```
+cat<<EOF >locales/en.json
+{
+  "ep_my_example.toolbar.left.title" : "Left"
+}
+EOF
+```
+
+## Step 9.
 Create your actual plugin Javascript code.
 ```javascript
 exports.expressCreateServer = function (hook_name, args, cb) {
@@ -207,13 +437,17 @@ exports.expressCreateServer = function (hook_name, args, cb) {
 }
 ```
 
-## Step 5.
+## Step 10.
+Check again and revise if necessary your README.md, package.json, and ep.json as well as the language file and its tags.
+Does everything reflect the functionality of your plugin?
+
+## Step 11.
 Install your plugin:
 ```bash
 npm install ep_my_example
 ```
 
-## Step 6.
+## Step 12.
 Start your server and test:
 
 On linux, run:
@@ -239,7 +473,7 @@ Now open `http://localhost:9001/apples` in your browser.
   </a>
 </li>
 ```
-See [How to add new icon to etherpad](https://github.com/ether/etherpad-lite/wiki/Adding-a-new-font-icon-to-fontawesome-etherpad)
+See [How to add a new icon to etherpad](https://github.com/ether/etherpad-lite/wiki/Adding-a-new-font-icon-to-fontawesome-etherpad)
 
 ### Basic template for a popup
 ```html
@@ -277,7 +511,7 @@ Check how it is done in [ep_hyper_link](https://github.com/seballot/ep_embedded_
 <button class="btn btn-primary ep_XXXX-btn">My Button</button>
 <button class="btn btn-default ep_XXXX-btn">My Button</button>
 ```
-`btn-primary` is a colored button quite visible, use it for action like save, submit...
+`btn-primary` is a colored button quite visible, use it for actions like save, submit...
 `btn-default` is a more discreet button, use it for action like cancel, go back...
 
 ### Insert vertical containers (such as table of content, comments...)
@@ -288,7 +522,7 @@ use `eejsBlock_editorContainerBox` hook, have a look how it is done on [ep_table
 - Do not change font property (`font-family` and `font-size`) inside your plugin, just use inherit one
 - Do not change the color or size of the text, use inherited values. If you want bigger text, use headings `h1` or `h2`
 - Try to not use absolute positioning everywhere, [flexboxes](https://css-tricks.com/snippets/css/a-guide-to-flexbox/) are often much more efficient
-- Do not add property to the main DOM object like the `#editorcontainerbox`, or `#outerdocbody iframe`
+- Do not add a property to the main DOM object like the `#editorcontainerbox`, or `#outerdocbody iframe`
 
 # Writing and running front-end tests for your plugin
 
