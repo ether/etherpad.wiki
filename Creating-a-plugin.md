@@ -6,6 +6,28 @@ Important Note: Before you get started you might want to use [development settin
 
 [A video for how to setup etherpad as a dev environment and to create a plugin.](https://www.youtube.com/watch?v=-pCNSqZF1dw)
 
+# Start and Create your new ep_plugin with all mandatory folders and files in a breeze
+Copy-paste the content of the gist ep_newplugin.txt into your terminal and change the name of the plugin folder to your plugin name.
+https://gist.github.com/lisandi/e2ed83af0862e0f013150da58ad160c5
+
+or download ep_newplugin.sh to the node modules folder -> change permissions 0744 -> run the script
+https://gist.github.com/lisandi/4a09acf2be3eb23722f30d49d1b5c8c5
+
+Edit and adjust the files according to your plugin name and functionality.
+```
+ep_my_example/           // in last step of the script change the name
+    |- locales/en.json
+    |- static/
+       | js/
+       | css/
+       | image/
+    |- templates/
+    + ep.json            // Adjust to your needs
+    + LICENSE.md         // Default Apache2 - enter your Real Name
+    + package.json       // Adjust to your needs
+    + README.md          // Enter Plugin Name and Description etc.
+```
+
 # What is a plugin?
 Etherpad-Lite allows you to extend its functionality with plugins. A plugin registers functions for certain API hooks (thus certain features of etherpad-lite) to add its own functionality to these.
 
