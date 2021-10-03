@@ -53,17 +53,17 @@ This file registers callback functions (hooks), indicates the parts of a plugin 
         "aceInitialized": "ep_PLUGINNAME/static/js/index",
         "aceAttribsToClasses": "ep_PLUGINNAME/static/js/index",
         "collectContentPre": "ep_PLUGINNAME/static/js/shared",
-        "aceRegisterBlockElements": "ep_PLUGINNAME/static/js/index"
+        "aceRegisterBlockElements": "ep_PLUGINNAME/static/js/index",
       },
       "hooks": {
         "authorize": "ep_PLUGINNAME/YOURFILE:FUNCTIONNAME1",
         "authenticate": "ep_PLUGINNAME/YOURFILE:FUNCTIONNAME2",
-        "expressCreateServer": "ep_PLUGINNAME/YOURFILE:FUNCTIONNAME3"
+        "expressCreateServer": "ep_PLUGINNAME/YOURFILE:FUNCTIONNAME3",
         "eejsBlock_editbarMenuLeft": "ep_PLUGINNAME/index",
         "collectContentPre": "ep_PLUGINNAME/static/js/shared",
         "collectContentPost": "ep_PLUGINNAME/static/js/shared",
         "padInitToolbar": "ep_PLUGINNAME/index",
-        "getLineHTMLForExport": "ep_PLUGINNAME/index"
+        "getLineHTMLForExport": "ep_PLUGINNAME/index",
       }
     }
   ]
