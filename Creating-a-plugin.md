@@ -10,7 +10,7 @@ Important Note: Before you get started you might want to use [development settin
 Copy-paste the content of the gist ep_newplugin.txt into your terminal and change the name of the plugin folder to your plugin name.
 https://gist.github.com/lisandi/e2ed83af0862e0f013150da58ad160c5
 
-or download ep_newplugin.sh to the node modules folder -> change permissions 0744 -> run the script
+or download ep_new.sh to the node modules folder -> change permissions 0744 -> run the script (recommended)
 https://gist.github.com/lisandi/4a09acf2be3eb23722f30d49d1b5c8c5
 
 Edit and adjust the content of the files according to your plugin name and functionality.
