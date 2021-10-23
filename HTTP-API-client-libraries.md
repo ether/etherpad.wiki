@@ -27,6 +27,7 @@ python-etherpad_lite:
 
 PyEtherpadLite:
 - [Source](https://github.com/alienmaster/PyEtherpadLite)
+- [pypi package](https://pypi.org/project/pyetherpadlite)
 - Version support 1.2.15
 
 ## Perl
