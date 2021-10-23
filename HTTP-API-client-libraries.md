@@ -26,8 +26,8 @@ python-etherpad_lite:
 - Version support 1.x
 
 PyEtherpadLite:
-- [Source](https://github.com/devjones/PyEtherpadLite)
-- Version support 1.0 - 1.1
+- [Source](https://github.com/alienmaster/PyEtherpadLite)
+- Version support 1.2.15
 
 ## Perl
 
