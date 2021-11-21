@@ -31,8 +31,6 @@ Side note: It's humbling how many pad servers are here and how many stay live fo
 
 ·         https://pad.lqdn.fr/ (run by French NGO La Quadrature du Net)
 
-·         https://public.etherpad-mozilla.org/ (requires login)
-
 ·         https://pad.hashtagueule.fr/ (run by independent French blog Hashtagueule.fr team)
 
 ·         https://my.demo.cloudron.io [Cloudron demo server] (username: cloudron password: cloudron). Get Etherpad on your own server at https://cloudron.io[Cloudron.io].
