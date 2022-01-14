@@ -1,4 +1,4 @@
-## Sites That Run Etherpad Lite
+## Sites That Run Etherpad
 Note: Please add your contribution to the bottom.
 Side note: It's humbling how many pad servers are here and how many stay live for so many years, it's testament to really-real time connectivity in general and everyone that contributes to the project! Thank you / Gracias / Merci / Grazie / Dankon / Spasiba / Khoop-kun! ❤️
 
