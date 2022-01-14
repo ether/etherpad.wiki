@@ -1,48 +1,75 @@
-## SSL Enabled
-* https://beta.etherpad.org (pads are destroyed after 30 days, used as a testing environment for new features and plugins
-* https://piratepad.ca
-* https://pad.riseup.net/ (Tor exit enclave and hidden service, pads removed after 30 days of inactivity)
-* https://pad.systemli.org/ (pads removed after 30 days of inactivity)
-* https://notes.typo3.org/
-* https://pad.lqdn.fr/
-* https://tihlde.org/etherpad/
-* https://etherpad.wikimedia.org
-* https://etherpad.fr
-* https://pad.secure-pass.net/ (secure pad, SecurePass account needed, open free on www.secure-pass.net/open)
-* https://text.allmende.io/
-* https://beta.publishwith.me
-* https://pad.tn/
-* https://pad.disroot.org
-* https://pad.feneas.org
+## Sites That Run Etherpad
+Note: Please add your contribution to the bottom.
+Side note: It's humbling how many pad servers are here and how many stay live for so many years, it's testament to really-real time connectivity in general and everyone that contributes to the project! Thank you / Gracias / Merci / Grazie / Dankon / Spasiba / Khoop-kun! ❤️
 
-## Not SSL Enabled
-* http://notas.dados.gov.br
-* http://board.net  (feature list, demo and FAQ: http://board.net/p/community)
-* http://notes.occupy.net/
-* http://piratepad.be
-* http://pad.openerp.com
-* http://pad.planka.nu/
-* http://qikpad.co.uk/
-* http://etherpad.brownbag.me/
-* http://lite.framapad.org
-* http://padeiro.hi.ato.br (abiword/import-export enabled; plugins: authornames, monospace_default, linkify, headings, signature; behind reverse-proxy with no ip logging)
-* http://etherpad-demo.pogoapp.io 
-* http://bx3vpejrfhvgys67.onion (Tor hidden service)
-* http://www.multipluma.com/ (engineering pads on spanish)
-* http://pad.hdc.pw/ (Email-Notification,SSL coming next, running in Austria) 
-* http://beta.publishwith.me
+### Etherpad Foundation development environments
 
-## Inactive (404 etc)
-* https://mrkc.me/pad/
-* https://bitpad.co.nz/ (Tor hidden service, pads removed after 30 days of inactivity)
-* https://primarypad.com/
-* https://tihlde.org/etherpad/
-* https://notebook.re
-* https://pad.okfn.org/ (used for the 2014 Open Knowledge Festival, e.g. [see here](https://pad.okfn.org/p/oddc15thJuly2014))
+These are provided by the Etherpad Foundation for testing Etherpad core and various plugin combinations. Pads are automatically deleted after some time.
 
-## Very old instances or report error on connect, do not use
-* https://etherpad.mozilla.org/
-* https://pad.fnordig.de/
+  * https://analysis.etherpad.com
+  * https://code.etherpad.com
+  * https://collab.etherpad.com
+  * https://comments.etherpad.com
+  * https://dark.etherpad.com
+  * https://image.etherpad.com
+  * https://markdown.etherpad.com
+  * https://math.etherpad.com
+  * https://minimalist.etherpad.com
+  * https://rich.etherpad.com
+  * https://video.etherpad.com
 
-## Non-free
-* https://hub.pogoapp.com/demo/etherpad - fork your own, or use demo here: https://etherpad-demo.pogoapp.io/
+### SSL Enabled (Secure Data Transfer)
+
+·         https://etherpad.wikimedia.org
+
+·         https://board.net (including the following modules: upload and paste images, headlines, run as slideshow, comment, markdown, line numbers, show author on hover) run by NGO http://www.fairkom.eu/en/fair-cloud[fairkom.eu] as part of https://fairapps.net[fairapps] in Austria
+
+·         https://docs.riverside.rocks/ (run by Riverside Rocks Networks)
+
+·         https://pad.riseup.net/ (Tor exit enclave and hidden service, pads removed after 30 days of inactivity)
+
+·         https://demo.sandstorm.io/appdemo/h37dm17aa89yrd8zuqpdn36p6zntumtv08fjpu8a8zrte7q1cn60[https://demo.sandstorm.io/] (Sandstorm demo server -- pads removed after 1 hour) or https://sandstorm.io/apps/[run Etherpad on your own Sandstorm server]
+
+·         https://notes.typo3.org/
+
+·         https://framapad.org/ (run by french NGO Framasoft member of CHATONS)
+
+·         https://pad.picasoft.net/ (run by french NGO Picasoft member of CHATONS)
+
+·         https://pad.infini.fr/ (run by french NGO Infini member of CHATONS)
+
+·         https://pad.ouvaton.coop/ (pads removed after 400 days of inactivity)
+
+·         https://pad.systemli.org/ (pads removed after 30 days of inactivity)
+
+·         https://pad.lqdn.fr/ (run by French NGO La Quadrature du Net)
+
+·         https://pad.hashtagueule.fr/ (run by independent French blog Hashtagueule.fr team)
+
+·         https://my.demo.cloudron.io [Cloudron demo server] (username: cloudron password: cloudron). Get Etherpad on your own server at https://cloudron.io[Cloudron.io].
+
+·         https://pad.aquilenet.fr (French non profit ISP member of FFDN.org)
+
+
+
+·         https://demo.maadix.org/etherpad/ (Installation includes the ep_maadix plugin https://github.com/MaadixNet/ep_maadix which allows to create private groups and invite users, assigning them different roles)
+
+·         https://etherpad.snopyta.org
+
+·         https://yopad.eu (run by German Federal Youth Council DBJR)
+
+·         https://pad.aguas.ml/ (run by brazillian NGO Caminho das Águas)
+
+·         https://etherpad.devol.it (run by italian NGO devol)
+
+·         https://coropad.lou.quebec (run by independent developer in Montréal, Québec, Canada)
+
+·         https://pad.education (run by France Université Numérique)
+
+·         https://docs.valenciatech.com (run by VALENCIATECH - Servicios de Informática in Valencia,Spain)
+
+·         https://pad.disroot.org
+
+·         https://pad.piratensommer.de (run by the https://www.piraten-sachsen.de[Piraten Sachsen])
+
+·         https://etherpad.p2pu.org/ (run by https://www.p2pu.org[Peer 2 Peer University])
