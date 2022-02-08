@@ -22,7 +22,7 @@ These are provided by the Etherpad Foundation for testing Etherpad core and vari
 
 * https://etherpad.wikimedia.org
 
-* https://board.net (including the following modules: upload and paste images, headlines, run as slideshow, comment, markdown, line numbers, show author on hover) run by NGO [fairkom.eu](http://www.fairkom.eu/en/fair-cloud) as part of [fairapps](https://fairapps.net) in Austria
+* https://board.net (including the following modules: upload and paste images, headlines, run as slideshow, comment, markdown, line numbers, show author on hover) run by NGO [fairkom.eu](http://www.fairkom.eu/en/) as part of [fairapps](https://fairapps.net) in Austria
 
 * https://docs.riverside.rocks/ (run by Riverside Rocks Networks)
 
