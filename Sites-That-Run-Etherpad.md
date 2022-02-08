@@ -28,7 +28,7 @@ These are provided by the Etherpad Foundation for testing Etherpad core and vari
 
 ·         https://pad.riseup.net/ (Tor exit enclave and hidden service, pads removed after 30 days of inactivity)
 
-·         https://demo.sandstorm.io/appdemo/h37dm17aa89yrd8zuqpdn36p6zntumtv08fjpu8a8zrte7q1cn60[https://demo.sandstorm.io/] (Sandstorm demo server -- pads removed after 1 hour) or https://sandstorm.io/apps/[run Etherpad on your own Sandstorm server]
+·         https://demo.sandstorm.io/appdemo/h37dm17aa89yrd8zuqpdn36p6zntumtv08fjpu8a8zrte7q1cn60 [https://demo.sandstorm.io/] (Sandstorm demo server -- pads removed after 1 hour) or https://sandstorm.io/apps/ [run Etherpad on your own Sandstorm server]
 
 ·         https://notes.typo3.org/
 
