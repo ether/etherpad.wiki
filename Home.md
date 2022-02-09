@@ -44,6 +44,7 @@
 * [Running Etherpad on Phusion Passenger](https://github.com/ether/etherpad-lite/wiki/Running-Etherpad-on-Phusion-Passenger)
 * [How to setup Etherpad on Ubuntu 12.04 using Ansible](https://github.com/ether/etherpad-lite/wiki/How-to-setup-Etherpad-on-Ubuntu-12.04-using-Ansible)
 * [Deploying Etherpad on Cloudron](https://github.com/ether/etherpad-lite/wiki/Deploying-Etherpad-on-Cloudron)
+* [Deploying Etherpad on alwaysdata](https://github.com/ether/etherpad-lite/wiki/Deploying-Etherpad-on-alwaysdata)
 
 ### Advanced steps
 
