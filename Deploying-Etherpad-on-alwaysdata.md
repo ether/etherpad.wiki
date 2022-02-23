@@ -4,7 +4,7 @@ alwaysdata is a modern hosting platform allowing you to host all your services i
 
 To install it automatically, follow these steps:
 
-1. Register through the Etherpad instance form: [register and deploy Etherpad on alwaysdata](https://www.alwaysdata.com/en/marketplace/etherpad/?tags=referrer:etherpad)
+1. Register through the Etherpad instance form: [register and deploy Etherpad on alwaysdata](https://www.alwaysdata.com/en/marketplace/etherpad/)
 2. Instantly join your instance through https
 3. Enjoy!
 
