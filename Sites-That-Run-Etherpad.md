@@ -52,7 +52,7 @@ These are provided by the Etherpad Foundation for testing Etherpad core and vari
 
 * https://demo.maadix.org/etherpad/ (Installation includes the ep_maadix plugin https://github.com/MaadixNet/ep_maadix which allows to create private groups and invite users, assigning them different roles)
 
-* https://etherpad.snopyta.org
+* ~~https://etherpad.snopyta.org~~ Snopyta has removed Etherpad from the services that they host.
 
 * https://yopad.eu (run by German Federal Youth Council DBJR)
 
