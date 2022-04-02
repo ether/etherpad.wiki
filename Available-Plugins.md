@@ -10,8 +10,12 @@ Admins are able to view available plugins at `<etherpad-instance>/admin/plugins`
 
 ## Manually Installing plugins
 
-    cd etherpad-lite
-    npm install ep_<plugin name>
+```sh
+cd /path/to/etherpad-lite
+# The `--no-save` and `--legacy-peer-deps` arguments are necessary to work
+# around npm quirks.
+npm install --no-save --legacy-peer-deps ep_$plugin_name
+```
 
 Then restart Etherpad: it will detect the new plugin and use it.
 
