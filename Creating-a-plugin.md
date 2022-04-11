@@ -145,7 +145,7 @@ cat <<EOF >package.json
     "MODULE": "0.3.20",
   }, 
   "peerDependencies": {
-    "ep_etherpad_lite":">=1.8.6",
+    "ep_etherpad-lite":">=1.8.6",
   }, 
   "devDependencies": {
     "eslint": "^7.18.0",
@@ -242,7 +242,7 @@ cat <<EOF >package.json
     "MODULE": "0.3.20",
   }, 
   "peerDependencies": {
-    "ep_etherpad_lite":">=1.8.6",
+    "ep_etherpad-lite":">=1.8.6",
   }, 
   "devDependencies": {
     "eslint": "^7.18.0",
@@ -309,7 +309,7 @@ Edit your plugin config file **package.json** to your needs. Please keep the ord
     "MODULE": "0.3.20",
   }, 
   "peerDependencies": {
-    "ep_etherpad_lite":">=1.8.6",
+    "ep_etherpad-lite":">=1.8.6",
   }, 
   "devDependencies": {
     "eslint": "^7.18.0",
