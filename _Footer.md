@@ -1,0 +1,1 @@
+Hello. Is it possible that the editor would use the drug n drop function ? And so that it would be possible to change the size of the pictures with the mouse? We want to use the editor to create online lessons. The lesson consists of a video, picture and text.
