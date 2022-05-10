@@ -71,3 +71,5 @@ These are provided by the Etherpad Foundation for testing Etherpad core and vari
 * https://pad.piratensommer.de (run by the [Piraten Sachsen](https://www.piraten-sachsen.de))
 
 * https://etherpad.p2pu.org/ (run by [Peer 2 Peer University](https://www.p2pu.org))
+
+* https://pad.zum.de/ (run by [ZUM](https://zum.de))
