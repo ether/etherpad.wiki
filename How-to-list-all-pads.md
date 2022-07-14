@@ -47,7 +47,8 @@ Alternatively you can use [Etherpad API](https://etherpad.org/doc/latest/#index_
 ```bash
 ETHERPAD_HOST='https://pad.example.com'
 ETHERPAD_API_KEY='...' # can be found in APIKEY.txt file in the Etherpad installation directory
-LIST_PADS_URL="${ETHERPAD_HOST}/api/listAllPads?apikey=${ETHERPAD_API_KEY}"
+ETHERPAD_API_VERSION='...' # can be found via https://pad.example.com/api
+LIST_PADS_URL="${ETHERPAD_HOST}/api/${ETHERPAD_API_VERSION}/listAllPads?apikey=${ETHERPAD_API_KEY}"
 
 curl -s -X GET "${LIST_PADS_URL}" | jq -r '.data.padIDs[]'
 ```
