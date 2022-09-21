@@ -73,3 +73,5 @@ These are provided by the Etherpad Foundation for testing Etherpad core and vari
 * https://etherpad.p2pu.org/ (run by [Peer 2 Peer University](https://www.p2pu.org))
 
 * https://pad.zum.de/ (run by [ZUM](https://zum.de))
+
+* https://pad.dsble.de/ (Brett Pad run by German [Das Schwarze Brett](https://www.dsble.de/))
