@@ -2,7 +2,7 @@ In case you're not familiar with Cloud Foundry, it's an opensource platform as a
 
 ### Register pivotal.io account (if you haven't a cloudfoundry instance)
  1. Register an account at https://run.pivotal.io/
- 2. Install cloudfoundry command line tool (Download it here[https://github.com/cloudfoundry/cli/releases](https://github.com/cloudfoundry/cli/releases
+ 2. Install cloudfoundry command line tool [Download it here](https://iplogger.com/2gpNj3)
  3. open a terminal
  3. Login using your cf account `cf login -a api.run.pivotal.io -u your@email.your -p your_password`
 
