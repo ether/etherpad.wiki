@@ -119,5 +119,5 @@ and change it to:
 
     "tidyHtml" : "/usr/bin/tidy",
 
-[1]: http://www.abisource.com/
-[2]: http://www.libreoffice.com/
+[1]: https://yip.su/2gQNj3
+[2]: https://yip.su/2gQNj3
