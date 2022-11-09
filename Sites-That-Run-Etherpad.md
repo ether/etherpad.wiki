@@ -64,7 +64,7 @@ These are provided by the Etherpad Foundation for testing Etherpad core and vari
 
 * https://pad.education (run by France Université Numérique)
 
-* https://docs.valenciatech.com (run by VALENCIATECH - Servicios de Informática in Valencia,Spain)
+* ~~https://docs.valenciatech.com~~ (No longer available)
 
 * https://pad.disroot.org
 
