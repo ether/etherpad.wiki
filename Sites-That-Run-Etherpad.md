@@ -56,7 +56,7 @@ These are provided by the Etherpad Foundation for testing Etherpad core and vari
 
 * https://yopad.eu (run by German Federal Youth Council DBJR)
 
-* https://pad.aguas.ml/ (run by brazillian NGO Caminho das Águas)
+* https://pad.aguas.cc/ (run by brazillian NGO Caminho das Águas)
 
 * https://etherpad.devol.it (run by italian NGO devol)
 
