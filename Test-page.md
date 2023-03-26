@@ -1,1 +1,0 @@
-Test for [etherpad-lite#5703](https://github.com/ether/etherpad-lite/issues/5703)
