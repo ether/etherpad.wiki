@@ -1,1 +1,0 @@
-[Vote or Request a new plugin or feature here](http://etherpad.idea.informer.com/)
