@@ -2,22 +2,6 @@
 Note: Please add your contribution to the bottom.
 Side note: It's humbling how many pad servers are here and how many stay live for so many years, it's testament to really-real time connectivity in general and everyone that contributes to the project! Thank you / Gracias / Merci / Grazie / Dankon / Spasiba / Khoop-kun! ❤️
 
-### Etherpad Foundation development environments
-
-These are provided by the Etherpad Foundation for testing Etherpad core and various plugin combinations. Pads are automatically deleted after some time.
-
-* https://analysis.etherpad.com
-* https://code.etherpad.com
-* https://collab.etherpad.com
-* https://comments.etherpad.com
-* https://dark.etherpad.com
-* https://image.etherpad.com
-* https://markdown.etherpad.com
-* https://math.etherpad.com
-* https://minimalist.etherpad.com
-* https://rich.etherpad.com
-* https://video.etherpad.com
-
 ### SSL Enabled (Secure Data Transfer)
 
 * https://etherpad.wikimedia.org
