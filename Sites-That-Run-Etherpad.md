@@ -36,7 +36,7 @@ Side note: It's humbling how many pad servers are here and how many stay live fo
 
 * https://demo.maadix.org/etherpad/ (Installation includes the ep_maadix plugin https://github.com/MaadixNet/ep_maadix which allows to create private groups and invite users, assigning them different roles)
 
-* ~~https://etherpad.snopyta.org~~ Snopyta has removed Etherpad from the services that they host.
+<!--* ~~https://etherpad.snopyta.org~~ Snopyta has removed Etherpad from the services that they host.-->
 
 * https://yopad.eu (run by German Federal Youth Council DBJR)
 
@@ -48,7 +48,7 @@ Side note: It's humbling how many pad servers are here and how many stay live fo
 
 * https://pad.education (run by France Université Numérique)
 
-* ~~https://docs.valenciatech.com~~ (No longer available)
+<!--* ~~https://docs.valenciatech.com~~ (No longer available)-->
 
 * https://pad.disroot.org
 
