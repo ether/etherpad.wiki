@@ -59,3 +59,4 @@ Side note: It's humbling how many pad servers are here and how many stay live fo
 * https://pad.zum.de/ (run by [ZUM](https://zum.de))
 
 * https://pad.dsble.de/ (Brett Pad run by German [Das Schwarze Brett](https://www.dsble.de/))
+* https://e.opnxng.com/ (run by [Opnxng](https://about.opnxng.com/))
