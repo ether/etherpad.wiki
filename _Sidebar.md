@@ -5,7 +5,7 @@
 * [Third party apps with Etherpad support](https://github.com/ether/etherpad-lite/wiki/Third-party-web-services-that-have-support-for-Etherpad-Lite)
 
 ### Resources
-* [Docs](http://etherpad.org/doc/latest)
+* [Docs](https://etherpad.org/doc/v1.9.3/index.html)
 * [Translating](https://github.com/ether/etherpad-lite/wiki/Translating)
 * [HTTP API](https://etherpad.org/doc/latest/#index_http-api)
 * [Plugin framework (API hooks)](http://etherpad.org/doc/latest/#index_hooks)
