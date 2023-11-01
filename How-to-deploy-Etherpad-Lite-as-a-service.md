@@ -9,13 +9,6 @@ Obviously you can change the names and paths as needed.
 The output of etherpad is logged directly into the systemd journal.
 
 
-
-
-                                      
-
-
-
-
 ## Debian 12 bookworm/Ubuntu Jammy (systemd)
 
 ## Prerequisites
