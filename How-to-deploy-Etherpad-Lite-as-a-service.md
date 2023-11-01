@@ -2,6 +2,17 @@ With systemd it is better not to use the run.sh but to let systemd run node dire
 
 **Important!** A manual run of **bin/installDeps.sh** is needed before the first start as service.
 
+## Prerequisites
+
+1. Install certificates: `sudo apt install -y ca-certificates curl gnupg && sudo mkdir -p /etc/apt/keyrings`
+2. Install signing key for latest node repository: `curl -fsSL https://deb.nodesource.com/gpgkey/nodesource-repo.gpg.key | sudo gpg --dearmor -o /etc/apt/keyrings/nodesource.gpg`
+3. Set node version to use: NODE_MAJOR=<your-desired-node-version>, e.g. 20
+4. Add deb repository: `echo "deb [signed-by=/etc/apt/keyrings/nodesource.gpg] https://deb.nodesource.com/node_$NODE_MAJOR.x nodistro main" | sudo tee /etc/apt/sources.list.d/nodesource.list`
+5. Update repository: `sudo apt update`
+6. Install desired node version: `sudo apt install -y nodejs`
+7. Add etherpad user: `sudo adduser --system --group --home /opt/etherpad etherpad`
+8. Download etherpad: `cd /opt/etherpad && git clone --branch master https://github.com/ether/etherpad-lite.git && mv etherpad-lite/* . `
+
 etherpad.service:
 
 ```ini
@@ -15,7 +26,7 @@ User=etherpad
 Group=etherpad
 WorkingDirectory=/opt/etherpad
 Environment=NODE_ENV=production
-ExecStart=/usr/bin/nodejs --experimental-worker /opt/etherpad/node_modules/ep_etherpad-lite/node/server.js
+ExecStart=/usr/bin/node --experimental-worker /opt/etherpad/node_modules/ep_etherpad-lite/node/server.js
 # use mysql plus a complete settings.json to avoid Service hold-off time over, scheduling restart.
 Restart=always
 
