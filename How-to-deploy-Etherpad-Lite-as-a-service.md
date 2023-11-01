@@ -2,6 +2,22 @@ With systemd it is better not to use the run.sh but to let systemd run node dire
 
 **Important!** A manual run of **bin/installDeps.sh** is needed before the first start as service.
 
+
+
+So you have to have your etherpad Installation in /opt/etherpad and to add the system user and group etherpad.
+Obviously you can change the names and paths as needed.
+The output of etherpad is logged directly into the systemd journal.
+
+
+
+
+                                      
+
+
+
+
+## Debian 12 bookworm/Ubuntu Jammy (systemd)
+
 ## Prerequisites
 
 1. Install certificates: `sudo apt install -y ca-certificates curl gnupg && sudo mkdir -p /etc/apt/keyrings`
@@ -29,40 +45,6 @@ Environment=NODE_ENV=production
 ExecStart=/usr/bin/node --experimental-worker /opt/etherpad/node_modules/ep_etherpad-lite/node/server.js
 # use mysql plus a complete settings.json to avoid Service hold-off time over, scheduling restart.
 Restart=always
-
-[Install]
-WantedBy=multi-user.target
-```
-
-So you have to have your etherpad Installation in /opt/etherpad and to add the system user and group etherpad.
-Obviously you can change the names and paths as needed.
-The output of etherpad is logged directly into the systemd journal.
-
-
-
-
-                                      
-
-
-
-
-## Debian 8 jessie  (systemd)
-
-1. Create a user called etherpad-lite
-`adduser --system --home=/srv/etherpad-lite --group etherpad-lite`
-2. Ensure the etherpad-lite user has full access to the etherpad-lite source
-3. Create a new file etherpad-lite.service in /etc/systemd/system/
-```ini
-[Unit]
-Description=etherpad-lite (real-time collaborative document editing)
-After=syslog.target network.target
-
-[Service]
-Type=simple
-User=etherpad-lite
-Group=etherpad-lite
-Environment=NODE_ENV=production
-ExecStart=/srv/etherpad-lite/bin/run.sh
 
 [Install]
 WantedBy=multi-user.target
