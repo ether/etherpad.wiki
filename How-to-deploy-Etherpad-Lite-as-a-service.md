@@ -28,6 +28,7 @@ The output of etherpad is logged directly into the systemd journal.
 6. Install desired node version: `sudo apt install -y nodejs`
 7. Add etherpad user: `sudo adduser --system --group --home /opt/etherpad etherpad`
 8. Download etherpad: `cd /opt/etherpad && git clone --branch master https://github.com/ether/etherpad-lite.git && mv etherpad-lite/* . `
+9. Execute `sudo nano /etc/systemd/system/etherpad.service` and paste the following content
 
 etherpad.service:
 
@@ -50,8 +51,11 @@ Restart=always
 WantedBy=multi-user.target
 ```
 
-4. Run `systemctl enable etherpad-lite` to enable the service on boot.
-5. Run `systemctl start etherpad-lite` to start the service.
+9. Run `sudo systemctl daemon-reload`
+10. Run `systemctl enable etherpad` to enable the service on boot.
+11. Install dependencies: `/opt/etherpad/bin/installDeps.sh`
+12. Change owner to etherpad: `chown -R etherpad /opt/etherpad/`
+13. Run `systemctl start etherpad` to start the service.
 NB: might need to change "/srv/etherpad-lite/bin/run.sh" with "/bin/sh /srv/etherpad-lite/bin/run.sh" according to configuration
 
 
