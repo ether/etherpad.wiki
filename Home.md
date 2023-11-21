@@ -24,6 +24,7 @@
 * [EasySync documentation](https://github.com/ether/etherpad-lite/raw/master/doc/easysync/easysync-full-description.pdf)
 * [Attributes documentation](https://github.com/ether/etherpad-lite/wiki/How-does-Etherpad-go-from-a-Pad-to-other-formats-and-vice-versa.)
 * [Alternative Etherpad-Clients](https://github.com/ether/etherpad-lite/wiki/Alternative-clients)
+* [Contribution guidelines](https://github.com/ether/etherpad-lite/wiki/Contribution-guidelines)
 
 ## How to's
 
