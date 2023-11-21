@@ -23,6 +23,7 @@
 * [Project to-do list](https://github.com/ether/etherpad-lite/wiki/TODO)
 * [Changeset Library documentation](https://github.com/ether/etherpad-lite/wiki/Changeset-Library)
 * [Alternative Etherpad-Clients](https://github.com/ether/etherpad-lite/wiki/Alternative-clients)
+* [Contribution guidelines](https://github.com/ether/etherpad-lite/wiki/Contribution-guidelines)
 
 ## How to's
 
