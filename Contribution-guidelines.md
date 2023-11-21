@@ -1,4 +1,4 @@
-# Contributing to Etherpad
+# Contribung to Etherpad
 
 First of all any contribution to our project is very much welcome and if you need help just ask. Unfortunately over the course of this project there were multiple occasions of people trying to get GitHub credability by being assigned to an Etherpad issue while not delivering any value for months.
 
