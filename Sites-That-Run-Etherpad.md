@@ -14,8 +14,6 @@ Side note: It's humbling how many pad servers are here and how many stay live fo
 
 * [https://demo.sandstorm.io/](https://demo.sandstorm.io/appdemo/h37dm17aa89yrd8zuqpdn36p6zntumtv08fjpu8a8zrte7q1cn60) (Sandstorm demo server -- pads removed after 1 hour) or [run Etherpad on your own Sandstorm server](https://sandstorm.io/apps/)
 
-* https://notes.typo3.org/
-
 * https://framapad.org/ (run by french NGO Framasoft member of CHATONS)
 
 * https://pad.picasoft.net/ (run by french NGO Picasoft member of CHATONS)
