@@ -54,6 +54,8 @@ Side note: It's humbling how many pad servers are here and how many stay live fo
 
 * https://pad.piratensommer.de (run by the [Piraten Sachsen](https://www.piraten-sachsen.de))
 
+* https://zumpad.zum.de
+
 * https://etherpad.p2pu.org/ (run by [Peer 2 Peer University](https://www.p2pu.org))
 
 * https://pad.zum.de/ (run by [ZUM](https://zum.de))
