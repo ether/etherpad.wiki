@@ -1,8 +1,13 @@
 # Contribung to Etherpad
 
-First of all any contribution to our project is very much welcome and if you need help just ask. Unfortunately over the course of this project there were multiple occasions of people trying to get GitHub credability by being assigned to an Etherpad issue while not delivering any value for months.
+We appreciate any contributions you can make, no matter how small. If you need help at any point, please don't hesitate to ask. We are here to support you and help you succeed.
 
-That is why we decided to come up with the following guideline:
-- You won't be assigned to an issue until you show a significant progress. An assignement is meant for documentation purposes if there are questions regarding the pull request in the future. There aren't many pull requests so the chance of two people fixing the same issue is close to 0%.
-- Please don't ask to be assigned to an issue. A maintainer will do so if you have progressed enough. 
-- Don't hesitate to ask for help if you can't get any further but please try to come up with your own solution. If a maintainer needs to manually check where the issue is located and practically deliver the solution he can fix it himself. 
+In the past, we have had some issues with people claiming GitHub credibility by being assigned to Etherpad issues but not delivering any value for months. To prevent this from happening again, we have established the following guidelines:
+
+Assignments will be based on demonstrated progress. We want to ensure that assignments are given to those who are actively working on the project and making meaningful contributions.
+
+Please don't ask to be assigned to an issue. We will assign issues to you once you have shown significant progress on your own. This will help us to ensure that issues are being worked on efficiently and effectively.
+
+If you are stuck on an issue, please ask for help. We are always happy to provide assistance. However, we do ask that you try to come up with your own solution first before asking for help. This will help you to learn and grow as a contributor.
+
+We believe that these guidelines will help to create a more welcoming and productive environment for all contributors. We thank you for your understanding and cooperation."
