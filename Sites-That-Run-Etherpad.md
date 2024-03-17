@@ -34,10 +34,6 @@ Side note: It's humbling how many pad servers are here and how many stay live fo
 
 * https://yopad.eu (run by German Federal Youth Council DBJR)
 
-* https://pad.aguas.cc/ (run by brazillian NGO Caminho das Águas)
-
-* https://coropad.lou.quebec (run by independent developer in Montréal, Québec, Canada)
-
 * https://pad.education (run by France Université Numérique)
 
 <!--* ~~https://docs.valenciatech.com~~ (No longer available)-->
