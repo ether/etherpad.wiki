@@ -2,13 +2,9 @@
 Note: Please add your contribution to the bottom.
 Side note: It's humbling how many pad servers are here and how many stay live for so many years, it's testament to really-real time connectivity in general and everyone that contributes to the project! Thank you / Gracias / Merci / Grazie / Dankon / Spasiba / Khoop-kun! ❤️
 
-### SSL Enabled (Secure Data Transfer)
-
 * https://etherpad.wikimedia.org
 
 * https://board.net (including the following modules: upload and paste images, headlines, run as slideshow, comment, markdown, line numbers, show author on hover) run by NGO [fairkom.eu](http://www.fairkom.eu/en/) as part of [fairapps](https://fairapps.net) in Austria
-
-* https://docs.riverside.rocks/ (run by Riverside Rocks Networks)
 
 * https://pad.riseup.net/ (Tor exit enclave and hidden service, pads removed after 30 days of inactivity)
 
@@ -58,3 +54,4 @@ Side note: It's humbling how many pad servers are here and how many stay live fo
 
 * https://pad.dsble.de/ (Brett Pad run by German [Das Schwarze Brett](https://www.dsble.de/))
 * https://e.opnxng.com/ (run by [Opnxng](https://about.opnxng.com/))
+* for more see this public list of etherpad instances: [Etherpad scanner](https://scanner.etherpad.org/#/instances)
