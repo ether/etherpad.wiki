@@ -36,7 +36,7 @@ User=etherpad
 Group=etherpad
 WorkingDirectory=/opt/etherpad
 Environment=NODE_ENV=production
-ExecStart=/usr/bin/node --experimental-worker /opt/etherpad/node_modules/ep_etherpad-lite/node/server.js
+ExecStart=pnpm run prod
 # use mysql plus a complete settings.json to avoid Service hold-off time over, scheduling restart.
 Restart=always
 
