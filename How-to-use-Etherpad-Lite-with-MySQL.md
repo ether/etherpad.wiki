@@ -13,7 +13,7 @@
 "dbType" : "mysql",
 "dbSettings" : {
     "user"    : "etherpaduser",
-    "port"    : "/var/run/mysqld/mysqld.sock",
+    "socketPath": "/var/run/mysqld/mysqld.sock",
     "password": "secret",
     "database": "etherpad_lite_db",
     "charset" : "utf8mb4"
