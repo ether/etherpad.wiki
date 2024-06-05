@@ -42,6 +42,9 @@ Restart=always
 
 [Install]
 WantedBy=multi-user.target
+
+StandardOutput=append:/var/log/etherpad/etherpad.log
+StandardError=append:/var/log/etherpad/etherpad-error.log
 ```
 
 9. Run `sudo systemctl daemon-reload`
