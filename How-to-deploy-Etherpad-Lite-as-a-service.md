@@ -40,11 +40,11 @@ ExecStart=pnpm run prod
 # use mysql plus a complete settings.json to avoid Service hold-off time over, scheduling restart.
 Restart=always
 
-[Install]
-WantedBy=multi-user.target
-
 StandardOutput=append:/var/log/etherpad/etherpad.log
 StandardError=append:/var/log/etherpad/etherpad-error.log
+
+[Install]
+WantedBy=multi-user.target
 ```
 
 9. Run `sudo systemctl daemon-reload`
