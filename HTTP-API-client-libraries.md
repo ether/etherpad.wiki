@@ -20,15 +20,17 @@ Version support 1.0 - 1.1.1
 
 ## Python
 
+PyEtherpadLite:
+- [Source](https://github.com/alienmaster/PyEtherpadLite)
+- [pypi package](https://pypi.org/project/pyetherpadlite)
+- Version support 1.3
+
 python-etherpad_lite:
 - [Source](https://github.com/Changaco/python-etherpad_lite)
 - [pypi package](http://pypi.python.org/pypi/etherpad_lite/)
 - Version support 1.x
 
-PyEtherpadLite:
-- [Source](https://github.com/alienmaster/PyEtherpadLite)
-- [pypi package](https://pypi.org/project/pyetherpadlite)
-- Version support 1.2.15
+
 
 ## Perl
 
