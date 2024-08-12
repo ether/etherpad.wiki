@@ -517,6 +517,7 @@ server {
         rewrite  ^/error/(.*) /error/$1 break;
         rewrite  ^/jserror(.*) /jserror$1 break;
         rewrite  ^/redirect(.*) /redirect$1 break;
+        rewrite  ^/(.*\.js) /$1 break;
         rewrite  /favicon.ico /favicon.ico break;
         rewrite  /robots.txt /robots.txt break;
         rewrite  /(.*) /p/$1;
@@ -538,7 +539,7 @@ server {
     ...
 
     # Allow normal files to pass through
-    location ~ ^/(locales/|locales.json|admin/|static/|pluginfw/|javascripts/|socket.io/|ep/|minified/|api/|ro/|error/|jserror/|favicon.ico|robots.txt) {
+    location ~ ^/(locales/|locales.json|admin/|static/|pluginfw/|javascripts/|socket.io/|ep/|minified/|api/|ro/|error/|jserror/|favicon.ico|robots.txt|.*\.js) {
         proxy_pass         http://127.0.0.1:9001;
         proxy_buffering    off; # be careful, this line doesn't override any proxy_buffering on set in a conf.d/file.conf
         proxy_set_header   Host $host;
