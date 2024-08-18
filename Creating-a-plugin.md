@@ -197,9 +197,9 @@ cd <path/to/etherpad-lite>/plugins-available
 mkdir ep_123 ep_123/locales ep_123/static ep_123/static/css ep_123/static/js ep_123/static/image ep_123/static/tests ep_123/templates
 mv ep_123 ep_my_example
 cd ep_my_example
-npm init
+pnpm init
 ```
-You can safely accept all the default settings suggested by npm init.
+You can safely accept all the default settings suggested by pnpm init.
 
 ## Step 2.
 Please create your package.json with `cat<<EOF >package.json ... EOF` as listed below and edit the entries to your needs.
@@ -466,7 +466,7 @@ Does everything reflect the functionality of your plugin?
 ## Step 11.
 Install your plugin:
 ```bash
-npm install ep_my_example
+pnpm install ep_my_example
 ```
 
 ## Step 12.
@@ -571,8 +571,8 @@ Never use ``../`` in your require paths, this will break your plugins functional
 ## Publishing your plugin
 To publish your plugin so it is available in /admin/plugins type:
 ```
-npm adduser
-npm publish
+pnpm adduser
+pnpm publish
 ```
 
 ## Providing settings from settings.json in your plugin
