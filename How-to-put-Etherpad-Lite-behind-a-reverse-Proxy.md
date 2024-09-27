@@ -504,7 +504,7 @@ server {
         rewrite  ^/$ / break;
         rewrite  ^/locales/(.*) /locales/$1 break;
         rewrite  ^/locales.json /locales.json break;
-        rewrite  ^/admin(.*) /admin/$1 break;
+        rewrite  ^/admin(.*) /admin$1 break;
         rewrite  ^/p/(.*) /p/$1 break;
         rewrite  ^/static/(.*) /static/$1 break;
         rewrite  ^/pluginfw/(.*) /pluginfw/$1 break;
