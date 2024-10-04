@@ -1,0 +1,1 @@
+It would be great to have a [mermaid.js](https://mermaid.js.org/) module to allow charts to be shown (and edited) from within the page. 
