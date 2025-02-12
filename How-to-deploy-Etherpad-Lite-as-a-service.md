@@ -51,9 +51,11 @@ WantedBy=multi-user.target
 10. Run `systemctl enable etherpad` to enable the service on boot.
 11. Install dependencies: `/opt/etherpad/bin/installDeps.sh`
 12. Change owner to etherpad: `chown -R etherpad /opt/etherpad/`
-13. Run `systemctl start etherpad` to start the service.
-NB: might need to change "/srv/etherpad-lite/bin/run.sh" with "/bin/sh /srv/etherpad-lite/bin/run.sh" according to configuration
+13. Create log directory: `sudo mkdir /var/log/etherpad`
+14. hange owner to etherpad log dir: `chown -R etherpad:etherpad /var/log/etherpad/`
+15. Run `systemctl start etherpad` to start the service.
 
+Etherpad will now be available at http://<server-ip>:9001
 
 ## Ubuntu 10.04, Debian 6 (sysvinit)
 
