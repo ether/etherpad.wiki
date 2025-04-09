@@ -105,11 +105,17 @@ You will need to activate (maybe after having installed) the **mod_proxy**, **mo
         # etherpad does not use a specific sub-folder, such as /ws/ to handle this kind of traffic.
         # Taken from https://github.com/ether/etherpad-lite/issues/2318#issuecomment-63548542
         # Thanks to beaugunderson for the semantics
-        RewriteEngine On
-        RewriteCond %{QUERY_STRING} transport=websocket    [NC]
-        RewriteRule /(.*) ws://localhost:9001/socket.io/$1 [P,L]
-        ProxyPass http://localhost:9001/socket.io retry=0 timeout=30
-        ProxyPassReverse http://localhost:9001/socket.io
+
+        #-----Apache <2.4.47-----
+        #RewriteEngine On
+        #RewriteCond %{QUERY_STRING} transport=websocket    [NC]
+        #RewriteRule /(.*) ws://localhost:9001/socket.io/$1 [P,L]
+        #ProxyPass http://localhost:9001/socket.io retry=0 timeout=30
+        #ProxyPassReverse http://localhost:9001/socket.io
+
+        #-----Apache >=2.4.47-----
+        ProxyPass ws://localhost:9001/socket.io upgrade=websocket timeout=30
+        ProxyPassReverse ws://localhost:9001/socket.io
     </Location>
 
     <Proxy *>
@@ -151,11 +157,17 @@ You will need to activate (maybe after having installed) the **mod_proxy**, **mo
             # etherpad does not use a specific sub-folder, such as /ws/ to handle this kind of traffic.
             # Taken from https://github.com/ether/etherpad-lite/issues/2318#issuecomment-63548542
             # Thanks to beaugunderson for the semantics
-            RewriteEngine On
-            RewriteCond %{QUERY_STRING} transport=websocket    [NC]
-            RewriteRule /(.*) ws://localhost:9001/socket.io/$1 [P,L]
-            ProxyPass http://localhost:9001/socket.io retry=0 timeout=30
-            ProxyPassReverse http://localhost:9001/socket.io
+
+            #-----Apache <2.4.47-----
+            #RewriteEngine On
+            #RewriteCond %{QUERY_STRING} transport=websocket    [NC]
+            #RewriteRule /(.*) ws://localhost:9001/socket.io/$1 [P,L]
+            #ProxyPass http://localhost:9001/socket.io retry=0 timeout=30
+            #ProxyPassReverse http://localhost:9001/socket.io
+
+            #-----Apache >=2.4.47-----
+            ProxyPass ws://localhost:9001/socket.io upgrade=websocket timeout=30
+            ProxyPassReverse ws://localhost:9001/socket.io
         </Location>
 
         <Proxy *>
