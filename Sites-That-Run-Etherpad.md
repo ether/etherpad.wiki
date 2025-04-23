@@ -2,7 +2,7 @@
 Note: Please add your contribution to the bottom.
 Side note: It's humbling how many pad servers are here and how many stay live for so many years, it's testament to really-real time connectivity in general and everyone that contributes to the project! Thank you / Gracias / Merci / Grazie / Dankon / Spasiba / Khoop-kun! ❤️
 
-* https://etherpad.wikimedia.org - only for Wikimedia related content.
+* https://etherpad.wikimedia.org (Only for Wikimedia related content)
 
 * https://board.net (including the following modules: upload and paste images, headlines, run as slideshow, comment, markdown, line numbers, show author on hover) run by NGO [fairkom.eu](http://www.fairkom.eu/en/) as part of [fairapps](https://fairapps.net) in Austria
 
