@@ -24,7 +24,7 @@ Side note: It's humbling how many pad servers are here and how many stay live fo
 
 * https://pad.hashtagueule.fr/ (run by independent French blog Hashtagueule.fr team)
 
-* [Cloudron demo server](https://my.demo.cloudron.io) (username: cloudron password: cloudron). Get Etherpad on your own server at (https://cloudron.io)[Cloudron.io].
+* [Cloudron demo server](https://my.demo.cloudron.io) (username: cloudron password: cloudron). Get Etherpad on your own server at [Cloudron.io](https://cloudron.io).
 
 * https://pad.aquilenet.fr (French non profit ISP member of FFDN.org)
 
