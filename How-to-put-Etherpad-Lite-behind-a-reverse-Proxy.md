@@ -201,6 +201,7 @@ RewriteCond %{REQUEST_URI} !^/jserror
 RewriteCond %{REQUEST_URI} !^/redirect
 RewriteCond %{REQUEST_URI} !/favicon.ico
 RewriteCond %{REQUEST_URI} !/robots.txt
+RewriteCond %{REQUEST_URI} !/padbootstrap.+\.js
 RewriteRule ^/+(.+)$ https://etherpad.example.org/p/$1 [L]
 ```
 
