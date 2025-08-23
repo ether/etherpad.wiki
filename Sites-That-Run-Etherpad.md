@@ -54,6 +54,6 @@ Side note: It's humbling how many pad servers are here and how many stay live fo
 
 * https://pad.aguas.ml/ (run by brazillian NGO Caminho das Águas)
 
-* https://u.cave.su/
+* https://u.cave.su/ (permanent pads)
 
 * for more see this public list of etherpad instances: [Etherpad scanner](https://scanner.etherpad.org/#/instances)
