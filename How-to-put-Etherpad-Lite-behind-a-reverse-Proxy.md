@@ -180,6 +180,11 @@ You will need to activate (maybe after having installed) the **mod_proxy**, **mo
 </IfModule>
 ```
 
+### Hosting under a subdirectory with Apache
+
+- If you are hosting on **example.domain.org/etherpad**, be sure to set a header for the `x-proxy-path` value so the reverse proxy sends the browser the required value (i.e. `RequestHeader set x-proxy-path "/etherpad"`)
+
+
 ### Add this to allow nice urls, such as "https://etherpad.example.org/padname"
 ```Apache
 RewriteEngine On
@@ -433,6 +438,8 @@ server {
 ...
 ```
 ### from subdirectory URL
+
+- If you are hosting on **example.domain.org/pad**, be sure to set a header for the `x-proxy-path` value so the reverse proxy sends the browser the required value (i.e. `proxy_set_header   X-Proxy-Path /pad;`)
 
 ```nginx
 server {
