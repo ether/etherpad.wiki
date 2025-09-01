@@ -1,4 +1,4 @@
-### General
+* ### General
 
 * [Accessibility and Keyboard Shortcuts](https://github.com/ether/etherpad-lite/wiki/Accessibility)
 * [FAQ](https://github.com/ether/etherpad-lite/wiki/FAQ)
