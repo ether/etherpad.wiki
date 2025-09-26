@@ -1,4 +1,4 @@
-## Screen Reader support
+# ## Screen Reader support
 We recommend using Microsoft Windows with Firefox and NVDA.
 
 To get started in NVDA Press NVDA + Control + K to open the keyboard settings, then disable "Speak typed characters" and "Speak typed words."
