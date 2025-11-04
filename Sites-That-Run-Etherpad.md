@@ -56,4 +56,6 @@ Side note: It's humbling how many pad servers are here and how many stay live fo
 
 * https://u.cave.su/ (permanent pads)
 
+* https://glowdocs.com/ (run by [Gabe Catalfo](https://gabecatalfo.com/))
+
 * for more see this public list of etherpad instances: [Etherpad scanner](https://scanner.etherpad.org/#/instances)
