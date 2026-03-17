@@ -18,6 +18,8 @@ Side note: It's humbling how many pad servers are here and how many stay live fo
 
 * https://pad.ouvaton.coop/ (pads removed after 400 days of inactivity)
 
+* https://pad.wechange.de/ (run by German community cooperative)
+
 * https://pad.systemli.org/ (pads removed after 30 days of inactivity)
 
 * https://pad.lqdn.fr/ (run by French NGO La Quadrature du Net)
