@@ -1,3 +1,4 @@
+```
 # Sample Istio config for Etherpad
 #
 # Three resources: Gateway (TLS + hostname), VirtualService (routing +
@@ -96,3 +97,4 @@ spec:
         idleTimeout: 3600s
         h2UpgradePolicy: UPGRADE
         http1MaxPendingRequests: 1000
+```
