@@ -1,5 +1,7 @@
 * ### General
 
+Do not use this WIKI.  We are going to move everything away from the Wiki and put them in the Docs
+
 * [Accessibility and Keyboard Shortcuts](https://github.com/ether/etherpad-lite/wiki/Accessibility)
 * [FAQ](https://github.com/ether/etherpad-lite/wiki/FAQ)
 * [Sites that run Etherpad](https://github.com/ether/etherpad-lite/wiki/Sites-that-run-Etherpad)
